@@ -21,7 +21,7 @@ function writeRecipe(tx:IDBTransaction,r:FullRecipe){
   const ingredientId=normalizedName(i.name);
   const ingredient:Ingredient={id:ingredientId,name:i.name,department:department(i.name)};
   tx.objectStore('ingredients').put(ingredient);
-  const link:RecipeIngredient={id:r.id+':'+r.version+':'+n,recipeId:r.id,recipeVersion:r.version,ingredientId,quantity:i.quantity,quantityMax:i.quantityMax,unit:i.unit,optional:i.optional,note:i.name};
+  const link:RecipeIngredient={id:r.id+':'+r.version+':'+n,recipeId:r.id,recipeVersion:r.version,ingredientId,quantity:i.quantity,...(i.quantityMax!==undefined?{quantityMax:i.quantityMax}:{}),unit:i.unit,optional:i.optional,note:i.name};
   tx.objectStore('recipe_ingredients').add(link);
  });
 }
@@ -43,7 +43,7 @@ export async function listRecipes():Promise<FullRecipe[]>{
   tx.onabort=()=>reject(tx.error);tx.onerror=()=>{};
   tx.oncomplete=()=>{
    const names=new Map((b.result as Ingredient[]).map(i=>[i.id,i.name]));
-   resolve(latestRecipes(a.result as Recipe[]).map(r=>({...r,items:(c.result as RecipeIngredient[]).filter(i=>i.recipeId===r.id&&i.recipeVersion===r.version).map(i=>({name:i.note||names.get(i.ingredientId)||i.ingredientId,quantity:i.quantity,quantityMax:i.quantityMax,unit:i.unit,optional:i.optional}))})).sort((a,b)=>a.id.localeCompare(b.id)));
+   resolve(latestRecipes(a.result as Recipe[]).map(r=>({...r,items:(c.result as RecipeIngredient[]).filter(i=>i.recipeId===r.id&&i.recipeVersion===r.version).map(i=>({name:i.note||names.get(i.ingredientId)||i.ingredientId,quantity:i.quantity,...(i.quantityMax!==undefined?{quantityMax:i.quantityMax}:{}),unit:i.unit,optional:i.optional}))})).sort((a,b)=>a.id.localeCompare(b.id)));
   };
  });
 }
