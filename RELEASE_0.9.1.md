@@ -1,0 +1,3 @@
+# v0.9.1 — Reset T0
+
+Reset manuale, mai all'aggiornamento. Richiede backup esportato, verifica utente, parola RESET e conferma finale. Usa la stessa transazione atomica del ripristino con controllo snapshot. Ripristina il seed corrente di 20 ricette e preferenze standard, svuota gli archivi operativi. Nessuna modifica schema. Corretto rischio collisione ID pasto dopo spostamento. Tre test unitari. Collaudo v0.9: 31 verifiche dichiarate superate. Foto originali e audit puntuale dei PDF ancora da integrare: non dichiarare stabile. Il collaudo reale del reset richiede un backup verificato. Nessun dato personale nel repository.

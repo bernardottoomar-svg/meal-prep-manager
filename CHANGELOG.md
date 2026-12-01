@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.1
+
+- Reset T0 volontario con backup preventivo, riepilogo, conferma RESET e sostituzione atomica.
+- Correzione collisione ID dopo spostamento pasto. Tre test aggiunti.
+- Collaudo v0.9: 31 test confermati dall'utente. Foto e audit completo delle ricette non ancora pubblicati.
+
 ## 0.9.0
 
 - Revisione Master v1.0; valutazione ricette, spostamento pasti, confronto misure a 30 giorni, reparti spesa e avviso quantità modificate.

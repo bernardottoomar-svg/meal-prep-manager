@@ -13,7 +13,7 @@ export async function saveMeal(draft:Draft,expected:number|null){
  return new Promise<void>((resolve,reject)=>{
   const tx=db.transaction(['meal_plan','recipes'],'readwrite'),store=tx.objectStore('meal_plan');
   let error:unknown;tx.oncomplete=()=>resolve();tx.onabort=()=>reject(error||tx.error||new Error('Salvataggio annullato'));
-  const id=mealId(draft.date,draft.slot),req=store.index('date_slot').get([draft.date,draft.slot]);
+  const id=crypto.randomUUID(),req=store.index('date_slot').get([draft.date,draft.slot]);
   req.onsuccess=()=>{try{const current=req.result as Meal|undefined;checkRevision(current,expected);if(current?.state==='consumed')throw new Error('Annulla prima il consumo.');
    const next:Meal={id:current?.id||id,date:draft.date,slot:draft.slot,source:draft.source,portions:1,state:'planned',notes:draft.notes.trim(),revision:(current?.revision??0)+1};
    if(draft.source!=='free'&&draft.recipeId){next.recipeId=draft.recipeId;next.recipeVersion=draft.recipeVersion;

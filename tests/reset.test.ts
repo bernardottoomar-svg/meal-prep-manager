@@ -1,0 +1,5 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import {initialBackup,checkResetConfirmation} from '../src/resetMath.ts';import {parseBackup} from '../src/backupMath.ts';
+const seed=JSON.parse(readFileSync(new URL('../src/data/recipes.json',import.meta.url),'utf8'));
+test('T0 contiene 20 ricette originali e nessun dato operativo',()=>{const b=initialBackup(seed,'2026-12-01T10:00:00Z');assert.equal(b.data.recipes.length,20);for(const s of ['freezer_batches','stock_movements','meal_plan','prep_sessions','prep_items','shopping_lists','measurements'] as const)assert.equal(b.data[s].length,0);assert.deepEqual(parseBackup(JSON.stringify(b)),b);});
+test('T0 richiede conferma esatta e copia verificata',()=>{assert.throws(()=>checkResetConfirmation('reset',true));assert.throws(()=>checkResetConfirmation('RESET',false));assert.doesNotThrow(()=>checkResetConfirmation('RESET',true));});
+test('T0 rifiuta ricettario incompleto o modificato',()=>{assert.throws(()=>initialBackup(seed.slice(1),'2026-12-01T10:00:00Z'));assert.throws(()=>initialBackup(seed.map((r,i)=>i===0?{...r,rating:5}:r),'2026-12-01T10:00:00Z'));});
