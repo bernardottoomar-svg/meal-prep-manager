@@ -2,6 +2,8 @@
 
 ## 0.9.1
 
+- Corretto errore TypeScript TS2352 nell'inizializzazione degli archivi T0; nessuna modifica funzionale.
+
 - Reset T0 volontario con backup preventivo, riepilogo, conferma RESET e sostituzione atomica.
 - Correzione collisione ID dopo spostamento pasto. Tre test aggiunti.
 - Collaudo v0.9: 31 test confermati dall'utente. Foto e audit completo delle ricette non ancora pubblicati.
