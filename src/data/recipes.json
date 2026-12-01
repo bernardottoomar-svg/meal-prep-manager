@@ -1,0 +1,1378 @@
+[
+  {
+    "id": "R01",
+    "version": 1,
+    "name": "Riso saltato con pollo, broccoli e uova",
+    "category": "Riso",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 780,
+      "protein": 46,
+      "carbs": 104,
+      "fat": 20
+    },
+    "archived": false,
+    "procedure": [
+      "Cuoci il riso al dente e sgrana. Arrostisci broccoli a 210 °C per 15–20 min con parte dell'olio. Rosola pollo con aglio e zenzero fino a 74 °C al cuore. Strapazza completamente le uova. Salta tutto con soia e olio rimanente, mantenendo asciutto."
+    ],
+    "storage": "Raffredda in contenitori bassi; riso in frigo idealmente entro 1 ora. Dividi a freddo in 5 buste 20×30, lascia 6–8 cm liberi, sigilla e congela a −18 °C.",
+    "reheat": "Scongela in frigo e riscalda una sola volta a 74 °C al centro. Allergeni: uovo, soia.",
+    "notes": "Fonte: Scheda_01.pdf · 35–45 min · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Riso basmati secco",
+        "quantity": 575,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Petto di pollo crudo",
+        "quantity": 550,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Broccoli",
+        "quantity": 900,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Uova",
+        "quantity": 5,
+        "unit": "pz",
+        "optional": false
+      },
+      {
+        "name": "Olio EVO / arachidi",
+        "quantity": 60,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Salsa di soia",
+        "quantity": 75,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "name": "Aglio, zenzero, pepe",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "R02",
+    "version": 1,
+    "name": "Pasta con crema di peperoni, lonza e cavolo nero",
+    "category": "Pasta",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 757,
+      "protein": 46,
+      "carbs": 99,
+      "fat": 20
+    },
+    "archived": false,
+    "procedure": [
+      "Arrostisci peperoni a 210 °C 20–25 min con aglio e olio, frulla senza acqua. Elimina coste del cavolo e salta. Rosola lonza con paprika fino a cottura completa. Cuoci pasta 2 min meno del previsto, condisci e incorpora Parmigiano. Restringi il fondo."
+    ],
+    "storage": "Raffredda rapidamente in contenitori bassi e refrigera entro 2 ore. Porziona a freddo, precongela se morbido, sigilla e congela a −18 °C.",
+    "reheat": "Scongela in frigo, scalda a 74 °C; poca acqua solo al consumo. Allergeni: glutine, latte.",
+    "notes": "Fonte: Scheda_02.pdf · 40–45 min · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Pasta corta secca",
+        "quantity": 575,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Lonza di maiale cruda",
+        "quantity": 525,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Peperoni rossi",
+        "quantity": 900,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cavolo nero",
+        "quantity": 650,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Parmigiano Reggiano",
+        "quantity": 50,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine",
+        "quantity": 55,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Paprika, aglio, pepe, sale",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "R03",
+    "version": 1,
+    "name": "Cous cous con kofta di manzo, ceci e cavolfiore speziato",
+    "category": "Cous cous",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 755,
+      "protein": 44,
+      "carbs": 97,
+      "fat": 21
+    },
+    "archived": false,
+    "procedure": [
+      "Arrostisci cavolfiore con olio e spezie a 210 °C 20–25 min. Mescola manzo con cipolla, aglio, spezie e prezzemolo, forma 15–20 kofta. Rosola fino a 71 °C. Reidrata cous cous secondo confezione, unisci ceci, prezzemolo e olio; aggiungi cavolfiore, kofta e scorza di limone."
+    ],
+    "storage": "Raffredda rapidamente in contenitori bassi e refrigera entro 2 ore. Dividi a freddo, precongela se necessario e congela sottovuoto a −18 °C.",
+    "reheat": "Scongela in frigo, scalda a 74 °C; poca acqua solo al consumo. Allergene: glutine.",
+    "notes": "Fonte: Scheda_03.pdf · 35–40 min · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Cous cous di semola secco",
+        "quantity": 525,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Macinato bovino magro 5%",
+        "quantity": 575,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Ceci cotti e scolati",
+        "quantity": 250,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cavolfiore fresco",
+        "quantity": 900,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cipolla",
+        "quantity": 150,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine",
+        "quantity": 60,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cumino, paprika, aglio, limone",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "R04",
+    "version": 1,
+    "name": "Pollo al curry e cocco con riso, zucchine e piselli",
+    "category": "Riso",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 761,
+      "protein": 43,
+      "carbs": 103,
+      "fat": 20
+    },
+    "archived": false,
+    "procedure": [
+      "Cuoci riso al dente senza olio extra. Rosola pollo con curry, aglio e zenzero. Aggiungi cipolla, zucchine e piselli, salta a fiamma viva. Versa cocco, restringi 5–8 min, pollo a 74 °C. Dividi riso e curry affiancati; lime fresco dopo riscaldamento."
+    ],
+    "storage": "Raffredda separatamente, riso in frigo idealmente entro 1 ora. Porziona freddo, precongela curry se morbido e congela sottovuoto a −18 °C.",
+    "reheat": "Scongela in frigo, scalda una volta a 74 °C e mescola la crema.",
+    "notes": "Fonte: Scheda_04.pdf · 35–40 min · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Riso basmati secco",
+        "quantity": 525,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Petto di pollo crudo",
+        "quantity": 600,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Zucchine",
+        "quantity": 800,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Piselli surgelati",
+        "quantity": 425,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Latte di cocco intero",
+        "quantity": 275,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cipolla",
+        "quantity": 125,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine",
+        "quantity": 30,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Curry, aglio, zenzero, lime",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "R05",
+    "version": 1,
+    "name": "Pasta con salmone, porri, spinaci e limone",
+    "category": "Pasta",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 770,
+      "protein": 45,
+      "carbs": 101,
+      "fat": 21
+    },
+    "archived": false,
+    "procedure": [
+      "Stufa porri con olio e poca acqua 10–12 min; frullane metà. Cuoci spinaci e asciuga bene. Rosola salmone a cubetti fino a cottura completa. Cuoci pasta 2 min meno, unisci crema, spinaci e salmone; completa con scorza, pepe e prezzemolo."
+    ],
+    "storage": "Raffredda in contenitori bassi, refrigera entro 2 ore. Porziona, precongela brevemente e congela sottovuoto a −18 °C. Preferibilmente entro 1–2 mesi per qualità.",
+    "reheat": "Scongela in frigo, scalda a 74 °C, mescola delicatamente e aggiungi limone fresco.",
+    "notes": "Fonte: Scheda_05.pdf · 35–40 min · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Pasta corta secca (fusilli)",
+        "quantity": 555,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Salmone fresco senza pelle",
+        "quantity": 575,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Spinaci freschi o surgelati",
+        "quantity": 1000,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Porri",
+        "quantity": 500,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine",
+        "quantity": 15,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Limone, scorza",
+        "quantity": null,
+        "unit": "1–2 pz",
+        "optional": false
+      },
+      {
+        "name": "Aglio, pepe, prezzemolo",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "R06",
+    "version": 1,
+    "name": "Burritos di manzo con riso, fagioli neri e formaggio",
+    "category": "Altro",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 756,
+      "protein": 46,
+      "carbs": 98,
+      "fat": 20
+    },
+    "archived": false,
+    "procedure": [
+      "Rosola manzo senza grassi extra con spezie, fino a 71 °C. Salta peperoni e cipolla con olio. Cuoci riso e unisci fagioli scolati. Raffredda ripieni; farcisci ogni tortilla con 20 g cheddar e un quinto degli altri ingredienti. Arrotola senza salse liquide o verdure fresche."
+    ],
+    "storage": "Raffredda separatamente, riso in frigo idealmente entro 1 ora. Farcisci freddo, precongela separatamente, imbusta uno per busta e congela a −18 °C.",
+    "reheat": "Scongela in frigo, scalda a 74 °C e tosta in padella o air fryer. Preferibilmente entro 2–3 mesi.",
+    "notes": "Fonte: Scheda_06.pdf · 40–50 min · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Tortillas grandi (5 × 65 g)",
+        "quantity": 325,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Macinato bovino magro 5%",
+        "quantity": 575,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Riso basmati secco",
+        "quantity": 275,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Fagioli neri cotti scolati",
+        "quantity": 400,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cheddar",
+        "quantity": 100,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Peperoni rossi",
+        "quantity": 500,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cipolla",
+        "quantity": 150,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine",
+        "quantity": 5,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Paprika, cumino, aglio, sale",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "R07",
+    "version": 1,
+    "name": "Polpette di pollo teriyaki zero con riso e broccoli",
+    "category": "Riso",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 770,
+      "protein": 45,
+      "carbs": 101,
+      "fat": 21
+    },
+    "archived": false,
+    "procedure": [
+      "Arrostisci broccoli a 210 °C 18–22 min. Mescola pollo con aromi e metà amido; forma 20 polpette. Rosola fino a 74 °C. Scalda teriyaki con amido restante fino a glassa densa. Cuoci riso e dividi con broccoli e 4 polpette per porzione; sesamo."
+    ],
+    "storage": "Raffredda rapidamente, riso in frigo idealmente entro 1 ora. Porziona a freddo, precongela se necessario, sigilla e congela a −18 °C.",
+    "reheat": "Scongela in frigo, scalda una sola volta a 74 °C. Attenzione a soia e sesamo.",
+    "notes": "Fonte: Scheda_07.pdf · 40–45 min · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Riso basmati secco",
+        "quantity": 540,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Macinato di pollo magro 5%",
+        "quantity": 775,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Broccoli",
+        "quantity": 900,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Salsa teriyaki zero",
+        "quantity": 150,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine",
+        "quantity": 45,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Semi di sesamo",
+        "quantity": 25,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Amido di mais",
+        "quantity": 25,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Aglio, zenzero, pepe",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "R08",
+    "version": 1,
+    "name": "Pasta alla zucca, bresaola e mandorle tostate",
+    "category": "Pasta",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 780,
+      "protein": 48,
+      "carbs": 103,
+      "fat": 21
+    },
+    "archived": false,
+    "procedure": [
+      "Arrostisci zucca a 200 °C 25–30 min con salvia e aglio. Frulla con olio senza panna o brodo. Tosta e trita mandorle. Cuoci pasta 2 min meno, condisci e raffredda; incorpora bresaola e mandorle da fredda."
+    ],
+    "storage": "Raffredda pasta in vaschette basse e refrigera. Dividi in buste, precongela se necessario, sigilla e congela a −18 °C. Ideale entro 2–3 mesi.",
+    "reheat": "Scongela in frigo e scalda una volta fino a ben caldo al centro; poca acqua se serve. Allergeni: glutine, frutta a guscio.",
+    "notes": "Fonte: Scheda_08.pdf · 40–45 min · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Pasta corta secca",
+        "quantity": 600,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Bresaola",
+        "quantity": 425,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Zucca pulita",
+        "quantity": 1000,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Mandorle",
+        "quantity": 75,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine",
+        "quantity": 45,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Salvia, aglio, pepe, noce moscata",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "R09",
+    "version": 1,
+    "name": "Riso con straccetti di manzo, funghi e piselli",
+    "category": "Riso",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 760,
+      "protein": 45,
+      "carbs": 101,
+      "fat": 20
+    },
+    "archived": false,
+    "procedure": [
+      "Rosola funghi in più lotti finché asciutti. Taglia manzo controfibra e rosola a piccole riprese fino a cottura completa. Appassisci cipolla e aglio, unisci carne, funghi e soia facoltativa, restringi. Cuoci riso e piselli, unisci prezzemolo e dividi in 5 porzioni."
+    ],
+    "storage": "Raffredda separatamente, riso in frigo idealmente entro 1 ora. Riunisci a freddo, precongela se serve e congela sottovuoto a −18 °C.",
+    "reheat": "Scongela in frigo, scalda una volta fino a ben caldo al centro.",
+    "notes": "Fonte: Scheda_09.pdf · 35–40 min · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Riso basmati secco",
+        "quantity": 525,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Manzo magro a straccetti",
+        "quantity": 625,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Funghi champignon",
+        "quantity": 900,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Piselli surgelati",
+        "quantity": 450,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cipolla",
+        "quantity": 150,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine",
+        "quantity": 60,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Salsa di soia (facoltativa)",
+        "quantity": 50,
+        "unit": "ml",
+        "optional": true
+      },
+      {
+        "name": "Aglio, prezzemolo, pepe nero",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "R10",
+    "version": 1,
+    "name": "Gnocchi alla romana gratinati con tacchino e spinaci",
+    "category": "Altro",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 770,
+      "protein": 50,
+      "carbs": 95,
+      "fat": 20
+    },
+    "archived": false,
+    "procedure": [
+      "Porta quasi a bollore latte e acqua, versa semolino e cuoci. Incorpora metà Parmigiano, stendi a 1,5 cm, ricava 20–25 dischi. Rosola tacchino fino a 74 °C e salta spinaci. Gratina dischi con burro e Parmigiano a 200 °C 10–12 min. Dividi con carne e verdura."
+    ],
+    "storage": "Raffredda rapidamente e refrigera; precongela dischi affiancati con contorno, imbusta da solidi e congela a −18 °C.",
+    "reheat": "Scongela in frigo, rigenera in forno fino a tacchino a 74 °C, termina con grill. Allergeni: glutine, latte.",
+    "notes": "Fonte: Scheda_10.pdf · 55–65 min · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Semolino di grano duro",
+        "quantity": 525,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Latte parzialmente scremato",
+        "quantity": 1500,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "name": "Acqua",
+        "quantity": 450,
+        "unit": "ml",
+        "optional": false
+      },
+      {
+        "name": "Petto di tacchino crudo",
+        "quantity": 400,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Spinaci",
+        "quantity": 750,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Parmigiano Reggiano",
+        "quantity": 75,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Burro",
+        "quantity": 20,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine",
+        "quantity": 25,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Noce moscata, aglio, rosmarino",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "R11",
+    "version": 1,
+    "name": "Pasta integrale con crema di broccoli, cannellini e Parmigiano",
+    "category": "Pasta",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 760,
+      "protein": 45,
+      "carbs": 100,
+      "fat": 20
+    },
+    "archived": false,
+    "procedure": [
+      "Arrostisci o salta broccoli. Cuoci completamente albumi e frulla con cannellini e metà broccoli. Aggiungi olio, aglio e pepe; crema densa. Cuoci pasta 2 min meno, condisci con crema, cimette e Parmigiano."
+    ],
+    "storage": "Raffredda rapidamente in frigorifero, porziona a freddo, precongela se necessario e congela a −18 °C. Preferibilmente entro 2–3 mesi.",
+    "reheat": "Scongela in frigo e scalda una volta a 74 °C.",
+    "notes": "Fonte: Scheda_11.pdf · 40 min · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Pasta corta integrale secca",
+        "quantity": 500,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Broccoli",
+        "quantity": 850,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cannellini cotti scolati",
+        "quantity": 600,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Albumi pastorizzati",
+        "quantity": 625,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Parmigiano Reggiano",
+        "quantity": 75,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine",
+        "quantity": 60,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Aglio, pepe, sale, noce moscata",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "R12",
+    "version": 1,
+    "name": "Riso saltato con uova, edamame e cavolo cappuccio",
+    "category": "Riso",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 770,
+      "protein": 44,
+      "carbs": 101,
+      "fat": 21
+    },
+    "archived": false,
+    "procedure": [
+      "Cuoci riso al dente e raffredda rapidamente. Cuoci edamame secondo confezione. Salta cavolo e carote con olio, aglio e zenzero. Strapazza completamente uova e albumi. Salta tutto con soia e olio rimasto."
+    ],
+    "storage": "Raffredda rapidamente in contenitori bassi, riso in frigo idealmente entro 1 ora. Porziona a freddo, sigilla e congela a −18 °C. Preferibilmente entro 2–3 mesi.",
+    "reheat": "Scongela in frigo, scalda una volta a 74 °C mescolando.",
+    "notes": "Fonte: Scheda_12.pdf · 35 min · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Riso basmati secco",
+        "quantity": 450,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Uova",
+        "quantity": 5,
+        "unit": "pz",
+        "optional": false
+      },
+      {
+        "name": "Albumi pastorizzati",
+        "quantity": 500,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Edamame sgusciato",
+        "quantity": 700,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cavolo cappuccio",
+        "quantity": 750,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Carote",
+        "quantity": 400,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Salsa di soia",
+        "quantity": 60,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine",
+        "quantity": 35,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Zenzero, aglio, pepe",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "R13",
+    "version": 1,
+    "name": "Cous cous speziato con lonza, carote e piselli",
+    "category": "Cous cous",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 766,
+      "protein": 47,
+      "carbs": 101,
+      "fat": 19
+    },
+    "archived": false,
+    "procedure": [
+      "Rosola lonza a bocconcini con paprika, cumino e metà olio fino a cottura completa. Salta cipolla, carote e piselli asciugando bene. Reidrata cous cous secondo confezione, sgrana con olio e scorza di limone. Unisci tutto senza brodo."
+    ],
+    "storage": "Raffredda rapidamente in frigorifero, confeziona a freddo e congela a −18 °C. Preferibilmente entro 2–3 mesi.",
+    "reheat": "Scongela in frigo, scalda una volta a 74 °C; poca acqua se serve, succo di limone al consumo.",
+    "notes": "Fonte: Scheda_13.pdf · 40 min · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Cous cous di semola secco",
+        "quantity": 525,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Lonza di maiale cruda",
+        "quantity": 650,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Carote",
+        "quantity": 550,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Piselli surgelati",
+        "quantity": 425,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cipolla",
+        "quantity": 100,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine",
+        "quantity": 60,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Paprika, cumino, aglio, limone",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      },
+      {
+        "name": "Sale e pepe",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "R14",
+    "version": 1,
+    "name": "Burger di lenticchie e ceci con cous cous e zucchine arrosto",
+    "category": "Cous cous",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 768,
+      "protein": 46,
+      "carbs": 101,
+      "fat": 20
+    },
+    "archived": false,
+    "procedure": [
+      "Schiaccia legumi scolati con Parmigiano e aromi. Incorpora albumi e pangrattato, distribuisci in 10 stampi. Cuoci a 200 °C 25–30 min fino a cottura completa. Arrostisci zucchine con olio e reidrata cous cous. Due burger per porzione."
+    ],
+    "storage": "Raffredda rapidamente in frigo separatamente, precongela burger, imbusta con contorni e congela a −18 °C. Preferibilmente entro 2–3 mesi.",
+    "reheat": "Scongela in frigo, scalda una volta a 74 °C; forno per crosta migliore.",
+    "notes": "Fonte: Scheda_14.pdf · 45–50 min · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Lenticchie cotte e scolate",
+        "quantity": 650,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Ceci cotti e scolati",
+        "quantity": 400,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Albumi pastorizzati",
+        "quantity": 500,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Parmigiano Reggiano",
+        "quantity": 100,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Pangrattato",
+        "quantity": 75,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cous cous di semola secco",
+        "quantity": 250,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Zucchine",
+        "quantity": 800,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine",
+        "quantity": 50,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Paprika, aglio, prezzemolo",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "R15",
+    "version": 1,
+    "name": "Polpettone di tacchino alla senape con riso, fagiolini e carote",
+    "category": "Riso",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 766,
+      "protein": 47,
+      "carbs": 98,
+      "fat": 21
+    },
+    "archived": false,
+    "procedure": [
+      "Mescola tacchino, uova, pangrattato, Parmigiano, senape e aromi. Forma polpettone e cuoci a 180 °C 35–45 min fino a 74 °C. Cuoci riso, fagiolini e carote, asciuga. Dividi polpettone in cinque porzioni con contorni."
+    ],
+    "storage": "Raffredda rapidamente riso e verdure, riso in frigo idealmente entro 1 ora; refrigera anche polpettone affettato. Precongela fette, imbusta e congela a −18 °C. Entro 2–3 mesi per qualità.",
+    "reheat": "Scongela in frigo, scalda una volta a 74 °C in forno o microonde coperto.",
+    "notes": "Fonte: Scheda_15.pdf · 55–60 min · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Tacchino macinato magro",
+        "quantity": 575,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Uova",
+        "quantity": 4,
+        "unit": "pz",
+        "optional": false
+      },
+      {
+        "name": "Pangrattato",
+        "quantity": 75,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Parmigiano Reggiano",
+        "quantity": 50,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Riso basmati secco",
+        "quantity": 450,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Fagiolini",
+        "quantity": 700,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Carote",
+        "quantity": 325,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Senape",
+        "quantity": 60,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine",
+        "quantity": 45,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Rosmarino, limone, aglio",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "R16",
+    "version": 1,
+    "name": "Mezze maniche con tonno, melanzane e pomodori secchi",
+    "category": "Pasta",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 763,
+      "protein": 45,
+      "carbs": 101,
+      "fat": 20
+    },
+    "archived": false,
+    "procedure": [
+      "Arrostisci melanzane a 210 °C 20–25 min con parte dell'olio. Riduci passata 8–10 min con aglio e olio. Unisci pomodori secchi tritati, melanzane e tonno. Cuoci pasta 2 min meno, condisci con basilico e origano."
+    ],
+    "storage": "Raffredda rapidamente in frigo, porziona freddo, precongela se morbido e congela a −18 °C. Preferibilmente entro 2–3 mesi.",
+    "reheat": "Scongela in frigo e scalda completamente una volta. Se pomodori sottolio, ricalcolare grassi e olio.",
+    "notes": "Fonte: Scheda_16.pdf · 35–45 min · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Mezze maniche secche",
+        "quantity": 575,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Tonno al naturale sgocciolato",
+        "quantity": 525,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Melanzane pulite",
+        "quantity": 850,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Pomodori secchi (non sottolio)",
+        "quantity": 75,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Passata di pomodoro",
+        "quantity": 350,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine",
+        "quantity": 80,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Aglio, basilico, origano",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "R17",
+    "version": 1,
+    "name": "Riso con maiale sfilacciato BBQ e cavolo cappuccio",
+    "category": "Riso",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 763,
+      "protein": 44,
+      "carbs": 101,
+      "fat": 20
+    },
+    "archived": false,
+    "procedure": [
+      "Massaggia spalla con spezie, cuoci coperta a 150–160 °C circa 3–4 h finché si sfalda. Sfilaccia, riduci fondo e unisci BBQ. Salta cavolo e cipolla con olio e succhi ristretti. Cuoci riso al dente e dividi tutto in 5 porzioni."
+    ],
+    "storage": "Raffredda rapidamente carne, riso e cavolo in frigorifero, riso idealmente entro 1 ora. Porziona freddo, precongela se serve e congela a −18 °C. Entro 2–3 mesi per qualità.",
+    "reheat": "Scongela in frigo e riscalda a 74 °C, coperto per mantenere morbidezza.",
+    "notes": "Fonte: Scheda_17.pdf · 35 min attivi · 3–4 h totali · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Riso basmati secco",
+        "quantity": 550,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Spalla maiale disossata sgrassata",
+        "quantity": 900,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cavolo cappuccio",
+        "quantity": 600,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cipolla",
+        "quantity": 150,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Salsa BBQ densa",
+        "quantity": 125,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine",
+        "quantity": 5,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Paprika affumicata, aglio, pepe",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "R18",
+    "version": 1,
+    "name": "Cous cous con tofu affumicato, ceci e verdure arrosto",
+    "category": "Cous cous",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 774,
+      "protein": 47,
+      "carbs": 101,
+      "fat": 20
+    },
+    "archived": false,
+    "procedure": [
+      "Arrostisci peperoni, zucchine e cipolla con olio e spezie a 210 °C 20–25 min. Rosola tofu a dadini con paprika e cumino, unisci ceci scolati. Reidrata cous cous secondo confezione e aggiungi scorza di limone; mescola e dividi."
+    ],
+    "storage": "Raffredda rapidamente in contenitori bassi e refrigera. Porziona freddo, sigilla e congela a −18 °C.",
+    "reheat": "Scongela in frigo e scalda completamente una volta. Il tofu può diventare più poroso.",
+    "notes": "Fonte: Scheda_18.pdf · 40 min · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Cous cous di semola secco",
+        "quantity": 495,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Tofu affumicato",
+        "quantity": 700,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Ceci cotti e scolati",
+        "quantity": 350,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Zucchine",
+        "quantity": 500,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Peperoni",
+        "quantity": 500,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cipolla",
+        "quantity": 150,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine",
+        "quantity": 15,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Paprika, cumino, limone, pepe",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "R19",
+    "version": 1,
+    "name": "Tortino di riso con uova, prosciutto cotto e spinaci",
+    "category": "Riso",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 769,
+      "protein": 46,
+      "carbs": 100,
+      "fat": 21
+    },
+    "archived": false,
+    "procedure": [
+      "Cuoci riso al dente e raffredda rapidamente. Cuoci e strizza spinaci. Taglia prosciutto e sbatti uova, albumi, Parmigiano e aromi. Unisci tutto in teglia oliata, cuoci a 180 °C 30–40 min fino a 74 °C al centro. Dividi in cinque rettangoli."
+    ],
+    "storage": "Raffredda rapidamente i pezzi in contenitori bassi in frigorifero. Precongela distesi, imbusta singolarmente e congela a −18 °C. Preferibilmente entro 2–3 mesi.",
+    "reheat": "Scongela in frigo, riscalda in forno a 180 °C coperto fino a ben caldo al centro, scopri per dorare.",
+    "notes": "Fonte: Scheda_19.pdf · 55–65 min · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Riso tipo Roma secco",
+        "quantity": 600,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Uova",
+        "quantity": 5,
+        "unit": "pz",
+        "optional": false
+      },
+      {
+        "name": "Albumi pastorizzati",
+        "quantity": 525,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Prosciutto cotto magro",
+        "quantity": 275,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Spinaci",
+        "quantity": 750,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Parmigiano Reggiano",
+        "quantity": 60,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine",
+        "quantity": 45,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Noce moscata, sale, pepe",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "R20",
+    "version": 1,
+    "name": "Fusilli con carciofi, straccetti di vitello e limone",
+    "category": "Pasta",
+    "basePortions": 5,
+    "macros": {
+      "kcal": 764,
+      "protein": 46,
+      "carbs": 98,
+      "fat": 21
+    },
+    "archived": false,
+    "procedure": [
+      "Salta carciofi a spicchi con cipolla e olio finché teneri e asciutti. Rosola vitello controfibra con olio e aglio. Unisci carciofi, scorza e poco succo di limone, restringi. Cuoci fusilli 2 min meno, salta nel condimento, completa con prezzemolo."
+    ],
+    "storage": "Raffredda rapidamente in frigo e dividi a freddo, precongela se necessario e congela a −18 °C. Preferibilmente entro 2–3 mesi.",
+    "reheat": "Scongela in frigo, scalda completamente una volta in padella coperta o microonde.",
+    "notes": "Fonte: Scheda_20.pdf · 35–45 min · valori per porzione stimati, verificare etichette.",
+    "items": [
+      {
+        "name": "Fusilli secchi",
+        "quantity": 600,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Straccetti di vitello magro",
+        "quantity": 610,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cuori di carciofo (anche surgelati)",
+        "quantity": 800,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cipolla",
+        "quantity": 125,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine",
+        "quantity": 65,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Limone (scorza e poco succo)",
+        "quantity": 2,
+        "unit": "pz",
+        "optional": false
+      },
+      {
+        "name": "Prezzemolo, aglio, pepe",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  }
+]
