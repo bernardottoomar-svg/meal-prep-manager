@@ -1,6 +1,6 @@
 import {openDatabase} from './db';
 import {dateKey} from './calendar';
-import {checkMealDate,checkRevision,mealId,confirmPlan,reversePlan} from './mealMath';
+import {checkMealDate,checkRevision,mealId,confirmPlan,reversePlan,movePlan} from './mealMath';
 import type {Meal,Slot,Source,Recipe,Batch,Movement} from './model';
 type Draft={date:string;slot:Slot;source:Source;recipeId?:string;recipeVersion?:number;notes:string};
 export async function saveMeal(draft:Draft,expected:number|null){
@@ -39,5 +39,14 @@ export async function transitionMeal(id:string,expected:number,kind:'confirm'|'r
    const now=new Date(),result=kind==='confirm'?confirmPlan(meal,b.result as Batch[],movements,dateKey(now),operationId,now.toISOString()):reversePlan(meal,movements,operationId,now.toISOString());
    if(result.movement)s.add(result.movement);p.put(result.meal);
   }catch(e){error=e;tx.abort();}};
+ });
+}
+
+export async function moveMeal(id:string,expected:number,date:string,slot:Slot){
+ const db=await openDatabase();
+ return new Promise<void>((resolve,reject)=>{
+ const tx=db.transaction('meal_plan','readwrite'),s=tx.objectStore('meal_plan');let error:unknown;
+ tx.oncomplete=()=>resolve();tx.onabort=()=>reject(error||tx.error||new Error('Spostamento annullato.'));
+ const req=s.get(id);req.onsuccess=()=>{try{const m=req.result as Meal|undefined;checkRevision(m,expected);if(!m)throw new Error('Pasto non trovato.');const dest=s.index('date_slot').get([date,slot]);dest.onsuccess=()=>{try{const other=dest.result as Meal|undefined;s.put(movePlan(m,date,slot,!!other&&other.id!==id));}catch(e){error=e;tx.abort();}};}catch(e){error=e;tx.abort();}};
  });
 }

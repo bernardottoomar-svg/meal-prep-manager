@@ -51,3 +51,10 @@ export function chartGeometry(points:Point[],width=320,height=180){
  const coords=points.map(p=>({x:start===end?(left+width-right)/2:left+(Date.parse(p.date+'T12:00:00Z')-start)/(end-start)*(width-left-right),y:top+(high-p.value)/(high-low)*(height-top-bottom),...p}));
  return {coords,low,high,left,right,top,bottom,width,height};
 }
+
+export function thirtyDayChange(points:Point[]){
+ const last=points.at(-1);if(!last)return undefined;
+ const target=new Date(last.date+'T12:00:00Z');target.setUTCDate(target.getUTCDate()-30);
+ const cutoff=target.toISOString().slice(0,10),previous=points.filter(p=>p.date<=cutoff).at(-1);
+ return previous?{delta:last.value-previous.value,date:previous.date}:undefined;
+}

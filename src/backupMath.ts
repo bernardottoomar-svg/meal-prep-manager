@@ -23,6 +23,7 @@ export function validateBackup(input:unknown):Backup{
  const has=(s:Store,id:unknown)=>str(id)&&indexes.get(s)!.has(id);
  const recipe=(id:unknown,v:unknown)=>indexes.get('recipes')!.has(rk(id,v));
  for(const x of data.recipes){require(int(x.version,1)&&str(x.name)&&str(x.category)&&int(x.basePortions,1)&&typeof x.archived==='boolean'&&obj(x.macros)&&['kcal','protein','carbs','fat'].every(k=>{const v=(x.macros as Row)[k];return v===null||(num(v)&&v>=0);})&&Array.isArray(x.procedure)&&x.procedure.every(p=>typeof p==='string')&&typeof x.storage==='string'&&typeof x.reheat==='string','ricetta incompleta');require(x.photo===undefined||typeof x.photo==='string'&&/^data:image\/(?:png|jpeg|jpg|webp|gif|heic|heif|avif);base64,/i.test(x.photo),'foto non supportata');}
+ for(const x of data.recipes)require(x.rating===undefined||int(x.rating,1)&&x.rating<=5,'valutazione non valida');
  for(const x of data.ingredients)require(str(x.name)&&typeof x.department==='string','ingrediente non valido');
  for(const x of data.recipe_ingredients)require(recipe(x.recipeId,x.recipeVersion)&&has('ingredients',x.ingredientId)&&str(x.unit)&&(x.quantity===null||(num(x.quantity)&&x.quantity>0))&&typeof x.optional==='boolean','ingrediente ricetta non valido');
  for(const x of data.freezer_batches)require(recipe(x.recipeId,x.recipeVersion)&&date(x.preparedOn),'lotto non valido');

@@ -18,6 +18,7 @@ export interface Recipe {
     storage: string;
     reheat: string;
     photo?: string;
+    rating?: number;
     notes?: string;
 }
 export interface Ingredient {
@@ -87,6 +88,7 @@ export interface ShoppingList {
     items: {
         key?: string;
         manual?: boolean;
+        changed?: boolean;
         optional?: boolean;
         ingredientId?: string;
         name: string;

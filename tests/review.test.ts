@@ -1,0 +1,7 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';
+import {movePlan} from '../src/mealMath.ts';import {inventory} from '../src/stockMath.ts';import {thirtyDayChange} from '../src/measurementMath.ts';import {department,equivalentIngredient} from '../src/shoppingDepartment.ts';import type {Meal} from '../src/model.ts';
+const m:Meal={id:'a',date:'2026-12-01',slot:'Pranzo',source:'freezer',state:'planned',portions:1,recipeId:'R01',recipeVersion:1};
+test('spostamento mantiene identità e impegno',()=>{const next=movePlan(m,'2026-12-03','Cena',false);assert.equal(next.id,m.id);assert.equal(next.slot,'Cena');assert.deepEqual(inventory([],[],[m]),inventory([],[],[next]));});
+test('spostamento rifiuta slot occupato o consumo',()=>{assert.throws(()=>movePlan(m,'2026-12-03','Cena',true));assert.throws(()=>movePlan({...m,state:'consumed'},'2026-12-03','Cena',false));});
+test('confronto trenta giorni non inventa dati',()=>{const a={id:'a',date:'2026-11-01',value:75},b={id:'b',date:'2026-12-01',value:73};assert.equal(thirtyDayChange([a,b])?.delta,-2);assert.equal(thirtyDayChange([b]),undefined);});
+test('reparti e sinonimi prudenti',()=>{assert.equal(department('Piselli surgelati'),'Surgelati');assert.equal(department('Latte di cocco'),'Dispensa');assert.equal(equivalentIngredient('Olio EVO'),equivalentIngredient('Olio extravergine'));assert.notEqual(equivalentIngredient('Riso cotto'),equivalentIngredient('Riso secco'));});

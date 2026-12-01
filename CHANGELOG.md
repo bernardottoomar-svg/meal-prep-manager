@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.0
+
+- Revisione Master v1.0; valutazione ricette, spostamento pasti, confronto misure a 30 giorni, reparti spesa e avviso quantità modificate.
+- Quattro test di regressione aggiunti. Collaudo v0.8: 27 verifiche confermate dall'utente.
+- Foto PDF e verifica puntuale ricette ancora da chiudere; release candidata, non stabile.
+
 ## 0.8.0
 
 - Manifest PWA, icone PNG Home e metadati iOS; service worker con precache integrale versionata per hash della build.

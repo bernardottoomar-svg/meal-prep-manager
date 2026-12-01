@@ -22,3 +22,10 @@ export function reversePlan(meal:Meal,movements:Movement[],operationId:string,no
  if(!previous||previous.quantity!==-1||movements.some(m=>m.reverses===previous.id))throw new Error('Movimento originale assente o già annullato.');
  return {meal:next,movement:{id:operationId,batchId:previous.batchId,quantity:1,reason:'Annullamento consumo '+meal.date+' '+meal.slot,createdAt:now,operationId,reverses:previous.id}};
 }
+
+export function movePlan(meal:Meal,date:string,slot:Slot,occupied:boolean):Meal{
+ checkMealDate(date);if(!['Pranzo','Cena'].includes(slot))throw new Error('Slot non valido.');
+ if(meal.state!=='planned')throw new Error('Annulla prima il consumo.');
+ if(occupied)throw new Error('Destinazione occupata: scegli uno slot libero.');
+ return {...meal,date,slot,revision:(meal.revision??0)+1};
+}

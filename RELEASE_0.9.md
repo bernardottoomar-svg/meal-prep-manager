@@ -1,0 +1,5 @@
+# v0.9.0 — revisione Master v1.0
+
+Collaudo v0.8: 27 verifiche confermate dall'utente.
+
+R01–R03: ricerca, filtri, gestione versionata, porzioni e valutazione facoltativa implementate. Foto originali D05 e audit puntuale dei 20 PDF ancora aperti. F01–F05: inventario, lotti, storico e FIFO; C01–C05: calendario manuale, spostamento atomico in slot libero, conferma e annullamento; M01–M03: storico, grafici e confronto con ultima misura disponibile almeno 30 giorni prima. P01–P05: sessioni, liste, reparti suggeriti da nome, aggregazione prudente di sinonimi olio, avviso quantità modificate, completamento individuale. Nessuna modifica schema o dati preesistenti; liste già salvate non rigenerate automaticamente. Backup JSON e PWA presenti. T01–T08: verifiche utente precedenti e test automatici di logica; test transazionali completi e aggiornamento installato v0.8→v0.9 ancora da verificare su dispositivo. Reparti euristici, non equivalenze alimentari generalizzate. Riepilogo macro settimanale facoltativo non implementato. Non dichiarare v1.0 prima delle lacune e del collaudo finale.

@@ -6,6 +6,7 @@ export interface Item {name:string;quantity:number|null;unit:string;optional:boo
 export interface FullRecipe extends Recipe {items:Item[];}
 const clean=(r:FullRecipe):FullRecipe=>{
  const name=r.name.trim(),category=r.category.trim();
+ if(r.rating!==undefined&&(!Number.isInteger(r.rating)||r.rating<1||r.rating>5))throw new Error('Valutazione da 1 a 5.');
  if(!name||!category||!Number.isInteger(r.basePortions)||r.basePortions<1)throw new Error('Nome, categoria e porzioni base validi sono obbligatori.');
  if(!r.items.length||r.items.some(i=>!i.name.trim()||!i.unit.trim()||(i.quantity!==null&&(!Number.isFinite(i.quantity)||i.quantity<=0))))throw new Error('Controlla ingredienti, quantità e unità.');
  if(Object.values(r.macros).some(v=>v!==null&&(!Number.isFinite(v)||v<0)))throw new Error('Controlla i valori nutrizionali.');
