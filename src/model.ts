@@ -76,6 +76,7 @@ export interface PrepItem {
     recipeId: string;
     recipeVersion: number;
     planned: number;
+    preparedOn?: string;
     produced?: number;
     frozen?: number;
     state: 'planned' | 'completed' | 'cancelled';
@@ -84,6 +85,9 @@ export interface ShoppingList {
     id: string;
     sessionId: string;
     items: {
+        key?: string;
+        manual?: boolean;
+        optional?: boolean;
         ingredientId?: string;
         name: string;
         unit: string;

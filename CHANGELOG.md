@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.0
+
+- Sessioni cucina, selezione ricette/versioni, porzioni previste, modifica prima dell'avvio e annullamento.
+- Lista spesa aggregata con conversioni kg/g e l/ml, esclusioni, spunte, voci manuali e copia.
+- Completamento individuale con quantità effettive e carico atomico freezer; nessun pasto creato automaticamente.
+- Sei nuovi test di logica. Collaudo v0.4: 15 test confermati dall'utente.
+
 ## 0.4.0
 
 - Calendario manuale pranzo/cena, pasti freezer/freschi/liberi, modifica e rimozione.
