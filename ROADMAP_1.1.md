@@ -1,2 +1,4 @@
-# v1.1 — Rotazione freezer (approvata, non implementata)
+# v1.1 — Rotazione freezer (implementata, collaudo da confermare)
 Riepilogo freezer ordinato per minima data dei lotti con saldo positivo; mostra data, anzianità in giorni, quantità nel lotto prioritario e totale. In calendario suggerimenti ordinati per data minima delle porzioni libere dopo allocazione virtuale FIFO degli impegni non consumati; non assegnare automaticamente pasti o lotti, non alterare scorte. Escludere lotti esauriti; se lotto impegnato integralmente passare al successivo. Ricalcolo dopo carichi, rettifiche, pianificazione, spostamenti, cancellazioni, conferme e annullamenti. Distinguere disponibilità fisica e virtuale. Nessuna scadenza arbitraria. Test lotti multipli, impegni, esaurimento, annullamento, carenze, parità data, modifica pasto senza doppio impegno, offline e backup. Nessun reset obbligatorio. Sviluppo separato dopo 1.0.
+
+Restyling approvato: bianco, lilla, fucsia, viola; icone coordinate. Variazioni cromatiche per contrasto. Nessuna modifica schema.

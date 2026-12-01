@@ -6,7 +6,7 @@ export async function exportBackup():Promise<Backup>{
  return new Promise((resolve,reject)=>{
   const tx=db.transaction([...STORES],'readonly'),reqs=STORES.map(s=>tx.objectStore(s).getAll());
   tx.onabort=()=>reject(tx.error||new Error('Esportazione annullata.'));
-  tx.oncomplete=()=>{try{resolve(validateBackup({format:'meal-prep-manager',formatVersion:1,schemaVersion:SCHEMA_VERSION,appVersion:'1.0.0',exportedAt:new Date().toISOString(),data:Object.fromEntries(STORES.map((s,i)=>[s,reqs[i].result]))}));}catch(e){reject(e);}};
+  tx.oncomplete=()=>{try{resolve(validateBackup({format:'meal-prep-manager',formatVersion:1,schemaVersion:SCHEMA_VERSION,appVersion:'1.1.0',exportedAt:new Date().toISOString(),data:Object.fromEntries(STORES.map((s,i)=>[s,reqs[i].result]))}));}catch(e){reject(e);}};
  });
 }
 export async function restoreBackup(candidate:Backup,expected:Backup):Promise<void>{

@@ -15,3 +15,6 @@ Architettura invariata: React/TypeScript/Vite, IndexedDB schema 1 (11 archivi), 
 Limiti: stime macro da PDF non ricalcolate; reparti euristici; riepilogo nutrizionale settimanale facoltativo non implementato; nessun cloud sync; iOS può eliminare storage; hosting gratuito subordinato alle condizioni del servizio. Test automatici principalmente di logica e build, non browser end-to-end. Nessuna scadenza alimentare dedotta automaticamente.
  
 Evoluzione approvata v1.1: rotazione per anzianità dei lotti, suggerimenti manuali, impegni virtuali; non inclusa in 1.0. Vedere ROADMAP_1.1.md. V1.2 riepilogo macro resta proposta.
+
+## Addendum approvato v1.1
+La nuova interfaccia chiara bianco/lilla/fucsia/viola sostituisce il tema scuro. Riepilogo FIFO fisico e suggerimenti al netto degli impegni virtuali; scelta e conferma del consumo sempre manuali. Nessun dato operativo aggiunto o modificato dal calcolo priorità. Vedi RELEASE_1.1.md.

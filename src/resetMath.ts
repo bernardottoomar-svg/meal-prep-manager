@@ -13,6 +13,6 @@ export function initialBackup(seed:SeedRecipe[],now:string):Backup{
  data.ingredients=[...ingredients.values()];
  data.settings=[{id:'preferences',theme:'dark',schemaVersion:1,excludedIngredients:[]},{id:'seed-recipes-v1',count:20}];
  if(seed.every(r=>typeof r.photo==='string'&&r.photo.startsWith('data:image/')))data.settings.push({id:CATALOGUE_MARKER,count:20});
- return validateBackup({format:'meal-prep-manager',formatVersion:1,schemaVersion:1,appVersion:'1.0.0',exportedAt:now,data});
+ return validateBackup({format:'meal-prep-manager',formatVersion:1,schemaVersion:1,appVersion:'1.1.0',exportedAt:now,data});
 }
 export function checkResetConfirmation(word:string,verified:boolean){if(word!=='RESET'||!verified)throw new Error('Conferma RESET e verifica il backup di sicurezza.');}

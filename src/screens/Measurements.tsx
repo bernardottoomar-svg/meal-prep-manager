@@ -15,8 +15,8 @@ function Plot({points,unit,label}:{points:Point[];unit:string;label:string}){
  const path=g.coords.map((p,i)=>(i?'L':'M')+p.x+' '+p.y).join(' ');
  return <><svg className="measure-chart" viewBox="0 0 320 180" role="img" aria-label={'Andamento '+label+', '+points.length+' rilevazioni in '+unit}>
  {[0,.5,1].map(t=>{const y=g.top+t*(g.height-g.top-g.bottom);return <g key={t}><line x1={g.left} x2={g.width-g.right} y1={y} y2={y} stroke="var(--line)"/><text x={g.left-5} y={y+4} textAnchor="end" fill="var(--muted)" fontSize="10">{fmt(g.high-(g.high-g.low)*t)}</text></g>;})}
- <path d={path} fill="none" stroke="#62dda4" strokeWidth="2.5" strokeLinejoin="round"/>
- {g.coords.map(p=><circle key={p.id} cx={p.x} cy={p.y} r="3.5" fill="#62dda4"><title>{shortDate(p.date)}: {fmt(p.value)} {unit}</title></circle>)}
+ <path d={path} fill="none" stroke="#7928FF" strokeWidth="2.5" strokeLinejoin="round"/>
+ {g.coords.map(p=><circle key={p.id} cx={p.x} cy={p.y} r="3.5" fill="#7928FF"><title>{shortDate(p.date)}: {fmt(p.value)} {unit}</title></circle>)}
  <text x={g.left} y="172" fontSize="10" fill="var(--muted)">{shortDate(points[0].date)}</text>{points.length>1&&<text x="308" y="172" textAnchor="end" fontSize="10" fill="var(--muted)">{shortDate(points[points.length-1].date)}</text>}
  </svg><small>Scala verticale adattata ai valori registrati. {points.length===1?'Aggiungi una seconda rilevazione per vedere una variazione.':''}</small></>;
 }

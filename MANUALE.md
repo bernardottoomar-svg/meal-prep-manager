@@ -17,3 +17,6 @@ Per partire da T0: esporta e conserva backup, apri Ripristina dati iniziali (T0)
  
 ## Limiti
 Primo accesso e aggiornamenti online; offline dopo cache pronta. Backup periodici necessari perché iOS può eliminare dati. Nessuna sincronizzazione automatica. Macro stimati dalle schede, non dieta prescritta. Non usare l'anzianità come garanzia di sicurezza alimentare.
+
+## Novità v1.1
+In Freezer, Priorità di consumo ordina tutte le ricette con saldo fisico positivo per il lotto più vecchio, anche quando interamente impegnato. Apri una riga per vedere i lotti. In Piano, scegli Dal freezer: i suggerimenti ordinano il primo lotto con porzioni libere dopo gli impegni virtuali FIFO, escludendo il pasto che stai modificando. Puoi scegliere qualsiasi ricetta disponibile nel menu; nessun suggerimento crea pasti o movimenti. Giorni trascorsi non sono scadenze. Nuovo tema chiaro; l'icona Home può restare quella precedente per cache iOS: non disinstallare per cambiarla.

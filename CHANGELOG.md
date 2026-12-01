@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0 — Rotation & Design
+
+- Priorità FIFO fisica nel freezer, anzianità in giorni e allocazione virtuale degli impegni; suggerimenti manuali nel calendario ordinati per primo lotto libero, senza doppio conteggio del pasto in modifica.
+- Restyling chiaro bianco/lilla/fucsia/viola, grafici, controlli, navigazione e icone PWA. Fucsia scurito per pulsanti con testo bianco.
+- Database e formato backup invariati; campo tema storico mantenuto per compatibilità, non governa il nuovo CSS. Nessun reset.
+
 ## 1.0.0 — 2026-12-01
 
 - Promozione della v0.9.2 collaudata a versione stabile; 18 test finali confermati dall'utente.
