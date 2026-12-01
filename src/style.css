@@ -5,3 +5,5 @@
 .recipe-form input[type=date]{min-width:0;max-width:100%;} .stats .card{min-width:0} .stats strong{font-variant-numeric:tabular-nums} .recipe-form select{min-width:0} 
 
 .day-count{font-size:10px;color:var(--muted)}.meal-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}.week-overview{display:grid;gap:6px;border-bottom:1px solid var(--line);padding-bottom:10px}.week-overview button{text-align:left;font-size:13px}.week-overview b{text-transform:capitalize}
+
+.measure-chart{width:100%;height:auto;display:block;max-height:300px}.measure-date{display:block;font-size:11px}.measure-history-toggle{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;width:100%;background:transparent;padding:4px 0}.measure-history-toggle span{font-size:12px;color:var(--muted)}.recipe-macros label{min-width:0}.recipe-macros input{min-width:0}

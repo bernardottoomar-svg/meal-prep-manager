@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.0
+
+- Misurazioni corporee: 12 parametri facoltativi, data, note, modifica/eliminazione, storico e grafici per parametro.
+- Variazioni dalla prima e precedente misura valida; filtri temporali grafico; dati mancanti non trattati come zero.
+- Persistenza locale, una rilevazione per data, controllo concorrenza, schema invariato.
+- Sei nuovi test di logica. Collaudo v0.5.1: tutti i 31 test confermati dall'utente.
+
 ## 0.5.1
 
 - Selezione ricette in Cucina mediante menu a tendina nativo, con aggiunta immediata e possibilità di selezionare ulteriori ricette.
