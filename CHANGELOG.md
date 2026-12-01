@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0
+
+- Calendario manuale pranzo/cena, pasti freezer/freschi/liberi, modifica e rimozione.
+- Conferma esplicita, scarico FIFO atomico, annullamento sullo stesso lotto, revisione anti-concorrenza.
+- Indicatori freezer collegati ai pasti programmati; panoramica settimanale.
+- Sei nuovi test di logica; schema IndexedDB invariato. Collaudo v0.3: 10 test confermati dall'utente.
+
 ## 0.3.0
 
 - Freezer: lotti datati, carichi, scarichi, rettifiche, storico e indicatori derivati per ricetta.

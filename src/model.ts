@@ -61,6 +61,9 @@ export interface Meal {
     state: 'planned' | 'consumed';
     notes?: string;
     movementId?: string;
+    revision?: number;
+    consumedAt?: string;
+    actualRecipeVersion?: number;
 }
 export interface PrepSession {
     id: string;

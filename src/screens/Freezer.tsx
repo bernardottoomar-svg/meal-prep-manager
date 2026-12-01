@@ -11,7 +11,7 @@ export function Freezer({recipes,meals}:{recipes:Recipe[];meals:Meal[]}){
  const lock=useRef(false),operation=useRef('');
  async function reload(){setData(await loadStock());}
  useEffect(()=>{let mounted=true;loadStock().then(d=>{if(mounted)setData(d);}).catch(e=>{if(mounted)setError(String(e));}).finally(()=>{if(mounted)setLoading(false);});return()=>{mounted=false;};},[]);
- const rows=inventory(data.batches,data.movements,data.meals.length?data.meals:meals);
+ const rows=inventory(data.batches,data.movements,data.meals);
  const totals=rows.reduce((s,x)=>({ready:s.ready+x.ready,planned:s.planned+x.planned,free:s.free+x.free,missing:s.missing+x.missing}),{ready:0,planned:0,free:0,missing:0});
  const label=(id:string)=>recipes.find(r=>r.id===id)?.name||data.versions.find(r=>r.id===id)?.name||id;
  const currentRecipe=recipes.find(r=>r.id===recipeId);
@@ -26,7 +26,7 @@ export function Freezer({recipes,meals}:{recipes:Recipe[];meals:Meal[]}){
  }catch(e){setError(e instanceof Error?e.message:String(e));}finally{lock.current=false;setBusy(false);}}
  if(loading)return <p>Caricamento inventario…</p>;
  return <><div className="stats">{[{n:'Pronti',v:totals.ready,c:'green'},{n:'Programmati',v:totals.planned,c:'amber'},{n:'Liberi',v:totals.free,c:'green'},{n:'Da preparare',v:totals.missing,c:'red'}].map(x=><div className="card" key={x.n}><small>{x.n}</small><strong className={x.c}>{x.v}</strong></div>)}</div>
- <small>Pronti = porzioni fisiche. Programmati = impegni del calendario (attivo dalla v0.4). Liberi e carenze calcolati per ricetta.</small>
+ <small>Pronti = porzioni fisiche. Programmati = impegni non ancora consumati del calendario. Liberi e carenze calcolati per ricetta.</small>
  {error&&<p role="alert" className="red">{error}</p>}{notice&&<p role="status" className="green">{notice}</p>}
  {form?<form className="recipe-form" onSubmit={e=>{e.preventDefault();void submit();}}><section className="card"><div className="subheading"><h3>{form==='new'?'Nuovo lotto':'Movimento lotto'}</h3><button type="button" disabled={busy} onClick={()=>{setForm(null);setError('');}}>Annulla</button></div>
  {form==='new'?<><label>Ricetta<select required value={recipeId} onChange={e=>setRecipeId(e.target.value)}><option value="">Seleziona</option>{recipes.filter(r=>!r.archived).map(r=><option key={r.id} value={r.id}>{r.name}</option>)}</select></label><label>Data preparazione<input required type="date" max={dateKey(new Date())} value={date} onChange={e=>setDate(e.target.value)}/></label></>:<><p>{selectedBatch?label(selectedBatch.recipeId):''} · {selectedBatch?.preparedOn}</p><small>Saldo attuale: {balance(batchId,data.movements)}</small><label>Operazione<select value={mode} onChange={e=>setMode(e.target.value as typeof mode)}><option value="remove">Scarica porzioni</option><option value="add">Aggiungi al lotto</option><option value="set">Rettifica saldo</option></select></label><label>Motivo<input required value={reason} onChange={e=>setReason(e.target.value)} placeholder="Es. consumato, regalato, errore inventario"/></label></>}
