@@ -1,0 +1,3 @@
+import React, { useState } from "react";
+import { Icon, Empty } from "../components/ui";
+export function Prep() { return <><Empty icon="pot" title="Nessuna sessione di cucina">Le sessioni e la lista della spesa saranno disponibili nella v0.5.</Empty><div className="card"><h3>Come funzionerà</h3>{['Seleziona le ricette e le porzioni', 'Genera la lista della spesa', 'Spunta gli acquisti', 'Conferma le porzioni congelate'].map((s, i) => <div className="metric" key={s}><span className="green">0{i + 1}</span> {s}</div>)}</div><button disabled className="outline">＋ Nuova preparazione · v0.5</button></>; }

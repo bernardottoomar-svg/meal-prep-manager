@@ -1,0 +1,6 @@
+import React, { useState } from "react";
+import { Icon, Empty } from "../components/ui";
+import type { Recipe } from "../model.ts";
+export function Recipes({ recipes }: {
+    recipes: Recipe[];
+}) { const [query, setQuery] = useState(''); const [category, setCategory] = useState('Tutte'); const list = recipes.filter(r => !r.archived && r.name.toLowerCase().includes(query.toLowerCase()) && (category === 'Tutte' || r.category === category)); return <><div className="subheading"><p>{recipes.length} ricette nel database</p><button disabled>＋ Nuova · v0.2</button></div><input aria-label="Cerca ricette" placeholder="Cerca una ricetta…" value={query} onChange={e => setQuery(e.target.value)}/><div className="chips">{['Tutte', 'Riso', 'Pasta', 'Cous cous', 'Altro'].map(c => <button key={c} aria-pressed={category === c} className={category === c ? 'active' : ''} onClick={() => setCategory(c)}>{c}</button>)}</div>{list.length ? list.map(r => <section className="card" key={r.id + '-' + r.version}><small className="green">{r.category}</small><h3>{r.name}</h3><p>{r.basePortions} porzioni base</p></section>) : <Empty icon="book" title={recipes.length ? 'Nessun risultato' : 'Ricettario da importare'}>{recipes.length ? 'Modifica i filtri.' : 'Le 20 schede originali saranno importate nella v0.2.'}</Empty>}</>; }

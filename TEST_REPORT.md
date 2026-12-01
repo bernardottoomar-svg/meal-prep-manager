@@ -1,0 +1,26 @@
+# Rapporto test — app v0.1.0
+
+## Eseguiti con esito positivo
+
+- npm test: 3 test automatici passati (lunedì–domenica, passaggio anno, settimana precedente). Rieseguiti prima del caricamento con Node 22.16.0.
+- Compilazione TypeScript strict dei moduli indipendenti db.ts, calendar.ts, model.ts con tsc disponibile localmente.
+- Transpilazione sintattica TS/TSX dei file sorgenti con TypeScript locale (non equivale a type-check completo).
+
+## Non verificati / bloccati
+
+- Accesso al registro npm nell'ambiente locale: EAI_AGAIN. Dipendenze non installate; npm run build, type-check integrale, test UI non eseguiti localmente. Il workflow GitHub Actions esegue test e build prima della pubblicazione.
+- Test IndexedDB in Chromium: navigazione bloccata dalla policy dell'ambiente (ERR_BLOCKED_BY_ADMINISTRATOR), sia in locale sia con URL di prova intercettato. Nessuna conferma di persistenza reale.
+- Safari iPhone, offline, manifest, backup, integrità transazioni: non verificati, in parte fuori dal rilascio v0.1.
+
+## Test di accettazione da svolgere dopo npm install
+
+1. npm run build deve completarsi senza errori.
+2. Aprire npm run dev: il titolo iniziale è Piano alimentare; nessun pasto o scorta di esempio.
+3. Selezionare ciascuna delle cinque sezioni; verificare titolo e tab attivo; verificare assenza di overflow orizzontale a 320/390/430 px.
+4. Cambiare settimana, selezionare un giorno, tornare a oggi; verificare giorni, mese e anno.
+5. Aprire e chiudere impostazioni; verificare versione e tema.
+6. In DevTools > Application > IndexedDB, verificare gli 11 store e il record preferences. Verificare che ricette, pasti, lotti e misure siano inizialmente vuoti; ricaricare e verificare la permanenza delle preferenze.
+7. Verificare che le azioni non implementate siano disabilitate; nessuna modifica involontaria dei dati.
+8. Solo in un profilo di test separato, inserire un record fittizio tramite DevTools o console in un object store, ricaricare e verificarne la persistenza; rimuovere i dati di test.
+
+T01–T08 del Master restano criteri dell'MVP e non sono dichiarati superati da questo rilascio.

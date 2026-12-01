@@ -1,0 +1,24 @@
+import { Calendar } from "./screens/Calendar";
+import { Recipes } from "./screens/Recipes";
+import { Freezer } from "./screens/Freezer";
+import { Measurements } from "./screens/Measurements";
+import { Prep } from "./screens/Prep";
+import { Icon } from "./components/ui";
+import React, { useEffect, useState } from 'react';
+import { createRoot } from 'react-dom/client';
+import { openDatabase, readAll } from './db.ts';
+import type { Section, Recipe, Meal } from './model.ts';
+import './style.css';
+const nav: {
+    id: Section;
+    label: string;
+    title: string;
+    icon: string;
+}[] = [{ id: 'recipes', label: 'Ricette', title: 'Ricettario', icon: 'book' }, { id: 'freezer', label: 'Freezer', title: 'Freezer', icon: 'snow' }, { id: 'plan', label: 'Piano', title: 'Piano alimentare', icon: 'calendar' }, { id: 'measurements', label: 'Misure', title: 'Misurazioni', icon: 'chart' }, { id: 'prep', label: 'Cucina', title: 'Preparazioni', icon: 'pot' }];
+function App() { const [section, setSection] = useState<Section>('plan'); const [settings, setSettings] = useState(false); const [db, setDb] = useState('Connessione al database…'); const [recipes, setRecipes] = useState<Recipe[]>([]); const [meals, setMeals] = useState<Meal[]>([]); useEffect(() => { let mounted = true; openDatabase().then(async () => { const [r, m] = await Promise.all([readAll<Recipe>('recipes'), readAll<Meal>('meal_plan')]); if (mounted) {
+    setRecipes(r);
+    setMeals(m);
+    setDb('Database locale pronto');
+} }).catch(() => { if (mounted)
+    setDb('Database non disponibile'); }); return () => { mounted = false; }; }, []); return <div className="app"><header><div><div className="brand">MEAL PREP MANAGER</div><h1>{nav.find(n => n.id === section)?.title}</h1></div><button className="icon-button" aria-label="Impostazioni" onClick={() => setSettings(true)}><Icon name="settings"/></button></header><main><div className="release"><span>v0.1 · Struttura iniziale</span><span>{db}</span></div>{section === 'plan' ? <Calendar meals={meals}/> : section === 'recipes' ? <Recipes recipes={recipes}/> : section === 'freezer' ? <Freezer /> : section === 'measurements' ? <Measurements /> : <Prep />}</main><nav aria-label="Sezioni">{nav.map(n => <button key={n.id} aria-current={section === n.id ? 'page' : undefined} className={section === n.id ? 'selected' : ''} onClick={() => setSection(n.id)}><Icon name={n.icon}/><span>{n.label}</span></button>)}</nav>{settings && <div className="overlay" onClick={() => setSettings(false)}><section role="dialog" aria-modal="true" aria-label="Impostazioni" className="sheet" onClick={e => e.stopPropagation()}><div className="subheading"><h2>Impostazioni</h2><button autoFocus onClick={() => setSettings(false)}>Chiudi</button></div><div className="metric">Tema <span>Scuro</span></div><div className="metric">Versione <span>0.1.0</span></div><p>{db}. Backup e ripristino previsti nella v0.7. Installazione e offline nella v0.8.</p><button disabled className="outline">Esporta backup JSON · v0.7</button></section></div>}</div>; }
+createRoot(document.getElementById('root')!).render(<App />);

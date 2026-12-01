@@ -1,0 +1,3 @@
+import React, { useState } from "react";
+import { Icon, Empty } from "../components/ui";
+export function Measurements() { return <><section className="card"><small>Ultimo peso registrato</small><div className="big">— kg</div><p>Nessuna rilevazione</p></section><section className="card"><h3>Andamento del peso</h3><div className="chart-placeholder">In attesa di rilevazioni</div></section><section className="card"><h3>Circonferenze corporee</h3>{['Petto', 'Vita', 'Addome', 'Fianchi', 'Bicipiti', 'Cosce', 'Polpacci', 'Massa grassa'].map(n => <div className="metric" key={n}>{n}<span>— {n === 'Massa grassa' ? '%' : 'cm'}</span></div>)}</section><button disabled className="outline">＋ Nuova rilevazione · v0.6</button></>; }
