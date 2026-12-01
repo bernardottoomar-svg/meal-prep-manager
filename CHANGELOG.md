@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.0
+
+- Backup JSON integrale di tutti gli 11 archivi e verifica preventiva di formato, dati e riferimenti.
+- Ripristino sostitutivo atomico con copia di sicurezza richiesta e controllo modifiche concorrenti.
+- Sei nuovi test di validazione; collaudo v0.6: 28 test confermati dall'utente.
+
 ## 0.6.0
 
 - Misurazioni corporee: 12 parametri facoltativi, data, note, modifica/eliminazione, storico e grafici per parametro.

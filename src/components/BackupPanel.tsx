@@ -1,0 +1,18 @@
+import React,{useState,useRef} from 'react';
+import {exportBackup,downloadBackup,restoreBackup} from '../backupStore';
+import {parseBackup,backupStores} from '../backupMath';
+import type {Backup} from '../backupMath';
+const labels:Record<string,string>={recipes:'Versioni ricette',ingredients:'Ingredienti',recipe_ingredients:'Ingredienti ricette',freezer_batches:'Lotti freezer',stock_movements:'Movimenti freezer',meal_plan:'Pasti',prep_sessions:'Sessioni cucina',prep_items:'Preparazioni',shopping_lists:'Liste spesa',measurements:'Misurazioni',settings:'Preferenze e metadati'};
+export function BackupPanel({onBusy,onRestored}:{onBusy:(b:boolean)=>void;onRestored:()=>void}){
+ const [candidate,setCandidate]=useState<Backup|null>(null),[safety,setSafety]=useState<Backup|null>(null),[confirmed,setConfirmed]=useState(false),[busy,setBusy]=useState(false),[error,setError]=useState(''),[notice,setNotice]=useState('');const lock=useRef(false);
+ async function run(fn:()=>Promise<void>){if(lock.current)return;lock.current=true;setBusy(true);onBusy(true);setError('');setNotice('');try{await fn();}catch(e){setError(e instanceof Error?e.message:String(e));}finally{lock.current=false;setBusy(false);onBusy(false);}}
+ return <div className="backup-panel recipe-form"><h3>Backup e ripristino</h3><small>Il file JSON contiene tutti i dati locali, incluse foto personali e misure corporee. Non è cifrato: conservalo in File o in un archivio privato. Non inviarlo a GitHub.</small>
+ {error&&<p role="alert" className="red">{error}</p>}{notice&&<p role="status" className="green">{notice}</p>}
+ <button className="primary" disabled={busy} onClick={()=>void run(async()=>{downloadBackup(await exportBackup());setNotice('Download richiesto. Verifica il file nell’app File.');})}>Esporta backup JSON</button>
+ <label>Seleziona backup da ripristinare<input type="file" accept=".json,application/json" disabled={busy} onChange={e=>{const file=e.target.files?.[0];e.target.value='';setCandidate(null);setSafety(null);setConfirmed(false);if(file)void run(async()=>{if(file.size>100*1024*1024)throw new Error('File superiore a 100 MB.');setCandidate(parseBackup(await file.text()));setNotice('File verificato. Nessun dato modificato.');});}}/></label>
+ {candidate&&<><section className="card"><h3>Anteprima backup</h3><small>Esportato: {new Date(candidate.exportedAt).toLocaleString('it-IT')} · v{candidate.appVersion}</small>{backupStores.map(s=><div className="metric" key={s}><span>{labels[s]}</span><b>{candidate.data[s].length}</b></div>)}</section>
+ <p className="amber">Il ripristino sostituisce tutti i dati attuali, non li unisce. Chiudi eventuali altre schede dell'app prima di procedere.</p><button disabled={busy} onClick={()=>void run(async()=>{const b=await exportBackup();downloadBackup(b);setSafety(b);setConfirmed(false);setNotice('Download di sicurezza richiesto. Verifica che il file sia salvato.');})}>Scarica copia di sicurezza attuale</button>
+ {safety&&<label className="inline-label"><input type="checkbox" checked={confirmed} disabled={busy} onChange={e=>setConfirmed(e.target.checked)}/> Ho verificato la copia di sicurezza e accetto di sostituire tutti i dati.</label>}
+ <button disabled={busy||!safety||!confirmed} className="primary" onClick={()=>{if(safety&&window.confirm('Sostituire tutti i dati con il backup selezionato?'))void run(async()=>{await restoreBackup(candidate,safety);onRestored();});}}>Ripristina tutti i dati</button><button disabled={busy} onClick={()=>{setCandidate(null);setSafety(null);setConfirmed(false);setNotice('');}}>Annulla ripristino</button></>}
+ </div>;
+}
