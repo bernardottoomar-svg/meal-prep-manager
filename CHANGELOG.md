@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.1
+
+- Selezione ricette in Cucina mediante menu a tendina nativo, con aggiunta immediata e possibilità di selezionare ulteriori ricette.
+- Ricette già selezionate escluse dal menu; rimozione e quantità modificabili come prima. Nessuna modifica al database, alla lista spesa o alle scorte.
+- Collaudo visuale iPhone e selezione multipla da confermare.
+
 ## 0.5.0
 
 - Sessioni cucina, selezione ricette/versioni, porzioni previste, modifica prima dell'avvio e annullamento.

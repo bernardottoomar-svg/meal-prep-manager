@@ -1,0 +1,3 @@
+# v0.5.1 — Selezione compatta ricette
+
+Richiesta utente: sostituire i pulsanti con + nella creazione/modifica sessione con un elenco a discesa. Scelta implementativa: select nativo iPhone, aggiunta immediata di una ricetta per volta, ricette già scelte nascoste dal menu, porzioni base precompilate come prima. La rimozione riabilita la ricetta nel menu. Nessuna modifica alla persistenza o ai calcoli. Collaudo manuale: scegliere due ricette, cambiare porzioni, rimuoverne una, riselezionarla e salvare verificando la lista della spesa. Ripetere in modifica sessione. Test automatici preesistenti eseguiti dalla pipeline.
