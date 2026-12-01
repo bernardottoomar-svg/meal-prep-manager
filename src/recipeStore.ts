@@ -1,14 +1,16 @@
-import seed from './data/recipes.json';
+import {catalogue as seed} from './data/catalogue';
+import {CATALOGUE_MARKER} from './resetMath';
+import {department} from './shoppingDepartment';
 import {openDatabase,readAll} from './db';
 import type {Recipe,Ingredient,RecipeIngredient} from './model';
-import {latestRecipes,normalizedName} from './recipeMath';
-export interface Item {name:string;quantity:number|null;unit:string;optional:boolean;}
+import {latestRecipes,normalizedName,validQuantity} from './recipeMath';
+export interface Item {name:string;quantity:number|null;quantityMax?:number;unit:string;optional:boolean;}
 export interface FullRecipe extends Recipe {items:Item[];}
 const clean=(r:FullRecipe):FullRecipe=>{
  const name=r.name.trim(),category=r.category.trim();
  if(r.rating!==undefined&&(!Number.isInteger(r.rating)||r.rating<1||r.rating>5))throw new Error('Valutazione da 1 a 5.');
  if(!name||!category||!Number.isInteger(r.basePortions)||r.basePortions<1)throw new Error('Nome, categoria e porzioni base validi sono obbligatori.');
- if(!r.items.length||r.items.some(i=>!i.name.trim()||!i.unit.trim()||(i.quantity!==null&&(!Number.isFinite(i.quantity)||i.quantity<=0))))throw new Error('Controlla ingredienti, quantità e unità.');
+ if(!r.items.length||r.items.some(i=>!i.name.trim()||!i.unit.trim()||!validQuantity(i.quantity,i.quantityMax)))throw new Error('Controlla ingredienti, quantità e unità.');
  if(Object.values(r.macros).some(v=>v!==null&&(!Number.isFinite(v)||v<0)))throw new Error('Controlla i valori nutrizionali.');
  return {...r,name,category,items:r.items.map(i=>({...i,name:i.name.trim(),unit:i.unit.trim()}))};
 };
@@ -17,9 +19,9 @@ function writeRecipe(tx:IDBTransaction,r:FullRecipe){
  tx.objectStore('recipes').add(recipe);
  items.forEach((i,n)=>{
   const ingredientId=normalizedName(i.name);
-  const ingredient:Ingredient={id:ingredientId,name:i.name,department:'Altro'};
+  const ingredient:Ingredient={id:ingredientId,name:i.name,department:department(i.name)};
   tx.objectStore('ingredients').put(ingredient);
-  const link:RecipeIngredient={id:r.id+':'+r.version+':'+n,recipeId:r.id,recipeVersion:r.version,ingredientId,quantity:i.quantity,unit:i.unit,optional:i.optional,note:i.name};
+  const link:RecipeIngredient={id:r.id+':'+r.version+':'+n,recipeId:r.id,recipeVersion:r.version,ingredientId,quantity:i.quantity,quantityMax:i.quantityMax,unit:i.unit,optional:i.optional,note:i.name};
   tx.objectStore('recipe_ingredients').add(link);
  });
 }
@@ -30,7 +32,7 @@ export async function initializeRecipes():Promise<void>{
   const settings=tx.objectStore('settings');
   const req=settings.get('seed-recipes-v1');
   tx.oncomplete=()=>resolve();tx.onabort=()=>reject(tx.error||new Error('Importazione annullata'));tx.onerror=()=>{};
-  req.onsuccess=()=>{if(req.result)return;try{for(const r of seed)writeRecipe(tx,r);settings.put({id:'seed-recipes-v1',count:seed.length});}catch(e){tx.abort();reject(e);}};
+  req.onsuccess=()=>{if(req.result)return;try{for(const r of seed)writeRecipe(tx,r);settings.put({id:'seed-recipes-v1',count:seed.length});settings.put({id:CATALOGUE_MARKER,count:seed.length});}catch(e){tx.abort();reject(e);}};
  });
 }
 export async function listRecipes():Promise<FullRecipe[]>{
@@ -41,7 +43,7 @@ export async function listRecipes():Promise<FullRecipe[]>{
   tx.onabort=()=>reject(tx.error);tx.onerror=()=>{};
   tx.oncomplete=()=>{
    const names=new Map((b.result as Ingredient[]).map(i=>[i.id,i.name]));
-   resolve(latestRecipes(a.result as Recipe[]).map(r=>({...r,items:(c.result as RecipeIngredient[]).filter(i=>i.recipeId===r.id&&i.recipeVersion===r.version).map(i=>({name:i.note||names.get(i.ingredientId)||i.ingredientId,quantity:i.quantity,unit:i.unit,optional:i.optional}))})).sort((a,b)=>a.id.localeCompare(b.id)));
+   resolve(latestRecipes(a.result as Recipe[]).map(r=>({...r,items:(c.result as RecipeIngredient[]).filter(i=>i.recipeId===r.id&&i.recipeVersion===r.version).map(i=>({name:i.note||names.get(i.ingredientId)||i.ingredientId,quantity:i.quantity,quantityMax:i.quantityMax,unit:i.unit,optional:i.optional}))})).sort((a,b)=>a.id.localeCompare(b.id)));
   };
  });
 }

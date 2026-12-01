@@ -13,11 +13,15 @@
     },
     "archived": false,
     "procedure": [
-      "Cuoci il riso al dente e sgrana. Arrostisci broccoli a 210 °C per 15–20 min con parte dell'olio. Rosola pollo con aglio e zenzero fino a 74 °C al cuore. Strapazza completamente le uova. Salta tutto con soia e olio rimanente, mantenendo asciutto."
+      "Cuoci il riso al dente, sgrana e tieni separato.",
+      "Arrostisci i broccoli a 210 °C, circa 15–20 min, con parte dell’olio.",
+      "Rosola il pollo a bocconcini con aglio e zenzero; cuoci bene fino a 74 °C al cuore.",
+      "Strapazza completamente le uova in padella.",
+      "Salta riso, pollo, broccoli e uova con soia e olio rimanente, mantenendo il piatto asciutto."
     ],
-    "storage": "Raffredda in contenitori bassi; riso in frigo idealmente entro 1 ora. Dividi a freddo in 5 buste 20×30, lascia 6–8 cm liberi, sigilla e congela a −18 °C.",
-    "reheat": "Scongela in frigo e riscalda una sola volta a 74 °C al centro. Allergeni: uovo, soia.",
-    "notes": "Fonte: Scheda_01.pdf · 35–45 min · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Stendi il riso e gli altri ingredienti in contenitori bassi. Metti il riso in frigorifero preferibilmente entro 1 ora; evita soste a temperatura ambiente.\n2 PORZIONA Da freddo, dividi in 5 pasti. Per buste 20 × 30 cm usa uno strato sottile e lascia 6–8 cm di bordo pulito; precongela se necessario.\n3 SIGILLA E CONGELA Usa buste idonee agli alimenti, sigilla e congela subito a −18 °C. Scrivi nome, data, porzione e allergeni (uovo, soia).",
+    "reheat": "Scongela in frigo, non sul banco. Riscalda fino a ben caldo al centro (74 °C); non riscaldare il riso più volte.",
+    "notes": "Fonte: Scheda_01.pdf · 35–45 MIN · Valori per porzione stimati da ingredienti crudi; ricontrollare le etichette.",
     "items": [
       {
         "name": "Riso basmati secco",
@@ -38,7 +42,7 @@
         "optional": false
       },
       {
-        "name": "Uova",
+        "name": "Uova medie",
         "quantity": 5,
         "unit": "pz",
         "optional": false
@@ -77,11 +81,15 @@
     },
     "archived": false,
     "procedure": [
-      "Arrostisci peperoni a 210 °C 20–25 min con aglio e olio, frulla senza acqua. Elimina coste del cavolo e salta. Rosola lonza con paprika fino a cottura completa. Cuoci pasta 2 min meno del previsto, condisci e incorpora Parmigiano. Restringi il fondo."
+      "Arrostisci i peperoni a 210 °C per 20–25 min con aglio e parte dell’olio; frullali in crema densa, senza acqua.",
+      "Elimina le coste dure del cavolo nero, affettalo e saltalo finché perde l’acqua.",
+      "Taglia la lonza a bocconcini: rosola con l’olio rimasto e paprika, poi cuoci bene fino al cuore.",
+      "Cuoci la pasta 2 min meno del tempo indicato, scolala e condiscila con la crema, il cavolo e la lonza.",
+      "Incorpora il Parmigiano. Mescola e fai restringere: il fondo deve essere cremoso, senza liquido libero."
     ],
-    "storage": "Raffredda rapidamente in contenitori bassi e refrigera entro 2 ore. Porziona a freddo, precongela se morbido, sigilla e congela a −18 °C.",
-    "reheat": "Scongela in frigo, scalda a 74 °C; poca acqua solo al consumo. Allergeni: glutine, latte.",
-    "notes": "Fonte: Scheda_02.pdf · 40–45 min · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Stendi la pasta condita in contenitori bassi; raffredda rapidamente e metti in frigorifero entro 2 ore dalla cottura.\n2 PORZIONA Da freddo, dividi in 5 pasti. Usa buste 20 × 30 cm lasciando 6–8 cm di bordo pulito. Se troppo morbida, precongela.\n3 SIGILLA E CONGELA Sigilla le buste per alimenti e congela subito a −18 °C. Etichetta con nome, data e allergeni (glutine, latte).",
+    "reheat": "Scongela in frigorifero e scalda bene al centro (74 °C). In padella aggiungi poca acqua solo al momento del consumo.",
+    "notes": "Fonte: Scheda_02.pdf · 40–45 MIN · Valori per porzione stimati da ingredienti crudi; ricontrollare le etichette.",
     "items": [
       {
         "name": "Pasta corta secca",
@@ -141,11 +149,15 @@
     },
     "archived": false,
     "procedure": [
-      "Arrostisci cavolfiore con olio e spezie a 210 °C 20–25 min. Mescola manzo con cipolla, aglio, spezie e prezzemolo, forma 15–20 kofta. Rosola fino a 71 °C. Reidrata cous cous secondo confezione, unisci ceci, prezzemolo e olio; aggiungi cavolfiore, kofta e scorza di limone."
+      "Dividi il cavolfiore in cimette, condisci con parte dell’olio, cumino e paprika. Arrostisci a 210 °C per 20–25 min, finché dorato.",
+      "Mescola il macinato con cipolla grattugiata, aglio, cumino, paprika e prezzemolo; forma 15–20 kofta piccole.",
+      "Rosola le kofta in padella con parte dell’olio; cuoci completamente fino ad almeno 71 °C al cuore.",
+      "Reidrata il cous cous con acqua calda secondo la confezione; sgrana bene. Unisci ceci scolati, prezzemolo e olio rimasto.",
+      "Aggiungi il cavolfiore al cous cous e ripartisci le kofta. Insaporisci con scorza di limone; niente salse liquide."
     ],
-    "storage": "Raffredda rapidamente in contenitori bassi e refrigera entro 2 ore. Dividi a freddo, precongela se necessario e congela sottovuoto a −18 °C.",
-    "reheat": "Scongela in frigo, scalda a 74 °C; poca acqua solo al consumo. Allergene: glutine.",
-    "notes": "Fonte: Scheda_03.pdf · 35–40 min · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Stendi subito cous cous, cavolfiore e kofta in contenitori bassi. Raffredda rapidamente e riponi in frigorifero entro 2 ore.\n2 PORZIONA A freddo dividi in 5 pasti; nelle buste 20 × 30 cm lascia 6–8 cm di bordo pulito. Precongela se serve per non schiacciare le kofta.\n3 SIGILLA E CONGELA Sigilla da freddo, poi congela subito a −18 °C. Etichetta nome e data; allergene: glutine (semola).",
+    "reheat": "Scongela in frigorifero. Riscalda bene al centro (74 °C); aggiungi poca acqua al cous cous solo durante il riscaldamento.",
+    "notes": "Fonte: Scheda_03.pdf · 35–40 MIN · Valori per porzione stimati da ingredienti crudi; ricontrollare le etichette.",
     "items": [
       {
         "name": "Cous cous di semola secco",
@@ -205,11 +217,15 @@
     },
     "archived": false,
     "procedure": [
-      "Cuoci riso al dente senza olio extra. Rosola pollo con curry, aglio e zenzero. Aggiungi cipolla, zucchine e piselli, salta a fiamma viva. Versa cocco, restringi 5–8 min, pollo a 74 °C. Dividi riso e curry affiancati; lime fresco dopo riscaldamento."
+      "Cuoci il basmati leggermente al dente e sgranalo bene. Non aggiungere olio extra.",
+      "Taglia il pollo a bocconcini e condisci con curry, aglio e zenzero. Rosola con parte dell’olio in una padella ampia.",
+      "Aggiungi cipolla, zucchine a cubetti e piselli. Salta a fiamma vivace per ridurre l’acqua delle verdure.",
+      "Versa il latte di cocco e restringi per 5–8 min: salsa densa, non brodosa. Porta il pollo a 74 °C al cuore.",
+      "Dividi riso e curry in 5 porzioni, affiancati. Aggiungi lime fresco dopo il riscaldamento."
     ],
-    "storage": "Raffredda separatamente, riso in frigo idealmente entro 1 ora. Porziona freddo, precongela curry se morbido e congela sottovuoto a −18 °C.",
-    "reheat": "Scongela in frigo, scalda una volta a 74 °C e mescola la crema.",
-    "notes": "Fonte: Scheda_04.pdf · 35–40 min · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Stendi subito riso e curry in contenitori bassi separati. Raffredda rapidamente; metti il riso in frigorifero idealmente entro 1 ora.\n2 PORZIONA Da freddi, distribuisci in 5 buste 20 × 30 cm, con 6–8 cm di bordo pulito. Precongela il curry se troppo morbido.\n3 SIGILLA E CONGELA Sigilla da freddo e congela subito a −18 °C. Etichetta nome e data. La crema di cocco può separarsi leggermente.",
+    "reheat": "Scongela in frigorifero. Riscalda una sola volta fino a 74 °C al centro, mescolando per riunire la crema.",
+    "notes": "Fonte: Scheda_04.pdf · 35–40 MIN · Valori stimati per porzione su ingredienti crudi; verificare le etichette.",
     "items": [
       {
         "name": "Riso basmati secco",
@@ -275,11 +291,15 @@
     },
     "archived": false,
     "procedure": [
-      "Stufa porri con olio e poca acqua 10–12 min; frullane metà. Cuoci spinaci e asciuga bene. Rosola salmone a cubetti fino a cottura completa. Cuoci pasta 2 min meno, unisci crema, spinaci e salmone; completa con scorza, pepe e prezzemolo."
+      "Affetta finemente i porri. Cuocili con l’olio e poca acqua per 10–12 min; frullane metà per una crema densa.",
+      "Cuoci gli spinaci a parte e fai evaporare l’acqua. Se surgelati, scolali e strizzali bene.",
+      "Taglia il salmone a cubetti e rosolalo in padella antiaderente; portalo a completa cottura, senza asciugarlo troppo.",
+      "Cuoci la pasta 2 min meno del tempo indicato. Scolala e mescola con crema di porri, spinaci e salmone.",
+      "Completa con scorza di limone, pepe e prezzemolo. Distribuisci in 5 porzioni con condimento aderente, senza brodo."
     ],
-    "storage": "Raffredda in contenitori bassi, refrigera entro 2 ore. Porziona, precongela brevemente e congela sottovuoto a −18 °C. Preferibilmente entro 1–2 mesi per qualità.",
-    "reheat": "Scongela in frigo, scalda a 74 °C, mescola delicatamente e aggiungi limone fresco.",
-    "notes": "Fonte: Scheda_05.pdf · 35–40 min · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Dividi subito in contenitori bassi; raffredda rapidamente e riponi in frigorifero entro 2 ore dalla cottura.\n2 PORZIONA Da fredda, dividi in 5 buste 20 × 30 cm; lascia 6–8 cm per saldare. Precongela brevemente per non schiacciare il salmone.\n3 SIGILLA E CONGELA Sigilla la pasta fredda e congela subito a −18 °C. Segna nome e data; per qualità, consumare preferibilmente entro 1–2 mesi.",
+    "reheat": "Scongela in frigorifero e riscalda bene fino a 74 °C al centro. Mescola delicatamente; aggiungi limone fresco al servizio.",
+    "notes": "Fonte: Scheda_05.pdf · 35–40 MIN · Valori stimati per porzione su ingredienti crudi; verificare le etichette.",
     "items": [
       {
         "name": "Pasta corta secca (fusilli)",
@@ -313,9 +333,10 @@
       },
       {
         "name": "Limone, scorza",
-        "quantity": null,
-        "unit": "1–2 pz",
-        "optional": false
+        "quantity": 1,
+        "unit": "pz",
+        "optional": false,
+        "quantityMax": 2
       },
       {
         "name": "Aglio, pepe, prezzemolo",
@@ -339,11 +360,15 @@
     },
     "archived": false,
     "procedure": [
-      "Rosola manzo senza grassi extra con spezie, fino a 71 °C. Salta peperoni e cipolla con olio. Cuoci riso e unisci fagioli scolati. Raffredda ripieni; farcisci ogni tortilla con 20 g cheddar e un quinto degli altri ingredienti. Arrotola senza salse liquide o verdure fresche."
+      "Rosola il manzo in padella ben calda senza aggiungere grassi extra. Unisci paprika, cumino, aglio e origano; cuoci fino a 71 °C al cuore e asciuga il fondo.",
+      "Salta peperoni e cipolla a dadini con i 5 g di olio, finché dorati e senza acqua residua.",
+      "Cuoci il basmati e sgranalo; scola molto bene i fagioli e mescolali al riso con poco cumino.",
+      "Raffredda velocemente i ripieni in recipienti bassi. Distribuisci su ogni tortilla 20 g di cheddar e 1/5 degli altri ingredienti, tutti freddi.",
+      "Piega i lati e arrotola stretto. Non aggiungere pomodoro fresco, lattuga o salse liquide. Dora la tortilla solo al consumo."
     ],
-    "storage": "Raffredda separatamente, riso in frigo idealmente entro 1 ora. Farcisci freddo, precongela separatamente, imbusta uno per busta e congela a −18 °C.",
-    "reheat": "Scongela in frigo, scalda a 74 °C e tosta in padella o air fryer. Preferibilmente entro 2–3 mesi.",
-    "notes": "Fonte: Scheda_06.pdf · 40–50 min · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Stendi separatamente riso, manzo e verdure in contenitori bassi; refrigera rapidamente. Metti il riso in frigorifero idealmente entro 1 ora.\n2 ASSEMBLA Farcisci con ripieno freddo; precongela i burritos su un vassoio, separati, finché mantengono la forma. Prova che entrino nelle buste.\n3 SOTTOVUOTO Inserisci 1 burrito per busta 20 × 30 cm; lascia 6–8 cm puliti per saldare. Aspira delicatamente, sigilla e congela a −18 °C.",
+    "reheat": "Scongela in frigorifero; riscalda fino a 74 °C al centro, poi tosta in padella o friggitrice ad aria. Consuma preferibilmente entro 2–3 mesi.",
+    "notes": "Fonte: Scheda_06.pdf · 40–50 MIN · Macro indicativi per burrito: verificare soprattutto le etichette delle tortillas.",
     "items": [
       {
         "name": "Tortillas grandi (5 × 65 g)",
@@ -352,7 +377,7 @@
         "optional": false
       },
       {
-        "name": "Macinato bovino magro 5%",
+        "name": "Manzo macinato magro (5%)",
         "quantity": 575,
         "unit": "g",
         "optional": false
@@ -364,7 +389,7 @@
         "optional": false
       },
       {
-        "name": "Fagioli neri cotti scolati",
+        "name": "Fagioli neri cotti, scolati",
         "quantity": 400,
         "unit": "g",
         "optional": false
@@ -415,11 +440,15 @@
     },
     "archived": false,
     "procedure": [
-      "Arrostisci broccoli a 210 °C 18–22 min. Mescola pollo con aromi e metà amido; forma 20 polpette. Rosola fino a 74 °C. Scalda teriyaki con amido restante fino a glassa densa. Cuoci riso e dividi con broccoli e 4 polpette per porzione; sesamo."
+      "Taglia i broccoli a cimette; condisci con parte dell’olio e arrostisci a 210 °C per 18–22 min, finché dorati.",
+      "Mescola il pollo macinato con aglio, zenzero, pepe e metà dell’amido. Forma 20 polpette piccole, senza compattarle troppo.",
+      "Rosola le polpette con l’olio rimasto; cuoci completamente fino a 74 °C al cuore. Usa più riprese se la padella è piccola.",
+      "Scalda teriyaki zero con poco liquido e l’amido rimasto, fino a glassa densa. Mescola alle polpette; evita salsa libera nella busta.",
+      "Cuoci il basmati e sgranalo. Dividi riso, broccoli e 4 polpette in 5 porzioni. Completa con sesamo."
     ],
-    "storage": "Raffredda rapidamente, riso in frigo idealmente entro 1 ora. Porziona a freddo, precongela se necessario, sigilla e congela a −18 °C.",
-    "reheat": "Scongela in frigo, scalda una sola volta a 74 °C. Attenzione a soia e sesamo.",
-    "notes": "Fonte: Scheda_07.pdf · 40–45 min · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Stendi subito riso, broccoli e polpette in contenitori bassi. Raffredda rapidamente: il riso in frigorifero idealmente entro 1 ora.\n2 PORZIONA Quando freddi, dividi in 5 buste da 20 × 30 cm; lascia 6–8 cm di bordo pulito. Precongela le polpette glassate se serve.\n3 SIGILLA E CONGELA Aspira delicatamente senza schiacciare broccoli e polpette. Sigilla e congela subito a −18 °C; indica data e nome.",
+    "reheat": "Scongela in frigorifero; togli dalla busta e riscalda una sola volta a 74 °C al centro. Mescola la glassa; attenzione a soia e sesamo.",
+    "notes": "Fonte: Scheda_07.pdf · 40–45 MIN · Macro stimati: pollo macinato ~5% grassi; verificare teriyaki e altri prodotti.",
     "items": [
       {
         "name": "Riso basmati secco",
@@ -428,13 +457,13 @@
         "optional": false
       },
       {
-        "name": "Macinato di pollo magro 5%",
+        "name": "Macinato di pollo magro, 5%",
         "quantity": 775,
         "unit": "g",
         "optional": false
       },
       {
-        "name": "Broccoli",
+        "name": "Broccoli freschi",
         "quantity": 900,
         "unit": "g",
         "optional": false
@@ -485,11 +514,15 @@
     },
     "archived": false,
     "procedure": [
-      "Arrostisci zucca a 200 °C 25–30 min con salvia e aglio. Frulla con olio senza panna o brodo. Tosta e trita mandorle. Cuoci pasta 2 min meno, condisci e raffredda; incorpora bresaola e mandorle da fredda."
+      "Taglia la zucca a cubi. Arrostisci a 200 °C per 25–30 min con salvia e aglio: deve perdere acqua e dorarsi.",
+      "Frulla la zucca con l’olio previsto per ottenere una crema molto densa, senza aggiungere panna o brodo.",
+      "Tosta le mandorle in padella asciutta e tritale in granella grossolana.",
+      "Cuoci la pasta 2 min meno del tempo in etichetta. Scola e condisci con la crema di zucca; raffredda rapidamente.",
+      "Quando la pasta è fredda, incorpora bresaola tagliata a piccoli pezzi e mandorle. Dividi in 5 porzioni."
     ],
-    "storage": "Raffredda pasta in vaschette basse e refrigera. Dividi in buste, precongela se necessario, sigilla e congela a −18 °C. Ideale entro 2–3 mesi.",
-    "reheat": "Scongela in frigo e scalda una volta fino a ben caldo al centro; poca acqua se serve. Allergeni: glutine, frutta a guscio.",
-    "notes": "Fonte: Scheda_08.pdf · 40–45 min · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Stendi la pasta condita in vaschette basse e passa rapidamente in frigorifero. Aggiungi bresaola e mandorle solo da fredda.\n2 PORZIONA Dividi in 5 buste 20 × 30 cm. Tieni 6–8 cm puliti per sigillare. Precongela se la crema tende a spostarsi.\n3 SIGILLA E CONGELA Esegui il sottovuoto delicato da freddo, poi congela subito a −18 °C. Consumo ideale entro 2–3 mesi.",
+    "reheat": "Scongela in frigorifero e scalda una volta fino a ben caldo al centro. Usa poca acqua se serve; bresaola più tenace, mandorle meno croccanti.",
+    "notes": "Fonte: Scheda_08.pdf · 40–45 MIN · Macro stimati: variano con la marca di pasta e bresaola. Contiene glutine e frutta a guscio.",
     "items": [
       {
         "name": "Pasta corta secca",
@@ -543,11 +576,15 @@
     },
     "archived": false,
     "procedure": [
-      "Rosola funghi in più lotti finché asciutti. Taglia manzo controfibra e rosola a piccole riprese fino a cottura completa. Appassisci cipolla e aglio, unisci carne, funghi e soia facoltativa, restringi. Cuoci riso e piselli, unisci prezzemolo e dividi in 5 porzioni."
+      "Affetta i funghi e rosolali in 2–3 lotti in padella molto calda con parte dell’olio, fino a evaporare l’acqua e dorarli.",
+      "Taglia il manzo a strisce sottili controfibra. Rosolalo a piccole riprese con l’olio rimasto; completa la cottura.",
+      "Appassisci cipolla e aglio; unisci carne e funghi, pepe e, se scelta, salsa di soia. Fai restringere ogni liquido.",
+      "Cuoci il basmati leggermente al dente. Cuoci i piselli e uniscili al riso con prezzemolo.",
+      "Dividi in 5 porzioni riso, piselli, manzo e funghi. Mantieni il tutto asciutto e senza brodo."
     ],
-    "storage": "Raffredda separatamente, riso in frigo idealmente entro 1 ora. Riunisci a freddo, precongela se serve e congela sottovuoto a −18 °C.",
-    "reheat": "Scongela in frigo, scalda una volta fino a ben caldo al centro.",
-    "notes": "Fonte: Scheda_09.pdf · 35–40 min · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Stendi riso e condimento in contenitori bassi separati. Metti il riso in frigorifero idealmente entro 1 ora.\n2 PORZIONA Riunisci gli ingredienti ben freddi in 5 buste 20 × 30 cm; lascia 6–8 cm di bordo pulito.\n3 SIGILLA E CONGELA Se serve precongela per non comprimere i funghi. Fai il sottovuoto e congela subito a −18 °C.",
+    "reheat": "Scongela in frigorifero, poi riscalda una sola volta fino a ben caldo al centro; in padella poca acqua solo se necessaria.",
+    "notes": "Fonte: Scheda_09.pdf · 35–40 MIN · Macro indicativi; dipendono dal taglio di manzo. Salsa di soia facoltativa da conteggiare.",
     "items": [
       {
         "name": "Riso basmati secco",
@@ -613,11 +650,15 @@
     },
     "archived": false,
     "procedure": [
-      "Porta quasi a bollore latte e acqua, versa semolino e cuoci. Incorpora metà Parmigiano, stendi a 1,5 cm, ricava 20–25 dischi. Rosola tacchino fino a 74 °C e salta spinaci. Gratina dischi con burro e Parmigiano a 200 °C 10–12 min. Dividi con carne e verdura."
+      "Porta quasi a bollore latte e acqua con sale e noce moscata. Versa il semolino a pioggia; mescola finché è denso e cotto.",
+      "Incorpora circa metà Parmigiano. Stendi il composto a 1,5 cm, lascia rassodare e ricava 20–25 dischi; usa anche i ritagli.",
+      "Rosola bocconcini di tacchino con l’olio, aglio e rosmarino, fino a 74 °C al cuore. Salta gli spinaci e asciugali bene.",
+      "Sistema i dischi in teglia, aggiungi burro e Parmigiano rimasti. Gratina leggermente a 200 °C per 10–12 min.",
+      "Raffredda rapidamente i componenti e suddividi 5 porzioni con gnocchi, tacchino e spinaci a lato."
     ],
-    "storage": "Raffredda rapidamente e refrigera; precongela dischi affiancati con contorno, imbusta da solidi e congela a −18 °C.",
-    "reheat": "Scongela in frigo, rigenera in forno fino a tacchino a 74 °C, termina con grill. Allergeni: glutine, latte.",
-    "notes": "Fonte: Scheda_10.pdf · 55–65 min · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Metti gnocchi, tacchino e spinaci in contenitori bassi. Passa rapidamente in frigorifero prima di confezionare.\n2 PRECONGELA Disponi 1 porzione su vassoio, dischi affiancati e carne/verdura a lato. Precongela per evitare deformazioni.\n3 SIGILLA E CONGELA Da solidi, inserisci in buste 20 × 30 cm, aspira delicatamente e congela subito a −18 °C.",
+    "reheat": "Estrai dalla busta; scongela in frigo e rigenera in forno finché il tacchino raggiunge 74 °C al centro. Termina con grill.",
+    "notes": "Fonte: Scheda_10.pdf · 55–65 MIN · Dosi semolino/liquidi corrette per impasto lavorabile; macro approssimati. Contiene glutine e latte.",
     "items": [
       {
         "name": "Semolino di grano duro",
@@ -632,7 +673,7 @@
         "optional": false
       },
       {
-        "name": "Acqua",
+        "name": "Acqua per il semolino",
         "quantity": 450,
         "unit": "ml",
         "optional": false
@@ -689,11 +730,15 @@
     },
     "archived": false,
     "procedure": [
-      "Arrostisci o salta broccoli. Cuoci completamente albumi e frulla con cannellini e metà broccoli. Aggiungi olio, aglio e pepe; crema densa. Cuoci pasta 2 min meno, condisci con crema, cimette e Parmigiano."
+      "Arrostisci o salta i broccoli in piccole cimette con una parte dell’olio, fino a farli dorare. Tienine alcune da parte.",
+      "Cuoci completamente gli albumi in antiaderente, a fuoco dolce. Frullali con i cannellini scolati e metà dei broccoli.",
+      "Aggiungi alla crema olio restante, aglio, pepe e un po’ di acqua di cottura solo se serve. Deve restare molto densa.",
+      "Cuoci la pasta integrale 2 min meno del tempo indicato. Condiscila con la crema, le cimette e il Parmigiano.",
+      "Distribuisci in 5 porzioni. Per renderla più gustosa, aggiungi pepe e una spolverata di noce moscata."
     ],
-    "storage": "Raffredda rapidamente in frigorifero, porziona a freddo, precongela se necessario e congela a −18 °C. Preferibilmente entro 2–3 mesi.",
-    "reheat": "Scongela in frigo e scalda una volta a 74 °C.",
-    "notes": "Fonte: Scheda_11.pdf · 40 min · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Stendi subito la pasta in contenitori bassi, falla raffreddare rapidamente in frigorifero; non lasciarla ore sul piano.\n2 PORZIONA Da fredda, dividi in 5 buste 20 × 30 cm, bordo libero 6–8 cm. Precongela se la crema ostacola la saldatura.\n3 SIGILLA E CONGELA Sigilla a freddo e congela subito a −18 °C; meglio consumare entro 2–3 mesi per qualità.",
+    "reheat": "Scongela in frigorifero. Riscalda una sola volta, mescolando, fino a 74 °C al cuore; aggiungi poca acqua solo dopo aver aperto la busta.",
+    "notes": "Fonte: Scheda_11.pdf · 40 MIN · Macro stimati da valori medi e ingredienti crudi; verificare etichette. Albumi già cotti e frullati: proteine extra senza panna; macro medi, verificare etichette.",
     "items": [
       {
         "name": "Pasta corta integrale secca",
@@ -702,13 +747,13 @@
         "optional": false
       },
       {
-        "name": "Broccoli",
+        "name": "Broccoli puliti",
         "quantity": 850,
         "unit": "g",
         "optional": false
       },
       {
-        "name": "Cannellini cotti scolati",
+        "name": "Cannellini cotti, scolati",
         "quantity": 600,
         "unit": "g",
         "optional": false
@@ -753,11 +798,15 @@
     },
     "archived": false,
     "procedure": [
-      "Cuoci riso al dente e raffredda rapidamente. Cuoci edamame secondo confezione. Salta cavolo e carote con olio, aglio e zenzero. Strapazza completamente uova e albumi. Salta tutto con soia e olio rimasto."
+      "Cuoci il riso leggermente al dente. Sgranalo e raffreddalo rapidamente: in frigorifero idealmente entro 1 ora.",
+      "Cuoci l’edamame secondo confezione; scola bene. Taglia cavolo e carote a strisce sottili.",
+      "Salta cavolo e carote con parte dell’olio, aglio e zenzero, finché sono asciutti e appena dorati.",
+      "Strapazza uova e albumi insieme fino a completa cottura, poi riducili in pezzetti.",
+      "In padella ampia salta brevemente riso, edamame, verdure e uova. Condisci con soia e olio rimasto."
     ],
-    "storage": "Raffredda rapidamente in contenitori bassi, riso in frigo idealmente entro 1 ora. Porziona a freddo, sigilla e congela a −18 °C. Preferibilmente entro 2–3 mesi.",
-    "reheat": "Scongela in frigo, scalda una volta a 74 °C mescolando.",
-    "notes": "Fonte: Scheda_12.pdf · 35 min · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Distribuisci in contenitori bassi e refrigera rapidamente; riso cotto idealmente entro 1 ora, senza sostare a temperatura ambiente.\n2 PORZIONA Dividi il riso freddo in 5 porzioni e 5 buste 20 × 30 cm; lascia 6–8 cm puliti per sigillare.\n3 SIGILLA E CONGELA Congela immediatamente a −18 °C. Consuma preferibilmente entro 2–3 mesi per mantenere il gusto.",
+    "reheat": "Scongela in frigorifero. Scalda bene fino a 74 °C, mescolando una sola volta; niente seconda rigenerazione.",
+    "notes": "Fonte: Scheda_12.pdf · 35 MIN · Macro stimati da valori medi e ingredienti crudi; verificare etichette. Edamame già sgusciato; la struttura dell’uovo strapazzato resta più morbida dopo freezer. · Dosi originali: Uova intere: 5 (circa 250 g)",
     "items": [
       {
         "name": "Riso basmati secco",
@@ -766,7 +815,7 @@
         "optional": false
       },
       {
-        "name": "Uova",
+        "name": "Uova intere",
         "quantity": 5,
         "unit": "pz",
         "optional": false
@@ -829,20 +878,24 @@
     },
     "archived": false,
     "procedure": [
-      "Rosola lonza a bocconcini con paprika, cumino e metà olio fino a cottura completa. Salta cipolla, carote e piselli asciugando bene. Reidrata cous cous secondo confezione, sgrana con olio e scorza di limone. Unisci tutto senza brodo."
+      "Taglia la lonza in bocconcini piccoli, condiscila con paprika e cumino e rosola in padella con metà dell’olio.",
+      "Porta la carne a cottura completa, evitando di lasciarla troppo sul fuoco. Mettila da parte.",
+      "Nella stessa padella salta cipolla, carote a dadini e piselli; fai evaporare bene l’acqua.",
+      "Reidrata il cous cous con acqua calda secondo la confezione. Sgranalo con l’olio rimasto e scorza di limone.",
+      "Unisci cous cous, lonza e verdure. Mescola per distribuire bene spezie e olio, senza aggiungere brodo."
     ],
-    "storage": "Raffredda rapidamente in frigorifero, confeziona a freddo e congela a −18 °C. Preferibilmente entro 2–3 mesi.",
-    "reheat": "Scongela in frigo, scalda una volta a 74 °C; poca acqua se serve, succo di limone al consumo.",
-    "notes": "Fonte: Scheda_13.pdf · 40 min · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Allarga cous cous e condimento in contenitori bassi; raffredda rapidamente in frigorifero e non lasciare fuori a lungo.\n2 PORZIONA Da freddi, confeziona 5 porzioni nelle buste 20 × 30 cm, distese e con 6–8 cm liberi alla saldatura.\n3 SIGILLA E CONGELA Congela appena sigillate a −18 °C. Per buona consistenza, consuma preferibilmente entro 2–3 mesi.",
+    "reheat": "Scongela in frigorifero; riscalda una volta fino a 74 °C al cuore. Aggiungi un cucchiaio di acqua se necessario.",
+    "notes": "Fonte: Scheda_13.pdf · 40 MIN · Macro stimati da valori medi e ingredienti crudi; verificare etichette. Una sola padella per carne e verdure; aggiungere il succo di limone solo al consumo.",
     "items": [
       {
-        "name": "Cous cous di semola secco",
+        "name": "Cous cous secco",
         "quantity": 525,
         "unit": "g",
         "optional": false
       },
       {
-        "name": "Lonza di maiale cruda",
+        "name": "Lonza magra di maiale",
         "quantity": 650,
         "unit": "g",
         "optional": false
@@ -899,11 +952,15 @@
     },
     "archived": false,
     "procedure": [
-      "Schiaccia legumi scolati con Parmigiano e aromi. Incorpora albumi e pangrattato, distribuisci in 10 stampi. Cuoci a 200 °C 25–30 min fino a cottura completa. Arrostisci zucchine con olio e reidrata cous cous. Due burger per porzione."
+      "Scola e asciuga bene ceci e lenticchie. Schiacciali lasciando qualche pezzo intero, poi aggiungi Parmigiano e aromi.",
+      "Incorpora albumi e pangrattato: l’impasto è morbido. Distribuiscilo in 10 stampi o coppapasta da forno.",
+      "Cuoci i 10 burger a 200 °C per 25–30 min, fino a cottura completa e consistenza soda; lascia assestare.",
+      "Taglia le zucchine, condiscile con l’olio previsto e arrostiscile finché dorate e poco acquose.",
+      "Reidrata il cous cous secondo confezione e sgrana. Porziona 2 burger con cous cous e zucchine a ogni pasto."
     ],
-    "storage": "Raffredda rapidamente in frigo separatamente, precongela burger, imbusta con contorni e congela a −18 °C. Preferibilmente entro 2–3 mesi.",
-    "reheat": "Scongela in frigo, scalda una volta a 74 °C; forno per crosta migliore.",
-    "notes": "Fonte: Scheda_14.pdf · 45–50 min · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Porta rapidamente burger, cous cous e zucchine in frigorifero su contenitori bassi e separati.\n2 PORZIONA Precongela i burger distesi per evitare che si rompano; poi metti ogni porzione con cous cous e verdure in buste 20 × 30.\n3 SIGILLA E CONGELA Sigilla da freddo e congela a −18 °C; consigliati 2–3 mesi per qualità.",
+    "reheat": "Scongela in frigorifero e riscalda una sola volta fino a 74 °C al cuore. In forno i burger mantengono meglio la crosta.",
+    "notes": "Fonte: Scheda_14.pdf · 45–50 MIN · Macro stimati da valori medi e ingredienti crudi; verificare etichette. Due burger a porzione. Usa stampi da muffin grandi se l’impasto risulta troppo morbido per formarlo a mano.",
     "items": [
       {
         "name": "Lenticchie cotte e scolate",
@@ -936,7 +993,7 @@
         "optional": false
       },
       {
-        "name": "Cous cous di semola secco",
+        "name": "Cous cous secco",
         "quantity": 250,
         "unit": "g",
         "optional": false
@@ -975,11 +1032,15 @@
     },
     "archived": false,
     "procedure": [
-      "Mescola tacchino, uova, pangrattato, Parmigiano, senape e aromi. Forma polpettone e cuoci a 180 °C 35–45 min fino a 74 °C. Cuoci riso, fagiolini e carote, asciuga. Dividi polpettone in cinque porzioni con contorni."
+      "Mescola il tacchino con uova, pangrattato, Parmigiano, senape, scorza di limone, aglio e rosmarino.",
+      "Forma 1 polpettone compatto su carta forno; cuoci a 180 °C per 35–45 min, finché il centro arriva a 74 °C.",
+      "Cuoci il riso basmati leggermente al dente e sgranalo. Raffreddalo rapidamente, in frigorifero idealmente entro 1 ora.",
+      "Cuoci i fagiolini e salta le carote a rondelle con l’olio, asciugando bene il fondo di cottura.",
+      "Lascia assestare il polpettone, poi dividilo in 5 porzioni. Abbina riso, fagiolini e carote."
     ],
-    "storage": "Raffredda rapidamente riso e verdure, riso in frigo idealmente entro 1 ora; refrigera anche polpettone affettato. Precongela fette, imbusta e congela a −18 °C. Entro 2–3 mesi per qualità.",
-    "reheat": "Scongela in frigo, scalda una volta a 74 °C in forno o microonde coperto.",
-    "notes": "Fonte: Scheda_15.pdf · 55–60 min · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Distribuisci riso e verdure in contenitori bassi. Raffredda rapidamente anche il polpettone a fette in frigorifero.\n2 PORZIONA Precongela le fette fredde su vassoio; porziona con riso e verdure in 5 buste 20 × 30 cm, senza schiacciare.\n3 SIGILLA E CONGELA Sigilla e congela a −18 °C. Per preservare consistenza e sapore, meglio entro 2–3 mesi.",
+    "reheat": "Scongela in frigorifero; riscalda una sola volta fino a 74 °C al cuore. Forno o microonde, coperto per evitare secchezza.",
+    "notes": "Fonte: Scheda_15.pdf · 55–60 MIN · Macro stimati da valori medi e ingredienti crudi; verificare etichette. Il polpettone può essere cotto in stampo da plumcake per avere fette regolari e facili da stoccare. · Dosi originali: Uova intere: 4 (circa 200 g)",
     "items": [
       {
         "name": "Tacchino macinato magro",
@@ -988,7 +1049,7 @@
         "optional": false
       },
       {
-        "name": "Uova",
+        "name": "Uova intere",
         "quantity": 4,
         "unit": "pz",
         "optional": false
@@ -1057,11 +1118,15 @@
     },
     "archived": false,
     "procedure": [
-      "Arrostisci melanzane a 210 °C 20–25 min con parte dell'olio. Riduci passata 8–10 min con aglio e olio. Unisci pomodori secchi tritati, melanzane e tonno. Cuoci pasta 2 min meno, condisci con basilico e origano."
+      "Taglia le melanzane a cubetti; condisci con parte dell’olio e arrostisci a 210 °C per 20–25 min, finché dorate.",
+      "Scalda aglio e olio rimanente in padella. Aggiungi la passata e fai ridurre per 8–10 min: salsa molto densa.",
+      "Trita i pomodori secchi. Unisci alla salsa melanzane e tonno ben scolato, mescolando senza sfaldarlo troppo.",
+      "Cuoci le mezze maniche 2 min meno del tempo indicato; scolale, condiscile e profuma con basilico e origano.",
+      "Distribuisci in 5 porzioni, senza lasciare salsa acquosa sul fondo."
     ],
-    "storage": "Raffredda rapidamente in frigo, porziona freddo, precongela se morbido e congela a −18 °C. Preferibilmente entro 2–3 mesi.",
-    "reheat": "Scongela in frigo e scalda completamente una volta. Se pomodori sottolio, ricalcolare grassi e olio.",
-    "notes": "Fonte: Scheda_16.pdf · 35–45 min · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Stendi la pasta condita in vaschette basse; metti rapidamente in frigorifero, senza lasciarla ore a temperatura ambiente.\n2 PORZIONA Da fredda, dividi in 5 buste 20 × 30 cm; lascia 6–8 cm di bordo pulito. Se morbida, precongela su vassoio.\n3 SIGILLA E CONGELA Sigilla e congela subito a −18 °C. Meglio consumare entro 2–3 mesi per mantenere la qualità.",
+    "reheat": "Scongela in frigorifero. Riscalda completamente una volta in padella o microonde; aggiungi poca acqua solo al consumo.",
+    "notes": "Fonte: Scheda_16.pdf · 35–45 MIN · Macro stimati da ingredienti a crudo e valori medi: controlla le etichette. Pomodori secchi non sottolio: se usi quelli sottolio, ricalcola i grassi e riduci l’olio previsto.",
     "items": [
       {
         "name": "Mezze maniche secche",
@@ -1121,11 +1186,15 @@
     },
     "archived": false,
     "procedure": [
-      "Massaggia spalla con spezie, cuoci coperta a 150–160 °C circa 3–4 h finché si sfalda. Sfilaccia, riduci fondo e unisci BBQ. Salta cavolo e cipolla con olio e succhi ristretti. Cuoci riso al dente e dividi tutto in 5 porzioni."
+      "Massaggia la spalla con paprika, aglio e pepe. Cuocila coperta in forno a 150–160 °C finché si sfalda facilmente (circa 3–4 h).",
+      "Sfilaccia la carne con due forchette. Riduci a parte il fondo di cottura e unisci la salsa BBQ: glassatura densa.",
+      "Affetta finemente cavolo e cipolla; falli saltare con poco olio e una parte dei succhi ristretti, senza aggiungere brodo.",
+      "Cuoci il basmati leggermente al dente, scolalo e sgranalo. Raffreddalo rapidamente, idealmente in frigo entro 1 h.",
+      "Dividi tra 5 porzioni riso, maiale glassato e cavolo asciutto."
     ],
-    "storage": "Raffredda rapidamente carne, riso e cavolo in frigorifero, riso idealmente entro 1 ora. Porziona freddo, precongela se serve e congela a −18 °C. Entro 2–3 mesi per qualità.",
-    "reheat": "Scongela in frigo e riscalda a 74 °C, coperto per mantenere morbidezza.",
-    "notes": "Fonte: Scheda_17.pdf · 35 min attivi · 3–4 h totali · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Affetta e distribuisci subito la carne calda in contenitori bassi; raffredda rapidamente anche riso e cavolo in frigorifero.\n2 PORZIONA Da freddi, disponi i componenti affiancati in 5 buste 20 × 30 cm. Precongela se la glassatura ostacola il sottovuoto.\n3 SIGILLA E CONGELA Sigilla e congela subito a −18 °C. Per la qualità della carne, consuma preferibilmente entro 2–3 mesi.",
+    "reheat": "Scongela in frigorifero e riscalda fino a 74 °C al cuore. Il maiale resta più morbido se coperto durante il riscaldamento.",
+    "notes": "Fonte: Scheda_17.pdf · 35 MIN ATTIVI · 3–4 H TOTALI · Macro stimati da ingredienti a crudo e valori medi: controlla le etichette. Stima basata su spalla sgrassata (~10% di grassi) e salsa BBQ standard: controlla le etichette.",
     "items": [
       {
         "name": "Riso basmati secco",
@@ -1134,7 +1203,7 @@
         "optional": false
       },
       {
-        "name": "Spalla maiale disossata sgrassata",
+        "name": "Spalla maiale disossata, sgrassata",
         "quantity": 900,
         "unit": "g",
         "optional": false
@@ -1185,14 +1254,18 @@
     },
     "archived": false,
     "procedure": [
-      "Arrostisci peperoni, zucchine e cipolla con olio e spezie a 210 °C 20–25 min. Rosola tofu a dadini con paprika e cumino, unisci ceci scolati. Reidrata cous cous secondo confezione e aggiungi scorza di limone; mescola e dividi."
+      "Taglia peperoni, zucchine e cipolla a cubetti. Condisci con olio e spezie; arrostisci a 210 °C per 20–25 min.",
+      "Taglia il tofu a dadini e rosolalo bene in una padella antiaderente; usa paprika e cumino per una crosticina profumata.",
+      "Scola e asciuga i ceci. Aggiungili al tofu negli ultimi minuti, senza lasciare liquidi liberi sul fondo.",
+      "Reidrata il cous cous con acqua calda secondo confezione, sgrana con una forchetta e aggiungi scorza di limone.",
+      "Mescola tutto e distribuisci in 5 porzioni, lasciando tofu e verdure visibili."
     ],
-    "storage": "Raffredda rapidamente in contenitori bassi e refrigera. Porziona freddo, sigilla e congela a −18 °C.",
-    "reheat": "Scongela in frigo e scalda completamente una volta. Il tofu può diventare più poroso.",
-    "notes": "Fonte: Scheda_18.pdf · 40 min · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Stendi cous cous e condimento in contenitori bassi; raffredda rapidamente, poi trasferisci in frigorifero.\n2 PORZIONA Porziona da freddo in 5 buste 20 × 30 cm, lasciando 6–8 cm di bordo. Appiattisci leggermente senza schiacciare il tofu.\n3 SIGILLA E CONGELA Sigilla e congela subito a −18 °C. Il tofu può diventare più poroso: è normale, non è un difetto di sicurezza.",
+    "reheat": "Scongela in frigorifero e riscalda completamente una volta in padella o microonde; sgrana con una forchetta.",
+    "notes": "Fonte: Scheda_18.pdf · 40 MIN · Macro stimati da ingredienti a crudo e valori medi: controlla le etichette. Macro basati su tofu affumicato da ~19 g proteine e ~10 g grassi/100 g: verifica il prodotto scelto.",
     "items": [
       {
-        "name": "Cous cous di semola secco",
+        "name": "Cous cous secco",
         "quantity": 495,
         "unit": "g",
         "optional": false
@@ -1255,11 +1328,15 @@
     },
     "archived": false,
     "procedure": [
-      "Cuoci riso al dente e raffredda rapidamente. Cuoci e strizza spinaci. Taglia prosciutto e sbatti uova, albumi, Parmigiano e aromi. Unisci tutto in teglia oliata, cuoci a 180 °C 30–40 min fino a 74 °C al centro. Dividi in cinque rettangoli."
+      "Cuoci il riso leggermente al dente, scolalo e raffreddalo rapidamente. Cuoci gli spinaci e strizzali con cura.",
+      "Taglia il prosciutto a dadini. Sbatti uova e albumi con Parmigiano, noce moscata, sale e pepe.",
+      "Unisci riso, spinaci, prosciutto e composto di uova; mescola. Versa in una teglia bassa oliata e rivestita.",
+      "Cuoci in forno a 180 °C per 30–40 min, finché il tortino è dorato e ben cotto al centro (almeno 74 °C).",
+      "Lascialo assestare, poi taglia in 5 rettangoli regolari e prepara le porzioni."
     ],
-    "storage": "Raffredda rapidamente i pezzi in contenitori bassi in frigorifero. Precongela distesi, imbusta singolarmente e congela a −18 °C. Preferibilmente entro 2–3 mesi.",
-    "reheat": "Scongela in frigo, riscalda in forno a 180 °C coperto fino a ben caldo al centro, scopri per dorare.",
-    "notes": "Fonte: Scheda_19.pdf · 55–65 min · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Taglia il tortino in 5 pezzi e spostalo in contenitori bassi; raffredda rapidamente e conserva in frigorifero.\n2 PORZIONA Precongela i pezzi freddi distesi per non romperli. Imbusta uno per volta nelle buste 20 × 30 cm.\n3 SIGILLA E CONGELA Sigilla e congela subito a −18 °C. Per consistenza e sapore, meglio consumare entro 2–3 mesi.",
+    "reheat": "Scongela in frigorifero. Riscalda in forno a 180 °C coperto, finché ben caldo al centro; scopri per dorare la superficie.",
+    "notes": "Fonte: Scheda_19.pdf · 55–65 MIN · Macro stimati da ingredienti a crudo e valori medi: controlla le etichette. Riso pesato secco, spinaci da strizzare: la resa finale è un tortino compatto, facile da dividere. · Dosi originali: Uova intere: 5 (circa 250 g)",
     "items": [
       {
         "name": "Riso tipo Roma secco",
@@ -1268,7 +1345,7 @@
         "optional": false
       },
       {
-        "name": "Uova",
+        "name": "Uova intere",
         "quantity": 5,
         "unit": "pz",
         "optional": false
@@ -1325,11 +1402,15 @@
     },
     "archived": false,
     "procedure": [
-      "Salta carciofi a spicchi con cipolla e olio finché teneri e asciutti. Rosola vitello controfibra con olio e aglio. Unisci carciofi, scorza e poco succo di limone, restringi. Cuoci fusilli 2 min meno, salta nel condimento, completa con prezzemolo."
+      "Taglia i carciofi a spicchi. Falli saltare con cipolla e una parte dell’olio finché teneri e ben asciutti.",
+      "Taglia il vitello a striscioline sottili, controfibra. Rosolalo rapidamente a lotti con olio e aglio, senza seccarlo.",
+      "Unisci vitello e carciofi; profuma con scorza di limone e poco succo, facendo restringere il fondo.",
+      "Cuoci i fusilli 2 min meno del tempo di confezione; scolali e saltali brevemente nel condimento.",
+      "Completa con prezzemolo e distribuisci in 5 porzioni asciutte."
     ],
-    "storage": "Raffredda rapidamente in frigo e dividi a freddo, precongela se necessario e congela a −18 °C. Preferibilmente entro 2–3 mesi.",
-    "reheat": "Scongela in frigo, scalda completamente una volta in padella coperta o microonde.",
-    "notes": "Fonte: Scheda_20.pdf · 35–45 min · valori per porzione stimati, verificare etichette.",
+    "storage": "1 RAFFREDDA Stendi i fusilli conditi in contenitori bassi e raffredda rapidamente in frigorifero.\n2 PORZIONA Da freddi, distribuisci in 5 buste 20 × 30 cm, senza riempire oltre misura. Precongela se necessario.\n3 SIGILLA E CONGELA Sigilla e congela a −18 °C appena le porzioni sono fredde. Consuma preferibilmente entro 2–3 mesi.",
+    "reheat": "Scongela in frigorifero. Riscalda completamente una volta, in padella coperta o microonde; aggiungi acqua solo al consumo.",
+    "notes": "Fonte: Scheda_20.pdf · 35–45 MIN · Macro stimati da ingredienti a crudo e valori medi: controlla le etichette. Vitello: taglio magro e tenero. Carciofi surgelati: cuocili bene, eliminando l’acqua prima della busta.",
     "items": [
       {
         "name": "Fusilli secchi",

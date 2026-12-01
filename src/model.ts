@@ -32,6 +32,7 @@ export interface RecipeIngredient {
     recipeVersion: number;
     ingredientId: string;
     quantity: number | null;
+    quantityMax?: number;
     unit: string;
     optional: boolean;
     note?: string;
@@ -94,6 +95,7 @@ export interface ShoppingList {
         name: string;
         unit: string;
         quantity: number | null;
+        quantityMax?: number;
         excluded: boolean;
         checked: boolean;
     }[];

@@ -11,3 +11,5 @@
 .sheet{max-height:85dvh;overflow-y:auto;overscroll-behavior:contain}.backup-panel{display:grid;gap:12px}.backup-panel input[type=file]{font-size:14px;max-width:100%}.backup-panel .inline-label input{width:auto}.backup-panel .card{padding:12px}
 
 .pwa-status{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.pwa-status button{font-size:12px;min-height:36px;padding:8px 12px}.pwa-status small{color:#62dda4}
+
+.recipe-storage{white-space:pre-line}.recipe-photo,.recipe-thumb{object-fit:contain;height:auto;max-height:none;display:block}.recipe-thumb{max-height:160px;background:#101412}.recipe-photo{max-height:250px;background:#101412}

@@ -1,3 +1,4 @@
+import {equivalentIngredient} from './shoppingDepartment';
 import {openDatabase} from './db';
 import {dateKey} from './calendar';
 import {checkMealDate} from './mealMath';
@@ -91,6 +92,6 @@ export const removeManual=(id:string,key:string)=>transact(true,(d,tx)=>{
 });
 export const setExcluded=(ingredientId:string,excluded:boolean)=>transact(true,(d,tx)=>{
  const p=d.settings.find(s=>s.id==='preferences')||{id:'preferences' as const,theme:'dark' as const,schemaVersion:1 as const,excludedIngredients:[]};
- const set=new Set(p.excludedIngredients);if(excluded)set.add(ingredientId);else set.delete(ingredientId);
+ const canonical=equivalentIngredient(ingredientId);const set=new Set(p.excludedIngredients.filter(i=>equivalentIngredient(i)!==canonical));if(excluded)set.add(canonical);
  tx.objectStore('settings').put({...p,excludedIngredients:[...set]});
 });

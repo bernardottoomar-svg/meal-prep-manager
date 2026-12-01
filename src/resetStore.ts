@@ -1,4 +1,4 @@
-import seed from './data/recipes.json';
+import {catalogue as seed} from './data/catalogue';
 import {initialBackup,checkResetConfirmation} from './resetMath';
 import {restoreBackup} from './backupStore';
 import type {Backup} from './backupMath';

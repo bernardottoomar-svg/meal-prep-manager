@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.9.2
+
+- Confronto delle 20 schede PDF: 156 righe ingredienti, 80 macro per porzione, 100 passaggi; 16 denominazioni riportate al testo originale. Intervallo limone R05 rappresentato con minimo/massimo.
+- 20 fotografie JPEG estratte dai PDF, ottimizzate e incluse nella build offline; verifica hash Git di ciascun file.
+- Aggiornamento ricettario su conferma e backup: aggiunge versioni solo alle originali inalterate; conserva versioni e dati precedenti. Reset T0 e nuove installazioni usano il catalogo verificato.
+- Equivalenze conservative, intervalli ricalcolati e spunte ricontrollate anche al cambio del limite superiore. Nessuna modifica allo schema IndexedDB.
+- Collaudo preliminare v0.9.1: 8 verifiche confermate; rilascio candidato in attesa di test iPhone finali.
+
 ## 0.9.1
 
 - Corretto errore TypeScript TS2352 nell'inizializzazione degli archivi T0; nessuna modifica funzionale.

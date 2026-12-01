@@ -1,0 +1,11 @@
+# v0.9.2 — Ricettario verificato e foto originali
+
+Fonti: Scheda_01.pdf–Scheda_20.pdf e Master v1.0, documenti del progetto. Ogni scheda è stata estratta dal PDF con struttura originale (titolo, 5 porzioni, 4 macro, elenco ingredienti, 5 passaggi, conservazione, rigenerazione e note). Confronto con seed v0.9.1: 20/20 titoli e categorie, 156/156 righe, 80/80 valori macro; nessuna discrepanza quantitativa; 16 denominazioni abbreviate ripristinate. R05 limone 1–2 pz diventa intervallo numerico, non media. Annotazioni di peso indicativo delle uova conservate nelle note. Macro sono stime dei PDF, non ricalcolate.
+
+20 foto originali da immagini incorporate, JPEG ottimizzati fino a 720px senza ricostruzione né ritaglio aggiuntivo; hash blob verificati. Immagini inline nella build, disponibili anche offline e nei backup; risoluzione di R09/R10 limitata dalla fonte. Archivio ricettario precedente conservato per distinguere originali inalterate da personalizzazioni.
+
+Aggiornamento installato volontariamente nelle impostazioni: esporta backup e verifica File, anteprima ricette, conferma. Operazione atomica append-only; nessuna scrittura ai dati operativi; originali versione 1 identiche al seed precedente ricevono versione 2; originali modificate/archiviate o esterne sono conservate, anche se senza foto. Le versioni storiche restano disponibili a pasti, lotti e sessioni esistenti. Nuove installazioni e Reset T0 utilizzano il nuovo seed completo. Reset sempre manuale, con backup e RESET; non effettuato durante installazione.
+
+Intervalli quantità numerici: minimo/massimo scalati e sommati con unità compatibili. q.b. resta testo. Alias prudenti da denominazioni effettive dei PDF (non si uniscono crudo e cotto, olio alternativo, ingredienti con preparazione diversa). Liste esistenti non vengono rigenerate automaticamente. Reparti suggeriti, non garanzia di organizzazione di ogni supermercato. Backup schema 1 compatibile in lettura con versioni precedenti; evitare ripristino di backup v0.9.2 su app più vecchie che non supportano intervalli.
+
+Collaudo v0.9.1: 8 test preliminari confermati. Test automatici aggiunti per integrità foto, seed, intervallo e aggiornamento append-only; test transazionali su Safari da verificare. Riepilogo macro settimanale facoltativo resta fuori da questa release. Nessun dato personale nel repository.
