@@ -1,0 +1,9 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {balance,inventory,adjustment,checkDate,oldestAvailable} from '../src/stockMath.ts';import type {Batch,Movement,Meal} from '../src/model.ts';
+const batches:Batch[]=[{id:'a',recipeId:'R01',recipeVersion:1,preparedOn:'2026-11-29'},{id:'b',recipeId:'R01',recipeVersion:1,preparedOn:'2026-12-01'},{id:'c',recipeId:'R02',recipeVersion:1,preparedOn:'2026-12-01'}];
+const movements:Movement[]=[['a',5],['a',-2],['b',4],['c',1]].map(([batchId,q],i)=>({id:String(i),batchId:String(batchId),quantity:Number(q),reason:'test',operationId:String(i),createdAt:'2026-12-01T12:00:00Z'}));
+const meal=(id:string,recipeId:string,source:Meal['source']='freezer',state:Meal['state']='planned'):Meal=>({id,recipeId,recipeVersion:1,date:'2026-12-01',slot:'Pranzo',source,state,portions:1});
+test('saldo da movimenti e lotti',()=>{assert.equal(balance('a',movements),3);assert.equal(balance('b',movements),4);});
+test('impegni e carenze per ricetta non si compensano',()=>{const rows=inventory(batches,movements,[meal('1','R02'),meal('2','R02'),meal('3','R01','fresh'),meal('4','R01','freezer','consumed')]);assert.deepEqual(rows.map(x=>[x.ready,x.planned,x.free,x.missing]),[[7,0,7,0],[1,2,0,1]]);});
+test('rettifiche e blocco saldo negativo',()=>{assert.equal(adjustment(5,'set',2),-3);assert.equal(adjustment(5,'set',0),-5);assert.equal(adjustment(5,'add',2),2);assert.throws(()=>adjustment(2,'remove',3));assert.throws(()=>adjustment(2,'add',1.5));});
+test('data valida e non futura',()=>{checkDate('2026-12-01','2026-12-01');assert.throws(()=>checkDate('2026-12-02','2026-12-01'));assert.throws(()=>checkDate('2026-02-30','2026-12-01'));});
+test('FIFO per data preparazione e saldo positivo',()=>{assert.equal(oldestAvailable(batches,movements,'R01')?.id,'a');assert.equal(oldestAvailable(batches,[...movements,{id:'x',batchId:'a',quantity:-3,reason:'test',operationId:'x',createdAt:''}],'R01')?.id,'b');});

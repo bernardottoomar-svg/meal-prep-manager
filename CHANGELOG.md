@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.0
+
+- Freezer: lotti datati, carichi, scarichi, rettifiche, storico e indicatori derivati per ricetta.
+- Operazioni atomiche IndexedDB con identificativo univoco e blocco saldo negativo.
+- Cinque nuovi test di logica inventario; schema database invariato.
+- Calendario operativo e consumo FIFO automatico rinviati alla v0.4.
+- Utente conferma visualizzazione delle 20 ricette v0.2; altri test manuali ricettario ancora da svolgere.
+
 ## 0.2.0
 
 - Importazione 20 ricette, ricerca, filtri, dettaglio, modifica e versioni, duplicazione e archiviazione.
