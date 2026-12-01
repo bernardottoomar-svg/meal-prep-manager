@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.8.0
+
+- Manifest PWA, icone PNG Home e metadati iOS; service worker con precache integrale versionata per hash della build.
+- Stato rete/offline, aggiornamento su conferma e conservazione cache precedenti per schede aperte.
+- Nessuna modifica allo schema o ai dati. Collaudo v0.7: 24 test confermati dall'utente.
+- Quattro test statici PWA e verifica build; installazione e offline reali iPhone da collaudare.
+
 ## 0.7.0
 
 - Backup JSON integrale di tutti gli 11 archivi e verifica preventiva di formato, dati e riferimenti.
