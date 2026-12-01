@@ -24,3 +24,7 @@
 8. Solo in un profilo di test separato, inserire un record fittizio tramite DevTools o console in un object store, ricaricare e verificarne la persistenza; rimuovere i dati di test.
 
 T01–T08 del Master restano criteri dell'MVP e non sono dichiarati superati da questo rilascio.
+
+## Accettazione v1.0 — 2026-12-01
+
+L'utente ha confermato tutti i 18 test finali v0.9.2: aggiornamento, installazione ricettario, 20 foto, procedure, dosi e macro, ricalcolo, preservazione personalizzazioni/scorte/calendario/misure, spesa/intervalli/reparti, foto offline, export/import con foto, reset T0 e ripristino successivo. Workflow v0.9.2 46739206374 completato con successo. La promozione 1.0 modifica solo versione e documentazione; esito del nuovo workflow da verificare separatamente. Non equivale a test browser automatizzati o a certificazione nutrizionale.

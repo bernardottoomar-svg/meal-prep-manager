@@ -1,0 +1,17 @@
+# Meal Prep Manager — consolidamento Master 1.0
+Data: 01/12/2026. App 1.0.0. Addendum al documento Master v1.0 approvato (conservato nel progetto); non sostituisce né modifica i requisiti D01–D06.
+ 
+| Requisiti | Esito funzionale |
+|---|---|
+| R01–R03 | Ricerca, categorie, creazione, modifica/versioni, duplicazione, archiviazione, valutazione, ricalcolo anche intervalli; 20 schede originali, 156 righe, 80 macro stimati, 100 passaggi, 20 immagini. |
+| F01–F05 | Lotti datati, movimenti, rettifiche, FIFO, indicatori fisici/impegni/liberi/carenze per ricetta; storico preservato. |
+| C01–C05 | Calendario manuale lun–dom, pranzo/cena, una porzione, fresco/libero senza scarico, spostamento in slot libero, conferma e annullamento atomici. |
+| M01–M03 | 12 parametri facoltativi, una rilevazione per data, storico, grafici, variazioni prima/precedente e confronto 30 giorni. |
+| P01–P05 | Sessioni, lista aggregata con unità compatibili, reparti suggeriti, esclusioni, spunte, voci manuali, copia, avviso cambi quantità, carico effettivo. |
+| T01–T08 | Test funzionali confermati dall'utente nelle iterazioni; 18 verifiche finali v0.9.2 confermate. |
+ 
+Architettura invariata: React/TypeScript/Vite, IndexedDB schema 1 (11 archivi), PWA HTTPS GitHub Pages, cache offline, italiano, tema scuro/verde, calendario iniziale. Backup manuale JSON non cifrato, import sostitutivo validato e atomico. Reset T0 approvato: backup preventivo, riepilogo, parola RESET, conferma; ripristina 20 originali e azzera dati operativi e preferenze. Mai automatico. Catalogo aggiornato su conferma append-only, preserva versioni e personalizzazioni.
+ 
+Limiti: stime macro da PDF non ricalcolate; reparti euristici; riepilogo nutrizionale settimanale facoltativo non implementato; nessun cloud sync; iOS può eliminare storage; hosting gratuito subordinato alle condizioni del servizio. Test automatici principalmente di logica e build, non browser end-to-end. Nessuna scadenza alimentare dedotta automaticamente.
+ 
+Evoluzione approvata v1.1: rotazione per anzianità dei lotti, suggerimenti manuali, impegni virtuali; non inclusa in 1.0. Vedere ROADMAP_1.1.md. V1.2 riepilogo macro resta proposta.

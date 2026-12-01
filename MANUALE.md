@@ -1,0 +1,19 @@
+# Manuale utente — Meal Prep Manager 1.0
+ 
+## Installazione e aggiornamenti
+Apri https://bernardottoomar-svg.github.io/meal-prep-manager/ in Safari. Esporta un backup prima di installare. Condividi → Aggiungi alla schermata Home (apri come app web se proposto). Apri online e verifica Offline pronto. Se l'archivio della Home è distinto, importa il backup. Per aggiornare apri la PWA online e seleziona Aggiorna app quando disponibile; salva prima le modifiche. Non cancellare cache o dati.
+ 
+## Le cinque sezioni
+- Ricette: ricerca e filtri, apri scheda, modifica porzioni per vedere dosi scalate. Creazione, modifica, duplicazione, archiviazione e valutazione facoltativa. Le versioni storiche restano disponibili. Se appare l'avviso ricettario verificato, nelle impostazioni prepara aggiornamento e backup, verifica il file, conferma. Le ricette personalizzate non sono sovrascritte.
+- Freezer: aggiungi lotti con data e porzioni, rettifica tramite movimenti. Pronti = fisici; programmati = impegni anche non coperti; liberi e carenze calcolati per ricetta. Consumo FIFO.
+- Piano: scegli settimana, giorno e slot. Inserisci manualmente un pasto da freezer, fresco o libero. Programmare non scarica porzioni. Conferma solo quando consumato; annullamento ripristina il lotto. Sposta pasti non consumati in slot liberi.
+- Cucina: nuova sessione, seleziona ricette dal menu, indica porzioni e salva. Lista aggregata, reparti indicativi, spunte, esclusioni, aggiunte e copia. Avvia la cucina; completa singole ricette inserendo quantità prodotte e congelate effettive e data. Solo congelate caricano il freezer.
+- Misure: nuova rilevazione, data e almeno un parametro, note facoltative. Storico editabile; grafici e confronti per parametro. Campi vuoti non valgono zero.
+ 
+## Backup e reset
+Impostazioni → Esporta backup JSON. Verifica la presenza nell'app File, conserva privatamente (non cifrato). Per importare seleziona file, leggi anteprima, esporta copia attuale, verifica e conferma sostituzione. Non unisce archivi. Chiudi altre schede durante ripristino.
+ 
+Per partire da T0: esporta e conserva backup, apri Ripristina dati iniziali (T0), scarica copia richiesta, verifica riepilogo, spunta verifica, scrivi RESET, conferma. Dopo ricarica: 20 ricette originali con foto; freezer, calendario, cucina, misure e preferenze personali azzerati. Il reset è volontario e non richiesto per aggiornamenti futuri. Se necessario ripristina il backup precedente.
+ 
+## Limiti
+Primo accesso e aggiornamenti online; offline dopo cache pronta. Backup periodici necessari perché iOS può eliminare dati. Nessuna sincronizzazione automatica. Macro stimati dalle schede, non dieta prescritta. Non usare l'anzianità come garanzia di sicurezza alimentare.

@@ -35,3 +35,7 @@ Vedi TEST_REPORT.md e la scheda Actions. La compilazione completa deve essere ve
 ## Prossimo rilascio
 
 v0.2: strutturare le 20 schede PDF originali (con fotografie), verificare ingredienti, unità e macro, aggiungere importazione iniziale idempotente e operazioni ricettario. Conservare il Master v1.0 e questo pacchetto come baseline.
+
+## Versione stabile 1.0.0
+
+[Applicazione](https://bernardottoomar-svg.github.io/meal-prep-manager/) · [Master consolidato](MASTER_STABILE.md) · [Manuale](MANUALE.md) · [Note rilascio](RELEASE_1.0.md) · [Roadmap v1.1](ROADMAP_1.1.md).

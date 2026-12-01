@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.0 — 2026-12-01
+
+- Promozione della v0.9.2 collaudata a versione stabile; 18 test finali confermati dall'utente.
+- Aggiornati identificativi versione e documentazione; nessuna modifica funzionale, schema, seed o reset automatico.
+- Rotazione freezer v1.1 separata dal rilascio stabile.
+
 ## 0.9.2
 
 - Confronto delle 20 schede PDF: 156 righe ingredienti, 80 macro per porzione, 100 passaggi; 16 denominazioni riportate al testo originale. Intervallo limone R05 rappresentato con minimo/massimo.
