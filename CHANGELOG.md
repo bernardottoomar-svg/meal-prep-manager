@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1 — Excel import polish
+
+- Esito esplicito, nome file, nessuna modifica rilevata senza backup, differenze macro/profili, errori comprensibili.
+- Rifiuto file vuoti, non XLSX, danneggiati, fogli mancanti; invalidazione anteprima precedente su nuova selezione.
+- Backup richiesto realmente prima della conferma; verifica snapshot atomica prima del commit. Nessun cambio schema.
+
 ## 1.2.0 — Recipe Lab
 
 - Personalizzazione individuale e massiva, stima macro per differenza, database nutrizionale modificabile con fonte e unità, confronto e ripristino versioni.
