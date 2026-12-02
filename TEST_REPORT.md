@@ -36,3 +36,7 @@ Utente conferma tutti i 28 test funzionali della v1.1 Rotation & Design Update: 
 ## Accettazione v1.1.1
 
 Utente conferma tutti i 5 test: versione, icona Home, testo anzianità, impaginazione, conservazione dati. Patch accettata come stabile. Nessun reset richiesto.
+
+## Accettazione Recipe Lab v1.2.1 — 02/12/2026
+
+Utente conferma 37/41 test iniziali v1.2, poi tutti i 9 test della patch v1.2.1, inclusi i quattro punti Excel rimasti aperti: reimportazione, anteprima, backup obbligatorio, rifiuto file non valido. Accettazione funzionale completa. Nessun reset richiesto. Baseline applicativa 771cc745e6c34857877a0f1da778adcbf91d626c, workflow 46859834530.

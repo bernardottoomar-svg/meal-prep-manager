@@ -10,3 +10,6 @@ RL01–RL14 approvati, nessuna esclusione. Baseline stabile v1.1.1.
  
 Fonti CREA: https://www.alimentinutrizione.it/tabelle-nutrizionali/000800 ; /000850 ; /000100 ; /000045 ; /009210. Calcoli non certificati. 
 Dashboard e Mastery/Wrapped fuori perimetro.
+
+## Collaudo conclusivo
+37 test iniziali confermati; quattro verifiche Excel chiuse con tutti i 9 test della patch v1.2.1 confermati il 02/12/2026. Baseline stabile: v1.2.1.
