@@ -28,3 +28,7 @@ T01–T08 del Master restano criteri dell'MVP e non sono dichiarati superati da 
 ## Accettazione v1.0 — 2026-12-01
 
 L'utente ha confermato tutti i 18 test finali v0.9.2: aggiornamento, installazione ricettario, 20 foto, procedure, dosi e macro, ricalcolo, preservazione personalizzazioni/scorte/calendario/misure, spesa/intervalli/reparti, foto offline, export/import con foto, reset T0 e ripristino successivo. Workflow v0.9.2 46739206374 completato con successo. La promozione 1.0 modifica solo versione e documentazione; esito del nuovo workflow da verificare separatamente. Non equivale a test browser automatizzati o a certificazione nutrizionale.
+
+## Accettazione v1.1 — 02/12/2026
+
+Utente conferma tutti i 28 test funzionali della v1.1 Rotation & Design Update: 10 grafica/aggiornamento, 8 rotazione freezer, 6 pianificazione, 4 sicurezza. Workflow 46747067980 completato con successo, commit 70d6f939fcf1bffd8e1b2b4d1c2ec5dd95ccf569. Versione 1.1 accettata come stabile. Nessun reset richiesto.
