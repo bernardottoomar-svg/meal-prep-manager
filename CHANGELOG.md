@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0 — Recipe Lab
+
+- Personalizzazione individuale e massiva, stima macro per differenza, database nutrizionale modificabile con fonte e unità, confronto e ripristino versioni.
+- Master Excel a quattro fogli, importazione validata con anteprima, esclusioni, backup e commit atomico delle nuove versioni.
+- Scorte, pasti e preparazioni già registrati preservati; nuove sessioni usano versioni attive. Profili locali in settings, schema invariato; backup include profili, T0 li azzera. Dati non disponibili non inventati. Dashboard e gamification rinviate.
+
 ## 1.1.1 — UI polish
 
 - Nuovi nomi file icone PWA/Apple e riferimenti versionati; mantenuti asset precedenti e identità installazione.

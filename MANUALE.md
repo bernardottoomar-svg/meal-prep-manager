@@ -23,3 +23,6 @@ In Freezer, Priorità di consumo ordina tutte le ricette con saldo fisico positi
 
 ## Patch 1.1.1
 Icone Home con nuovi percorsi. iOS può conservare l'icona originaria di una PWA già installata: non rimuovere l'app senza aver esportato e verificato un backup. L'anzianità del lotto usa le diciture compatte Da oggi, Da 1 giorno, Da N giorni, riferite alla data di preparazione.
+
+## Recipe Lab (v1.2)
+Apri una ricetta → Personalizza ricetta. Cursori in grammi e quantità numeriche per porzione; cambia le porzioni da preparare per il totale, salva come nuova versione. I valori sono una stima per differenza dai macro della versione attiva. Se manca un profilo per un ingrediente modificato, completa il database e ripeti. Per quantità q.b. usa l'editor normale. Le versioni storiche si consultano da Versioni, ripristino come nuova versione. Regola grammature: scegli pasta/riso/cous cous, anteprima, escludi ricette, backup verificato e applica. Database nutrizionale: valori per unità e quantità di riferimento, fonte obbligatoria. Master Excel: esporta, modifica quantità nel foglio Composizione e valori nel foglio Ingredienti, conserva identità/versioni e tutte le righe; reimporta, anteprima, backup e conferma. Nessuna modifica automatica ai PDF o ai lotti esistenti. Il backup JSON resta la copia completa, il Master Excel non contiene dati operativi o foto.

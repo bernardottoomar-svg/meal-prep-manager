@@ -1,4 +1,5 @@
 import {validQuantity} from './recipeMath.ts';
+import {PROFILE_ID,validateProfiles} from './labMath.ts';
 export const backupStores=['recipes','ingredients','recipe_ingredients','freezer_batches','stock_movements','meal_plan','prep_sessions','prep_items','shopping_lists','measurements','settings'] as const;
 type Store=typeof backupStores[number];
 type Row=Record<string,unknown>;
@@ -41,6 +42,7 @@ export function validateBackup(input:unknown):Backup{
  const pref=indexes.get('settings')!.get('preferences'),seed=indexes.get('settings')!.get('seed-recipes-v1');
  require(pref&&pref.theme==='dark'&&pref.schemaVersion===1&&Array.isArray(pref.excludedIngredients)&&pref.excludedIngredients.every(str),'preferenze mancanti');
  require(seed&&int(seed.count,1),'marcatore ricettario mancante');
+ const nutrition=indexes.get('settings')!.get(PROFILE_ID);if(nutrition)validateProfiles(nutrition.profiles);
  return input as unknown as Backup;
 }
 export function parseBackup(text:string){return validateBackup(JSON.parse(text));}

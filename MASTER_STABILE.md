@@ -18,3 +18,6 @@ Evoluzione approvata v1.1: rotazione per anzianità dei lotti, suggerimenti manu
 
 ## Addendum approvato v1.1
 La nuova interfaccia chiara bianco/lilla/fucsia/viola sostituisce il tema scuro. Riepilogo FIFO fisico e suggerimenti al netto degli impegni virtuali; scelta e conferma del consumo sempre manuali. Nessun dato operativo aggiunto o modificato dal calcolo priorità. Vedi RELEASE_1.1.md.
+
+## Addendum approvato v1.2 — Recipe Lab
+RL01–RL14 approvati dall'utente. Vedere RELEASE_1.2.md per implementazione, limiti e collaudi. La fonte delle ricette originali resta il catalogo verificato; il Master Excel esportato consente revisioni quantitative senza riscrivere i PDF. Profili nutrizionali centrali e modificabili; stime per differenza rispetto ai macro storici. Nuove versioni append-only; nessun cambio dei riferimenti operativi esistenti. Dashboard nutrizionale rinviata; Mastery System e Wrapped da progettare.

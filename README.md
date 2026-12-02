@@ -41,3 +41,5 @@ v0.2: strutturare le 20 schede PDF originali (con fotografie), verificare ingred
 [Applicazione](https://bernardottoomar-svg.github.io/meal-prep-manager/) · [Master consolidato](MASTER_STABILE.md) · [Manuale](MANUALE.md) · [Note rilascio](RELEASE_1.0.md) · [Roadmap v1.1](ROADMAP_1.1.md).
 
 [Novità v1.1](RELEASE_1.1.md): rotazione FIFO e design chiaro.
+
+[Recipe Lab v1.2](RELEASE_1.2.md): personalizzazione, versioni, Master Excel.
