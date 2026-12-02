@@ -20,3 +20,6 @@ Primo accesso e aggiornamenti online; offline dopo cache pronta. Backup periodic
 
 ## Novità v1.1
 In Freezer, Priorità di consumo ordina tutte le ricette con saldo fisico positivo per il lotto più vecchio, anche quando interamente impegnato. Apri una riga per vedere i lotti. In Piano, scegli Dal freezer: i suggerimenti ordinano il primo lotto con porzioni libere dopo gli impegni virtuali FIFO, escludendo il pasto che stai modificando. Puoi scegliere qualsiasi ricetta disponibile nel menu; nessun suggerimento crea pasti o movimenti. Giorni trascorsi non sono scadenze. Nuovo tema chiaro; l'icona Home può restare quella precedente per cache iOS: non disinstallare per cambiarla.
+
+## Patch 1.1.1
+Icone Home con nuovi percorsi. iOS può conservare l'icona originaria di una PWA già installata: non rimuovere l'app senza aver esportato e verificato un backup. L'anzianità del lotto usa le diciture compatte Da oggi, Da 1 giorno, Da N giorni, riferite alla data di preparazione.

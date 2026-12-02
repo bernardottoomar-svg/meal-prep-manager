@@ -19,3 +19,6 @@ export function rotationRows(batches:Batch[],movements:Movement[],meals:Meal[],i
 export function consumptionSuggestions(rows:RotationRow[],eligibleIds:string[]):RotationRow[]{
  const eligible=new Set(eligibleIds);return rows.filter(r=>eligible.has(r.recipeId)&&r.oldestFree!==undefined).sort((a,b)=>a.oldestFree!.preparedOn.localeCompare(b.oldestFree!.preparedOn)||a.recipeId.localeCompare(b.recipeId));
 }
+
+/** Compact age label, based on the recorded preparation date. */
+export function ageLabel(preparedOn:string,today:string){const days=ageDays(preparedOn,today);return days===0?'Da oggi':days===1?'Da 1 giorno':'Da '+days+' giorni';}

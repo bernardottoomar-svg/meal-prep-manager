@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1 — UI polish
+
+- Nuovi nomi file icone PWA/Apple e riferimenti versionati; mantenuti asset precedenti e identità installazione.
+- Anzianità compatta: Da oggi, Da 1 giorno, Da N giorni; nessuna nuova riga obbligatoria. Nessuna modifica schema o logica FIFO.
+- Due test di regressione; aggiornamento effettivo icona Home e layout iPhone da verificare.
+
 ## 1.1.0 — Rotation & Design
 
 - Priorità FIFO fisica nel freezer, anzianità in giorni e allocazione virtuale degli impegni; suggerimenti manuali nel calendario ordinati per primo lotto libero, senza doppio conteggio del pasto in modifica.

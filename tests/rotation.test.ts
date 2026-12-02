@@ -1,5 +1,5 @@
 import {test} from 'node:test';import assert from 'node:assert/strict';
-import {rotationRows,consumptionSuggestions,ageDays} from '../src/rotationMath.ts';import {inventory,oldestAvailable} from '../src/stockMath.ts';import type {Batch,Movement,Meal} from '../src/model.ts';
+import {rotationRows,consumptionSuggestions,ageDays,ageLabel} from '../src/rotationMath.ts';import {inventory,oldestAvailable} from '../src/stockMath.ts';import type {Batch,Movement,Meal} from '../src/model.ts';
 const b=(id:string,recipeId:string,preparedOn:string):Batch=>({id,recipeId,recipeVersion:1,preparedOn});
 const m=(batchId:string,quantity:number,id=batchId):Movement=>({id,batchId,quantity,reason:'test',operationId:id,createdAt:'2026-12-01T10:00:00Z'});
 const p=(id:string,recipeId:string,source:Meal['source']='freezer',state:Meal['state']='planned'):Meal=>({id,recipeId,recipeVersion:1,date:'2026-12-01',slot:'Pranzo',source,state,portions:1});
@@ -12,3 +12,5 @@ test('fresco, libero e consumati non impegnano; archiviate escluse solo dai sugg
 test('scarico reale FIFO e annullamento ripristinano priorità',()=>{const used=[...moves,m('old',-2,'consume')];assert.equal(oldestAvailable(batches,used,'A')?.id,'new');assert.equal(rotationRows(batches,used,[])[0].recipeId,'B');assert.equal(rotationRows(batches,[...used,m('old',2,'reverse')],[])[0].recipeId,'A');});
 test('parità date e giorni calendario deterministici',()=>{const r=rotationRows([b('z','A','2026-11-01'),b('a','A','2026-11-01'),b('b','B','2026-11-01')],[m('z',1),m('a',1),m('b',1)],[]);assert.equal(r[0].oldest.batchId,'a');assert.equal(ageDays('2026-11-01','2026-12-01'),30);assert.equal(ageDays('2026-12-01','2026-12-01'),0);});
 test('totali coerenti con inventario e nessuna mutazione',()=>{const plans=[p('1','A'),p('2','B')],before=JSON.stringify([batches,moves,plans]);const rows=rotationRows(batches,moves,plans);for(const r of rows){const inv=inventory(batches,moves,plans).find(x=>x.recipeId===r.recipeId)!;assert.deepEqual([r.ready,r.planned,r.free,r.missing],[inv.ready,inv.planned,inv.free,inv.missing]);}assert.equal(JSON.stringify([batches,moves,plans]),before);});
+
+test('anzianità compatta: oggi, singolare, plurale',()=>{assert.equal(ageLabel('2026-12-02','2026-12-02'),'Da oggi');assert.equal(ageLabel('2026-12-01','2026-12-02'),'Da 1 giorno');assert.equal(ageLabel('2026-11-30','2026-12-02'),'Da 2 giorni');});
