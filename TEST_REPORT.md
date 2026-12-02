@@ -32,3 +32,7 @@ L'utente ha confermato tutti i 18 test finali v0.9.2: aggiornamento, installazio
 ## Accettazione v1.1 — 02/12/2026
 
 Utente conferma tutti i 28 test funzionali della v1.1 Rotation & Design Update: 10 grafica/aggiornamento, 8 rotazione freezer, 6 pianificazione, 4 sicurezza. Workflow 46747067980 completato con successo, commit 70d6f939fcf1bffd8e1b2b4d1c2ec5dd95ccf569. Versione 1.1 accettata come stabile. Nessun reset richiesto.
+
+## Accettazione v1.1.1
+
+Utente conferma tutti i 5 test: versione, icona Home, testo anzianità, impaginazione, conservazione dati. Patch accettata come stabile. Nessun reset richiesto.
