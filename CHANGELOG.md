@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.2 — Ricette 21–25
+
+- Aggiunte le schede R21–R25 con ingredienti, macro per porzione, istruzioni e foto offline. Le installazioni esistenti importano solo gli ID mancanti. Il ripristino T0 include 25 schede.
+- Le versioni storiche e i riferimenti di pasti, lotti e preparazioni restano validi. I rigatoni della R22 sono inclusi nella taratura della pasta.
+
 ## 1.2.1 — Excel import polish
 
 - Esito esplicito, nome file, nessuna modifica rilevata senza backup, differenze macro/profili, errori comprensibili.

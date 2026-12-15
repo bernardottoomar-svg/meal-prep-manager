@@ -13,7 +13,7 @@ Apri https://bernardottoomar-svg.github.io/meal-prep-manager/ in Safari. Esporta
 ## Backup e reset
 Impostazioni → Esporta backup JSON. Verifica la presenza nell'app File, conserva privatamente (non cifrato). Per importare seleziona file, leggi anteprima, esporta copia attuale, verifica e conferma sostituzione. Non unisce archivi. Chiudi altre schede durante ripristino.
  
-Per partire da T0: esporta e conserva backup, apri Ripristina dati iniziali (T0), scarica copia richiesta, verifica riepilogo, spunta verifica, scrivi RESET, conferma. Dopo ricarica: 20 ricette originali con foto; freezer, calendario, cucina, misure e preferenze personali azzerati. Il reset è volontario e non richiesto per aggiornamenti futuri. Se necessario ripristina il backup precedente.
+Per partire da T0: esporta e conserva backup, apri Ripristina dati iniziali (T0), scarica copia richiesta, verifica riepilogo, spunta verifica, scrivi RESET, conferma. Dopo ricarica: 25 ricette iniziali con foto; freezer, calendario, cucina, misure e preferenze personali azzerati. Il reset è volontario e non richiesto per aggiornamenti futuri. Se necessario ripristina il backup precedente.
  
 ## Limiti
 Primo accesso e aggiornamenti online; offline dopo cache pronta. Backup periodici necessari perché iOS può eliminare dati. Nessuna sincronizzazione automatica. Macro stimati dalle schede, non dieta prescritta. Non usare l'anzianità come garanzia di sicurezza alimentare.

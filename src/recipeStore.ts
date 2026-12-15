@@ -1,5 +1,5 @@
-import {catalogue as seed} from './data/catalogue';
-import {CATALOGUE_MARKER} from './resetMath';
+import {catalogue as seed,catalogueAdditions} from './data/catalogue';
+import {CATALOGUE_MARKER,EXPANSION_MARKER} from './resetMath';
 import {department} from './shoppingDepartment';
 import {openDatabase,readAll} from './db';
 import type {Recipe,Ingredient,RecipeIngredient} from './model';
@@ -14,13 +14,16 @@ const clean=(r:FullRecipe):FullRecipe=>{
  if(Object.values(r.macros).some(v=>v!==null&&(!Number.isFinite(v)||v<0)))throw new Error('Controlla i valori nutrizionali.');
  return {...r,name,category,items:r.items.map(i=>({...i,name:i.name.trim(),unit:i.unit.trim()}))};
 };
-function writeRecipe(tx:IDBTransaction,r:FullRecipe){
+function writeRecipe(tx:IDBTransaction,r:FullRecipe,existingIngredients?:Set<string>){
  const {items,...recipe}=clean(r);
  tx.objectStore('recipes').add(recipe);
  items.forEach((i,n)=>{
   const ingredientId=normalizedName(i.name);
   const ingredient:Ingredient={id:ingredientId,name:i.name,department:department(i.name)};
-  tx.objectStore('ingredients').put(ingredient);
+  if(!existingIngredients?.has(ingredientId)){
+   tx.objectStore('ingredients').put(ingredient);
+   existingIngredients?.add(ingredientId);
+  }
   const link:RecipeIngredient={id:r.id+':'+r.version+':'+n,recipeId:r.id,recipeVersion:r.version,ingredientId,quantity:i.quantity,...(i.quantityMax!==undefined?{quantityMax:i.quantityMax}:{}),unit:i.unit,optional:i.optional,note:i.name};
   tx.objectStore('recipe_ingredients').add(link);
  });
@@ -30,9 +33,34 @@ export async function initializeRecipes():Promise<void>{
  return new Promise((resolve,reject)=>{
   const tx=db.transaction(['recipes','ingredients','recipe_ingredients','settings'],'readwrite');
   const settings=tx.objectStore('settings');
-  const req=settings.get('seed-recipes-v1');
-  tx.oncomplete=()=>resolve();tx.onabort=()=>reject(tx.error||new Error('Importazione annullata'));tx.onerror=()=>{};
-  req.onsuccess=()=>{if(req.result)return;try{for(const r of seed)writeRecipe(tx,r);settings.put({id:'seed-recipes-v1',count:seed.length});settings.put({id:CATALOGUE_MARKER,count:seed.length});}catch(e){tx.abort();reject(e);}};
+  const initialized=settings.get('seed-recipes-v1');
+  const expansion=settings.get(EXPANSION_MARKER);
+  tx.oncomplete=()=>resolve();
+  tx.onabort=()=>reject(tx.error||new Error('Importazione annullata'));
+  expansion.onsuccess=()=>{
+   if(expansion.result)return;
+   if(!initialized.result){
+    try{
+     for(const recipe of seed)writeRecipe(tx,recipe);
+     settings.put({id:'seed-recipes-v1',count:seed.length});
+     settings.put({id:CATALOGUE_MARKER,count:20});
+     settings.put({id:EXPANSION_MARKER});
+    }catch(error){tx.abort();reject(error);}
+    return;
+   }
+   const keys=tx.objectStore('recipes').getAllKeys();
+   const ingredientIds=tx.objectStore('ingredients').getAllKeys();
+   ingredientIds.onsuccess=()=>{
+    try{
+     const existingRecipes=new Set(keys.result.map(key=>Array.isArray(key)?String(key[0]):String(key)));
+     const existingIngredients=new Set(ingredientIds.result.map(String));
+     for(const recipe of catalogueAdditions){
+      if(!existingRecipes.has(recipe.id))writeRecipe(tx,recipe,existingIngredients);
+     }
+     settings.put({id:EXPANSION_MARKER});
+    }catch(error){tx.abort();reject(error);}
+   };
+  };
  });
 }
 export async function listRecipes():Promise<FullRecipe[]>{
