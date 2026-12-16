@@ -1,4 +1,6 @@
 # Meal Prep Manager — consolidamento Master 1.0
+
+**Versione applicativa stabile attuale: 1.2.3 (16/12/2026).**
 Data: 01/12/2026. App 1.0.0. Addendum al documento Master v1.0 approvato (conservato nel progetto); non sostituisce né modifica i requisiti D01–D06.
  
 | Requisiti | Esito funzionale |
@@ -24,3 +26,6 @@ RL01–RL14 approvati dall'utente. Vedere RELEASE_1.2.md per implementazione, li
 
 ## Addendum approvato v1.2.3 — Pulizia UX (16/12/2026)
 UX01–UX06 approvati: Recipe Lab in fondo al ricettario, rimozione riga versione/sottotitolo e stato database positivo dall'intestazione (versione in Impostazioni, errori e aggiornamento ancora visibili); Scorte come nome della sezione F01–F05 e Dalle scorte nel Piano; rimozione didascalie richieste in Scorte e Misure; sessioni cucina annullate non visibili, ma conservate in IndexedDB e backup. Le sessioni parzialmente completate rimangono consultabili. Nessuna modifica alle operazioni F/C/M/P, alla pianificazione manuale, alle versioni ricetta, agli identificativi freezer o allo schema 1. Consultare RELEASE_1.2.3.md per il collaudo.
+
+### Accettazione v1.2.3
+Accettazione confermata dall'utente il 16/12/2026: 18/18 verifiche funzionali su iPhone superate (9 aggiornamento e grafica, 6 regressione, 3 sicurezza). 78/78 test automatici superati; build e deploy GitHub Pages confermati dal workflow 49730645399. Baseline applicativa dcf4b0bbf9aff548d5b959b149df6b093cbf8ae3. Versione 1.2.3 approvata come stabile; nessun reset, migrazione o modifica al codice per l'accettazione.

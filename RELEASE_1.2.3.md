@@ -26,3 +26,6 @@ Prima dell'aggiornamento: esporta backup JSON e verifica il file; non disinstall
 9. Lista spesa e sessioni completate ancora accessibili.
 10. Chiudi e riapri, verifica i dati precedenti; prova modalità aereo dopo cache pronta.
 11. Esporta nuovo backup e verifica che sia salvato in File; ripristino solo se necessario, non sullo storico reale per prova.
+
+## Stato finale — STABILE
+Accettazione confermata dall'utente il 16/12/2026: 18/18 verifiche funzionali su iPhone superate (9 aggiornamento e grafica, 6 regressione, 3 sicurezza). 78/78 test automatici superati; build e deploy GitHub Pages confermati dal workflow 49730645399. Baseline applicativa dcf4b0bbf9aff548d5b959b149df6b093cbf8ae3. Versione 1.2.3 approvata come stabile; nessun reset, migrazione o modifica al codice per l'accettazione.

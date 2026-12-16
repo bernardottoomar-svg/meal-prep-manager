@@ -1,6 +1,7 @@
 # Changelog
 
-## 1.2.3 — Pulizia interfaccia (16/12/2026)
+## 1.2.3 — Pulizia interfaccia (16/12/2026) — STABILE
+- Accettazione utente: 18/18 test iPhone, 78/78 test automatici; workflow di pubblicazione 49730645399 riuscito. Versione approvata e mantenuta invariata.
 - Recipe Lab spostato dopo il ricettario; intestazione senza versione, sottotitolo e stato positivo del database. Versione consultabile in Impostazioni; errori e aggiornamenti PWA restano visibili.
 - Scorte sostituisce Freezer nell'interfaccia; Piano: Dalle scorte. Rimosse didascalie ridondanti in Scorte e Misure.
 - Cucina: sessioni annullate nascoste anche dopo annullamento, mantenute nello storico e nel backup. Sessioni parzialmente completate ancora visibili.
