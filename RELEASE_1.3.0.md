@@ -14,6 +14,7 @@
 - v1.3.0: 88/88 test (78 esistenti, con aggiornamento delle sole asserzioni di versione; 9 nuovi di dominio e 1 integrazione IndexedDB).
 - Integrazione IndexedDB simulata (fake-indexeddb, solo dev): inizializzazione da snapshot precedente con ricette versionate, lotti, movimenti, piano, preparazioni, lista, misure e impostazioni; confronto record per record, ripetizione idempotente, cucina mista, produzione effettiva, cinque pasti, FIFO e storno, spostamento, backup/import e round-trip workbook separato.
 - Type-check, bundle Vite e service worker completati. Warning di dimensione bundle già presente nella baseline, non bloccante. Nessun test automatico indebolito.
+- CI GitHub Actions 49838033651 conclusa con successo sul commit applicativo 180bf6d0714e1abda8ba93e07dab03832b31f107: 88 test, 88 passati, 0 falliti; build e service worker completati, artefatto di validazione 17019496742 (non pubblicato), digest SHA-256 0c10b575f6e1003665aed754e05c322ba36993057686f81d8bd83a3ab10ea907.
 - Chrome reale non disponibile nell'ambiente locale; i test IndexedDB non sostituiscono il collaudo UI/Safari su dispositivo. La CI del ramo esegue npm ci, test e build, senza autorizzazioni Pages o deploy.
 
 ## Collaudo iPhone prima del rilascio (su ambiente isolato o dopo approvazione del deploy)
