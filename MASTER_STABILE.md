@@ -29,3 +29,22 @@ UX01–UX06 approvati: Recipe Lab in fondo al ricettario, rimozione riga version
 
 ### Accettazione v1.2.3
 Accettazione confermata dall'utente il 16/12/2026: 18/18 verifiche funzionali su iPhone superate (9 aggiornamento e grafica, 6 regressione, 3 sicurezza). 78/78 test automatici superati; build e deploy GitHub Pages confermati dal workflow 49730645399. Baseline applicativa dcf4b0bbf9aff548d5b959b149df6b093cbf8ae3. Versione 1.2.3 approvata come stabile; nessun reset, migrazione o modifica al codice per l'accettazione.
+
+
+## Addendum approvato v1.3.0 — Colazioni e spuntini (16/12/2026)
+
+**Stato: candidata, ramo feature/v1.3.0-colazioni-spuntini.** La versione stabile e in produzione resta 1.2.3 fino al completamento del collaudo e all'autorizzazione al rilascio.
+
+| Requisito | Decisione approvata |
+|---|---|
+| CS01 / R01–R03 | Due famiglie nel Ricettario: 25 pasti principali e 15 nuove ricette CS-01–CS-15, dolci/salate, 6 porzioni base, unità di porzione esplicita, macro stimati, istruzioni originali. Dati personali e storico preservati. Nuove ricette personali assegnabili a una famiglia. |
+| CS02 / C01–C05 | Cinque slot per giorno, nell'ordine Colazione, Spuntino mattutino, Pranzo, Spuntino pomeridiano, Cena; 35 settimanali. Inserimento manuale e facoltativo, filtro famiglia predefinito disattivabile, fresco/libero/scorte, spostamento/consumo/annullamento invariati. |
+| CS03 / F01–F05 | Unico database e inventario, indicatori e ricette separati visivamente per famiglia. Una busta/porzione è l'unità gestionale, non il singolo pezzo. FIFO, impegni virtuali, saldo e storico invariati. |
+| CS04 / P01–P05 | Sessioni miste, selettore per famiglia; default 5 o 6 secondo scheda, liste aggregate per equivalenza e unità compatibili, carico delle sole porzioni realmente congelate. |
+| CS05 / RL01–RL14 | Calibrazione massiva pasta/riso/cous esclusivamente per pasti principali, anche nel calcolo sottostante. Colazioni/spuntini: revisione individuale, porzioni proporzionali, stime per differenza, profili nutrizionali condivisi, versionamento e Master Excel distinti per famiglia con import coerente al perimetro scelto. |
+| CS06 / T01–T08 | Schema IndexedDB 1, undici archivi, nomi/chiavi/identità PWA invariati; aggiornamento atomico e append-only dei soli ID mancanti. Nessun reset o dato operativo sintetico. Backup precedenti validi; nuovi backup con 5 slot validi in v1.3; T0 volontario e protetto ripristina 40 schede senza scorte. |
+| CS07 / M01–M03 | Sezione Misure non modificata; nessun piano generato automaticamente, nessun servizio a pagamento. |
+
+Fonte nuove ricette: Colazioni.zip (15 PDF CS-01–CS-15, forniti dall'utente). Le immagini illustrative dei PDF non sono ridistribuite nel repository pubblico; foto delle 25 originali mantenute. Le denominazioni delle uova sgusciate con quantità in grammi sono uniformate, con conteggi indicativi originali nelle note. Macro originali stimati, non ricalcolati. Per modifiche individuali con profilazione mancante, il Lab richiede di completare il profilo condiviso come in v1.2.
+
+Collaudo candidato: 88/88 test automatici (78 regressioni + 10 nuove verifiche, incluse transazioni IndexedDB simulate e round-trip Excel reale), type-check/build/cache riusciti localmente. Vedere RELEASE_1.3.0.md. Collaudo Safari/iPhone e validazione GitHub Actions da completare prima della promozione.

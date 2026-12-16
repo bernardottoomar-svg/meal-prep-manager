@@ -1,3 +1,4 @@
+import {isMealSlot} from './mealFamilies.ts';
 import type {Meal,Slot,Batch,Movement} from './model.ts';
 import {oldestAvailable,checkQuantity,balance} from './stockMath.ts';
 export function mealId(date:string,slot:Slot){return date+'|'+slot;}
@@ -24,8 +25,9 @@ export function reversePlan(meal:Meal,movements:Movement[],operationId:string,no
 }
 
 export function movePlan(meal:Meal,date:string,slot:Slot,occupied:boolean):Meal{
- checkMealDate(date);if(!['Pranzo','Cena'].includes(slot))throw new Error('Slot non valido.');
+ checkMealDate(date);if(!isMealSlot(slot))throw new Error('Slot non valido.');
  if(meal.state!=='planned')throw new Error('Annulla prima il consumo.');
  if(occupied)throw new Error('Destinazione occupata: scegli uno slot libero.');
  return {...meal,date,slot,revision:(meal.revision??0)+1};
 }
+

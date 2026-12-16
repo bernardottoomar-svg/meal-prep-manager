@@ -45,3 +45,6 @@ v0.2: strutturare le 20 schede PDF originali (con fotografie), verificare ingred
 [Recipe Lab v1.2](RELEASE_1.2.md): personalizzazione, versioni, Master Excel.
 
 [Pulizia interfaccia v1.2.3](RELEASE_1.2.3.md): Scorte, Recipe Lab in fondo, sessioni annullate nascoste.
+
+
+[Candidata v1.3.0](RELEASE_1.3.0.md): colazioni e spuntini, cinque slot giornalieri. In ramo dedicato, CI di validazione senza pubblicazione. Produzione invariata fino all’approvazione del rilascio.

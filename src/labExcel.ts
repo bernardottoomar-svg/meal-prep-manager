@@ -1,4 +1,5 @@
 import ExcelJS from 'exceljs';
+import type {RecipeFamily} from './model';
 import type {FullRecipe,Item} from './recipeStore';
 import {keys,profileKey,validateProfiles,recalculate} from './labMath';
 import type {Profiles,Profile} from './labMath';
@@ -29,4 +30,5 @@ export async function readWorkbook(file:File,history:FullRecipe[],current:Profil
  if(seenRows.size!==latest.reduce((n,r)=>n+r.items.length,0))throw Error('Righe mancanti: esporta nuovamente il Master.');
  return {profiles,changes:latest.flatMap(base=>{const items=changes.get(base.id)||base.items;const result=recalculate(base,items,profiles);return result.changed?[{base,draft:{...base,items,macros:result.macros},result}]:[];})};
 }
-export function downloadWorkbook(buffer:ArrayBuffer){const blob=new Blob([buffer],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Ricettario-Master.xlsx';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);}
+export function downloadWorkbook(buffer:ArrayBuffer,family:RecipeFamily='main'){const blob=new Blob([buffer],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=family==='breakfast'?'Ricettario-Master-Colazioni-Spuntini.xlsx':'Ricettario-Master-Pasti-Principali.xlsx';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);}
+

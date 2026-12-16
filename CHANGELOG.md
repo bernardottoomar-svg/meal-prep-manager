@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.0 — Colazioni e spuntini (16/12/2026) — CANDIDATA
+- 15 ricette CS, due famiglie, 5 slot giornalieri, scorte distinte visivamente, cucina mista e liste aggregate.
+- Regolazione massiva solo pasti principali; modifica individuale e Master Excel per famiglia; profili condivisi.
+- Import append-only atomico, schema/identità e dati operativi invariati. T0 volontario con 40 originali.
+- 88/88 verifiche locali; build e service worker riusciti. CI dedicata senza deploy; collaudo iPhone e rilascio da autorizzare.
+
 ## 1.2.3 — Pulizia interfaccia (16/12/2026) — STABILE
 - Accettazione utente: 18/18 test iPhone, 78/78 test automatici; workflow di pubblicazione 49730645399 riuscito. Versione approvata e mantenuta invariata.
 - Recipe Lab spostato dopo il ricettario; intestazione senza versione, sottotitolo e stato positivo del database. Versione consultabile in Impostazioni; errori e aggiornamenti PWA restano visibili.
@@ -125,3 +131,4 @@
 - Modello dati e inizializzazione IndexedDB v1, senza scorte o ricette fittizie.
 - Test unitari del calendario. Funzionalità gestionali rinviate alle versioni già approvate.
 - Configurazione di pubblicazione GitHub Pages mediante GitHub Actions; nessuna modifica funzionale.
+

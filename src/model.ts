@@ -1,11 +1,14 @@
 export type Section = 'recipes' | 'freezer' | 'plan' | 'measurements' | 'prep';
-export type Slot = 'Pranzo' | 'Cena';
+export type Slot = 'Colazione' | 'Spuntino mattutino' | 'Pranzo' | 'Spuntino pomeridiano' | 'Cena';
+export type RecipeFamily = 'main' | 'breakfast';
 export type Source = 'freezer' | 'fresh' | 'free';
 export interface Recipe {
     id: string;
     version: number;
     name: string;
     category: string;
+    family?: RecipeFamily;
+    portionLabel?: string;
     basePortions: number;
     macros: {
         kcal: number | null;
@@ -112,3 +115,4 @@ export interface Settings {
     schemaVersion: 1;
     excludedIngredients: string[];
 }
+

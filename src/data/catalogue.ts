@@ -1,4 +1,5 @@
 import seed from './recipes.json';
+import breakfast from './breakfastRecipes.json';
 import additions from './recipes21to25.json';
 import type {SeedRecipe} from '../resetMath';
 import R01 from './photos/R01.jpg?inline';
@@ -29,4 +30,6 @@ import R25 from './photos/R25.jpg?inline';
 const photos:Record<string,string>={R01,R02,R03,R04,R05,R06,R07,R08,R09,R10,R11,R12,R13,R14,R15,R16,R17,R18,R19,R20,R21,R22,R23,R24,R25};
 export const originalCatalogue:SeedRecipe[]=seed.map(r=>({...r,photo:photos[r.id]}));
 export const catalogueAdditions:SeedRecipe[]=additions.map(r=>({...r,photo:photos[r.id]}));
-export const catalogue=[...originalCatalogue,...catalogueAdditions];
+export const breakfastCatalogue:SeedRecipe[]=breakfast.map(r=>({...r,family:'breakfast'}));
+export const catalogue=[...originalCatalogue,...catalogueAdditions,...breakfastCatalogue];
+

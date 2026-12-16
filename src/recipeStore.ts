@@ -1,5 +1,6 @@
-import {catalogue as seed,catalogueAdditions} from './data/catalogue';
-import {CATALOGUE_MARKER,EXPANSION_MARKER} from './resetMath';
+import {catalogue as seed,catalogueAdditions,breakfastCatalogue} from './data/catalogue';
+import {CATALOGUE_MARKER,EXPANSION_MARKER,BREAKFAST_MARKER} from './resetMath';
+import {missingCatalogueIds} from './mealFamilies';
 import {department} from './shoppingDepartment';
 import {openDatabase,readAll} from './db';
 import type {Recipe,Ingredient,RecipeIngredient} from './model';
@@ -8,6 +9,7 @@ export interface Item {name:string;quantity:number|null;quantityMax?:number;unit
 export interface FullRecipe extends Recipe {items:Item[];}
 const clean=(r:FullRecipe):FullRecipe=>{
  const name=r.name.trim(),category=r.category.trim();
+ if(r.family!==undefined&&!['main','breakfast'].includes(r.family))throw new Error('Famiglia ricetta non valida.');
  if(r.rating!==undefined&&(!Number.isInteger(r.rating)||r.rating<1||r.rating>5))throw new Error('Valutazione da 1 a 5.');
  if(!name||!category||!Number.isInteger(r.basePortions)||r.basePortions<1)throw new Error('Nome, categoria e porzioni base validi sono obbligatori.');
  if(!r.items.length||r.items.some(i=>!i.name.trim()||!i.unit.trim()||!validQuantity(i.quantity,i.quantityMax)))throw new Error('Controlla ingredienti, quantità e unità.');
@@ -34,17 +36,18 @@ export async function initializeRecipes():Promise<void>{
   const tx=db.transaction(['recipes','ingredients','recipe_ingredients','settings'],'readwrite');
   const settings=tx.objectStore('settings');
   const initialized=settings.get('seed-recipes-v1');
-  const expansion=settings.get(EXPANSION_MARKER);
+  const expansion=settings.get(EXPANSION_MARKER),breakfast=settings.get(BREAKFAST_MARKER);
   tx.oncomplete=()=>resolve();
   tx.onabort=()=>reject(tx.error||new Error('Importazione annullata'));
-  expansion.onsuccess=()=>{
-   if(expansion.result)return;
+  breakfast.onsuccess=()=>{
+   if(expansion.result&&breakfast.result)return;
    if(!initialized.result){
     try{
      for(const recipe of seed)writeRecipe(tx,recipe);
      settings.put({id:'seed-recipes-v1',count:seed.length});
      settings.put({id:CATALOGUE_MARKER,count:20});
      settings.put({id:EXPANSION_MARKER});
+     settings.put({id:BREAKFAST_MARKER});
     }catch(error){tx.abort();reject(error);}
     return;
    }
@@ -54,10 +57,10 @@ export async function initializeRecipes():Promise<void>{
     try{
      const existingRecipes=new Set(keys.result.map(key=>Array.isArray(key)?String(key[0]):String(key)));
      const existingIngredients=new Set(ingredientIds.result.map(String));
-     for(const recipe of catalogueAdditions){
-      if(!existingRecipes.has(recipe.id))writeRecipe(tx,recipe,existingIngredients);
-     }
+     const additions=[...(!expansion.result?catalogueAdditions:[]),...(!breakfast.result?breakfastCatalogue:[])];
+     for(const recipe of missingCatalogueIds(additions,existingRecipes))writeRecipe(tx,recipe,existingIngredients);
      settings.put({id:EXPANSION_MARKER});
+     settings.put({id:BREAKFAST_MARKER});
     }catch(error){tx.abort();reject(error);}
    };
   };
@@ -87,3 +90,4 @@ export async function saveRecipe(draft:FullRecipe,mode:'new'|'edit'|'duplicate')
  });
 }
 export function emptyRecipe():FullRecipe{return {id:'',version:0,name:'',category:'Altro',basePortions:5,macros:{kcal:null,protein:null,carbs:null,fat:null},archived:false,procedure:[],storage:'',reheat:'',notes:'',items:[{name:'',quantity:null,unit:'g',optional:false}]};}
+

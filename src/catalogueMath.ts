@@ -38,5 +38,6 @@ export function planCatalogueUpgrade(before:Backup,verified:SeedRecipe[],legacy:
   added.push(id);
  }
  data.settings.push({id:CATALOGUE_MARKER,count:20,added,preserved,already});
- return {before,candidate:validateBackup({...before,appVersion:'1.2.3',exportedAt:now,data}),added,preserved,already};
+ return {before,candidate:validateBackup({...before,appVersion:'1.3.0',exportedAt:now,data}),added,preserved,already};
 }
+

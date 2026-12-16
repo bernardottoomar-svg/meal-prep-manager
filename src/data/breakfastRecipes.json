@@ -1,0 +1,1137 @@
+[
+  {
+    "id": "CS-01",
+    "version": 1,
+    "name": "Pancake proteici al cioccolato",
+    "category": "Dolce",
+    "family": "breakfast",
+    "basePortions": 6,
+    "portionLabel": "2 pancake",
+    "macros": {
+      "kcal": 260.0,
+      "protein": 18.3,
+      "carbs": 24.0,
+      "fat": 9.4
+    },
+    "archived": false,
+    "procedure": [
+      "Unisci farina di avena, whey e lievito. In un secondo recipiente amalgama uova, yogurt e latte.",
+      "Incorpora i liquidi negli ingredienti secchi, poi aggiungi le gocce di cioccolato. Riposa 5 minuti; regola con poca acqua se necessario.",
+      "Ungi una padella antiaderente con l’olio. Dividi la pastella in 12 dischi da circa 63 g (al netto dell’olio della padella).",
+      "Cuoci a fuoco medio-basso circa 2 minuti per lato, fino a cottura al centro. Procedi a più riprese."
+    ],
+    "storage": "Dopo la cottura, raffredda rapidamente e trasferisci in frigorifero o freezer entro 2 ore.\nSovrapponi 2 pancake con carta forno tra i dischi. Precongela separatamente e poi confeziona insieme in una busta.\nPrecongela, sigilla in buste 15 × 25 cm e conserva a -18 °C. Rotazione qualitativa consigliata: 60 giorni.",
+    "reheat": "Da scongelati: microonde 30-60 secondi oppure tostapane. Puoi abbinarli a yogurt, latte o frutta. Apri la busta e scongela in frigorifero (0-4 °C). Non scaldare nella busta se non idonea.",
+    "notes": "Porzione: 2 pancake (12 pezzi totali) · Peso finale stimato: 105-120 g · Tempo attivo: 15-20 min.\nTempo totale: 35-40 MIN.\nIpotesi macro: whey 75% proteine, yogurt 0%, latte parz. scremato (se utilizzati).\nRiferimenti: CREA; USDA FSIS; OSU Extension.\nMacro stimati da valori medi: controlla le etichette. Ricetta da collaudare.\nFonte: CS-01.pdf.\nIndicazione base originale: Uova sgusciate (circa 2 uova).",
+    "items": [
+      {
+        "name": "Farina di avena",
+        "quantity": 180.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Whey alla vaniglia",
+        "quantity": 60.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Uova sgusciate",
+        "quantity": 100.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Yogurt greco 0%",
+        "quantity": 200.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Latte parzialmente scremato",
+        "quantity": 170.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Gocce di cioccolato fondente",
+        "quantity": 40.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio di semi",
+        "quantity": 10.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Lievito per dolci",
+        "quantity": 8.0,
+        "unit": "g",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "CS-02",
+    "version": 1,
+    "name": "Banana bread proteico alle noci",
+    "category": "Dolce",
+    "family": "breakfast",
+    "basePortions": 6,
+    "portionLabel": "1 fetta spessa",
+    "macros": {
+      "kcal": 287.0,
+      "protein": 17.0,
+      "carbs": 33.2,
+      "fat": 9.5
+    },
+    "archived": false,
+    "procedure": [
+      "Schiaccia le banane; incorpora uova, yogurt e olio.",
+      "Aggiungi farina, whey, cannella e lievito. Mescola brevemente e incorpora le noci tritate grossolanamente.",
+      "Versa in uno stampo da plumcake di circa 20 × 10 cm foderato con carta forno.",
+      "Cuoci in forno statico a 170 °C per 45-55 minuti. Verifica la cottura al centro; lascia raffreddare e taglia 6 fette di uguale peso."
+    ],
+    "storage": "Dopo la cottura, raffredda rapidamente e trasferisci in frigorifero o freezer entro 2 ore.\nPrecongela le fette singolarmente, poi sigilla una fetta per busta.\nPrecongela, sigilla in buste 15 × 25 cm e conserva a -18 °C. Rotazione qualitativa consigliata: 60 giorni.",
+    "reheat": "Da scongelato: consumalo freddo oppure scaldalo 20-40 secondi al microonde o nel tostapane. Apri la busta e scongela in frigorifero (0-4 °C). Non scaldare nella busta se non idonea.",
+    "notes": "Porzione: 1 fetta spessa (6 fette) · Peso finale stimato: 110-125 g · Tempo attivo: 10-15 min.\nTempo totale: 55-70 MIN.\nIpotesi macro: whey 75% proteine, yogurt 0%, latte parz. scremato (se utilizzati).\nRiferimenti: CREA; USDA FSIS; OSU Extension.\nMacro stimati da valori medi: controlla le etichette. Ricetta da collaudare.\nFonte: CS-02.pdf.\nIndicazione base originale: Uova sgusciate (circa 2 uova).",
+    "items": [
+      {
+        "name": "Banane mature sbucciate",
+        "quantity": 260.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Farina tipo 0",
+        "quantity": 180.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Whey alla vaniglia",
+        "quantity": 60.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Uova sgusciate",
+        "quantity": 100.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Yogurt greco 0%",
+        "quantity": 150.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Noci sgusciate",
+        "quantity": 45.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio di semi",
+        "quantity": 10.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Lievito per dolci",
+        "quantity": 10.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cannella",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "CS-03",
+    "version": 1,
+    "name": "Brownie proteico al doppio cioccolato",
+    "category": "Dolce",
+    "family": "breakfast",
+    "basePortions": 6,
+    "portionLabel": "1 brownie",
+    "macros": {
+      "kcal": 290.0,
+      "protein": 16.2,
+      "carbs": 27.5,
+      "fat": 12.4
+    },
+    "archived": false,
+    "procedure": [
+      "Sciogli 60 g di cioccolato con il burro a bagnomaria o nel microonde, poi lascia intiepidire.",
+      "Amalgama uova, yogurt e zucchero; incorpora il cioccolato fuso.",
+      "Aggiungi farina, whey, cacao e lievito. Incorpora i restanti 30 g di cioccolato tritato.",
+      "Versa in uno stampo di circa 18 × 18 cm. Cuoci in forno statico a 175 °C per 20-25 minuti: centro cotto, ma morbido.",
+      "Lascia raffreddare e taglia in 6 porzioni di uguale peso."
+    ],
+    "storage": "Dopo la cottura, raffredda rapidamente e trasferisci in frigorifero o freezer entro 2 ore.\nPrecongela ciascun pezzo fino a renderlo compatto, poi confeziona una porzione per busta.\nPrecongela, sigilla in buste 15 × 25 cm e conserva a -18 °C. Rotazione qualitativa consigliata: 60 giorni.",
+    "reheat": "Da scongelato: consumalo freddo o al microonde per 15-25 secondi, secondo consistenza desiderata. Apri la busta e scongela in frigorifero (0-4 °C). Non scaldare nella busta se non idonea.",
+    "notes": "Porzione: 1 brownie (6 pezzi totali) · Peso finale stimato: 85-95 g · Tempo attivo: 15 min.\nTempo totale: 35-40 MIN.\nIpotesi macro: whey 75% proteine, yogurt 0%, latte parz. scremato (se utilizzati).\nRiferimenti: CREA; USDA FSIS; OSU Extension.\nMacro stimati da valori medi: controlla le etichette. Ricetta da collaudare.\nFonte: CS-03.pdf.\nIndicazione base originale: Uova sgusciate (circa 2 uova).",
+    "items": [
+      {
+        "name": "Farina tipo 0",
+        "quantity": 100.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Whey alla vaniglia",
+        "quantity": 60.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cacao amaro",
+        "quantity": 25.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cioccolato fondente 70%",
+        "quantity": 90.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Uova sgusciate",
+        "quantity": 100.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Yogurt greco 0%",
+        "quantity": 160.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Zucchero",
+        "quantity": 45.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Burro",
+        "quantity": 20.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Lievito per dolci",
+        "quantity": 4.0,
+        "unit": "g",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "CS-04",
+    "version": 1,
+    "name": "Mini focaccine prosciutto e mozzarella",
+    "category": "Salato",
+    "family": "breakfast",
+    "basePortions": 6,
+    "portionLabel": "1 focaccina",
+    "macros": {
+      "kcal": 230.0,
+      "protein": 14.3,
+      "carbs": 32.4,
+      "fat": 4.7
+    },
+    "archived": false,
+    "procedure": [
+      "Mescola farina, lievito e sale; incorpora lo yogurt e impasta per qualche minuto.",
+      "Dividi in 6 palline da circa 77 g ciascuna. Scola e asciuga bene la mozzarella.",
+      "Stendi ogni pallina, farcisci con prosciutto e mozzarella e richiudi accuratamente i bordi.",
+      "Appiattisci le focaccine e spennella con l’olio. Cuoci a 190 °C in forno statico per 20-25 minuti, fino a doratura e completa cottura."
+    ],
+    "storage": "Dopo la cottura, raffredda rapidamente e trasferisci in frigorifero o freezer entro 2 ore.\nRaffredda rapidamente e precongela le focaccine singolarmente; sigillane una per busta.\nPrecongela, sigilla in buste 15 × 25 cm e conserva a -18 °C. Rotazione qualitativa consigliata: 60 giorni.",
+    "reheat": "Da scongelata: friggitrice ad aria a 160-170 °C per 5-8 min, o più se necessario. Porta il centro a 74 °C. Apri la busta e scongela in frigorifero (0-4 °C). Non scaldare nella busta se non idonea.",
+    "notes": "Porzione: 1 focaccina (6 pezzi totali) · Peso finale stimato: 95-105 g · Tempo attivo: 20 min.\nTempo totale: 40-45 MIN.\nIpotesi macro: whey 75% proteine, yogurt 0%, latte parz. scremato (se utilizzati).\nRiferimenti: CREA; USDA FSIS; OSU Extension.\nMacro stimati da valori medi: controlla le etichette. Ricetta da collaudare.\nFonte: CS-04.pdf.",
+    "items": [
+      {
+        "name": "Farina tipo 0",
+        "quantity": 250.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Yogurt greco 0%",
+        "quantity": 200.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Prosciutto cotto",
+        "quantity": 100.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Mozzarella light",
+        "quantity": 100.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine di oliva",
+        "quantity": 10.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Lievito istantaneo per salati",
+        "quantity": 8.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Sale",
+        "quantity": 3.0,
+        "unit": "g",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "CS-05",
+    "version": 1,
+    "name": "Barrette avena, arachidi e cioccolato",
+    "category": "Dolce",
+    "family": "breakfast",
+    "basePortions": 6,
+    "portionLabel": "1 barretta",
+    "macros": {
+      "kcal": 234.0,
+      "protein": 15.1,
+      "carbs": 20.2,
+      "fat": 9.8
+    },
+    "archived": false,
+    "procedure": [
+      "Frulla grossolanamente metà dei fiocchi di avena e lascia interi gli altri. Mescola l’avena con le whey.",
+      "Amalgama miele e burro di arachidi, intiepidendoli leggermente se necessario.",
+      "Unisci il composto all’avena; incorpora il latte gradualmente e infine il cioccolato tritato.",
+      "Distribuisci negli stampi per barrette e comprimi bene. Riponi subito in frigorifero per 1-2 ore, poi precongela e sforma. Non è prevista cottura."
+    ],
+    "storage": "Fai rassodare le barrette in frigorifero per 1-2 ore; mantienile al freddo fino al precongelamento.\nPrecongela le barrette e sigillane una per busta. Formato 12 × 20 cm ideale se già disponibile.\nPrecongela, sigilla in buste 15 × 25 cm e conserva a -18 °C. Rotazione qualitativa consigliata: 60 giorni.",
+    "reheat": "Scongela in frigorifero, senza rigenerazione. Contiene latte: mantienila refrigerata anche durante il trasporto. Apri la busta e scongela in frigorifero (0-4 °C). Non scaldare nella busta se non idonea.",
+    "notes": "Porzione: 1 barretta (6 pezzi totali) · Peso finale stimato: 60 g · Tempo attivo: 15 min.\nTempo totale: 15 MIN + RIPOSO.\nIpotesi macro: whey 75% proteine, yogurt 0%, latte parz. scremato (se utilizzati).\nRiferimenti: CREA; USDA FSIS; OSU Extension.\nMacro stimati da valori medi: controlla le etichette. Ricetta da collaudare.\nFonte: CS-05.pdf.",
+    "items": [
+      {
+        "name": "Fiocchi di avena pronti al consumo",
+        "quantity": 100.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Whey alla vaniglia",
+        "quantity": 75.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Burro di arachidi 100%",
+        "quantity": 65.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Miele",
+        "quantity": 45.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cioccolato fondente",
+        "quantity": 35.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Latte parzialmente scremato",
+        "quantity": 40.0,
+        "unit": "g",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "CS-06",
+    "version": 1,
+    "name": "Tortini di patate dolci e parmigiano",
+    "category": "Salato",
+    "family": "breakfast",
+    "basePortions": 6,
+    "portionLabel": "2 tortini",
+    "macros": {
+      "kcal": 222.0,
+      "protein": 12.5,
+      "carbs": 21.6,
+      "fat": 8.3
+    },
+    "archived": false,
+    "procedure": [
+      "Pela circa 600 g di patate dolci crude e tagliale a cubetti. Cuocile al vapore, al microonde o in forno senza olio.",
+      "Pesa 450 g di patate cotte e riducile in purea. Incorpora uova, fiocchi di latte e olio.",
+      "Aggiungi farina, parmigiano e lievito, poi insaporisci con rosmarino, sale e pepe.",
+      "Distribuisci in 12 stampini da muffin capienti. Cuoci in forno statico a 180 °C per 25-30 minuti, fino a completa cottura del centro."
+    ],
+    "storage": "Dopo la cottura, raffredda rapidamente e trasferisci in frigorifero o freezer entro 2 ore.\nPrecongela i tortini singolarmente, quindi sigilla 2 tortini per busta.\nPrecongela, sigilla in buste 15 × 25 cm e conserva a -18 °C. Rotazione qualitativa consigliata: 60 giorni.",
+    "reheat": "Da scongelati: friggitrice ad aria a 160-170 °C per 6-10 min, o più se necessario. Porta il centro a 74 °C. Apri la busta e scongela in frigorifero (0-4 °C). Non scaldare nella busta se non idonea.",
+    "notes": "Porzione: 2 tortini (12 pezzi totali) · Peso finale stimato: 130-150 g · Tempo attivo: 15-20 min.\nTempo totale: CIRCA 60 MIN.\nIpotesi macro: whey 75% proteine, yogurt 0%, latte parz. scremato (se utilizzati).\nRiferimenti: CREA; USDA FSIS; OSU Extension.\nMacro stimati da valori medi: controlla le etichette. Ricetta da collaudare.\nFonte: CS-06.pdf.\nIndicazione base originale: Uova sgusciate (circa 3 uova).",
+    "items": [
+      {
+        "name": "Patate dolci cotte, senza buccia",
+        "quantity": 450.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Uova sgusciate",
+        "quantity": 150.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Fiocchi di latte",
+        "quantity": 200.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Farina di avena",
+        "quantity": 70.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Parmigiano grattugiato",
+        "quantity": 40.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine di oliva",
+        "quantity": 10.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Lievito istantaneo per salati",
+        "quantity": 5.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Rosmarino, sale e pepe",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "CS-07",
+    "version": 1,
+    "name": "Muffin mela e cannella",
+    "category": "Dolce",
+    "family": "breakfast",
+    "basePortions": 6,
+    "portionLabel": "2 mini muffin",
+    "macros": {
+      "kcal": 254.0,
+      "protein": 16.6,
+      "carbs": 32.1,
+      "fat": 6.3
+    },
+    "archived": false,
+    "procedure": [
+      "Taglia la mela in piccoli cubetti. Mescola farina, whey, cannella e lievito.",
+      "Amalgama uova, yogurt, miele, olio e latte; versa sugli ingredienti secchi. Mescola brevemente e incorpora la mela.",
+      "Dividi il composto in 12 stampini da muffin (circa 70 g di impasto ciascuno).",
+      "Cuoci in forno statico a 175 °C per 20-25 minuti, finché lo stecchino esce senza impasto crudo."
+    ],
+    "storage": "Dopo la cottura, raffredda rapidamente e trasferisci in frigorifero o freezer entro 2 ore.\nRaffredda rapidamente e precongela i muffin singolarmente. Sigilla 2 muffin per busta.\nPrecongela, sigilla in buste 15 × 25 cm e conserva a -18 °C. Rotazione qualitativa consigliata: 60 giorni.",
+    "reheat": "Scongela in frigorifero. Consuma freddi oppure scalda brevemente al microonde (20-40 secondi). Apri la busta e scongela in frigorifero (0-4 °C). Non scaldare nella busta se non idonea.",
+    "notes": "Porzione: 2 mini muffin (12 pezzi totali) · Peso finale stimato: 120-130 g · Tempo attivo: 15 min.\nTempo totale: 35-45 MIN.\nIpotesi macro: whey 75% proteine, yogurt 0%, latte parz. scremato (se utilizzati).\nRiferimenti: CREA; USDA FSIS; OSU Extension.\nMacro stimati da valori medi: controlla le etichette. Ricetta da collaudare.\nFonte: CS-07.pdf.\nIndicazione base originale: Uova sgusciate (circa 2 uova).",
+    "items": [
+      {
+        "name": "Farina tipo 00",
+        "quantity": 180.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Whey alla vaniglia",
+        "quantity": 60.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Uova sgusciate",
+        "quantity": 100.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Yogurt greco 0%",
+        "quantity": 200.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Mela pulita",
+        "quantity": 200.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Miele",
+        "quantity": 30.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio di semi",
+        "quantity": 20.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Latte parzialmente scremato",
+        "quantity": 40.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Lievito istantaneo per dolci",
+        "quantity": 8.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cannella",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "CS-08",
+    "version": 1,
+    "name": "Cookies di patate dolci e cioccolato",
+    "category": "Dolce",
+    "family": "breakfast",
+    "basePortions": 6,
+    "portionLabel": "2 cookies",
+    "macros": {
+      "kcal": 247.0,
+      "protein": 14.5,
+      "carbs": 27.1,
+      "fat": 7.9
+    },
+    "archived": false,
+    "procedure": [
+      "Pela circa 300-350 g di patate dolci crude, cuocile senza olio, pesane 230 g cotte e riducile in purea. Fai intiepidire.",
+      "Unisci uovo, burro di arachidi e miele. Incorpora farina di avena, whey, cacao, lievito e gocce di cioccolato.",
+      "Forma 12 palline da circa 48 g; appiattiscile su carta forno. Sono cookies morbidi, non croccanti.",
+      "Cuoci in forno statico a 175 °C per 15-20 minuti, fino a cottura al centro."
+    ],
+    "storage": "Dopo la cottura, raffredda rapidamente e trasferisci in frigorifero o freezer entro 2 ore.\nPrecongela i cookies separati. Sigillane 2 insieme, con un foglio di carta forno fra i pezzi.\nPrecongela, sigilla in buste 15 × 25 cm e conserva a -18 °C. Rotazione qualitativa consigliata: 60 giorni.",
+    "reheat": "Scongela in frigorifero. Consuma freddi oppure scaldali brevemente al microonde. Whey alla vaniglia utilizzabili in alternativa. Apri la busta e scongela in frigorifero (0-4 °C). Non scaldare nella busta se non idonea.",
+    "notes": "Porzione: 2 cookies (12 pezzi totali) · Peso finale stimato: 80-90 g · Tempo attivo: 15-20 min.\nTempo totale: 50-60 MIN.\nIpotesi macro: whey 75% proteine, yogurt 0%, latte parz. scremato (se utilizzati).\nRiferimenti: CREA; USDA FSIS; OSU Extension.\nMacro stimati da valori medi: controlla le etichette. Ricetta da collaudare.\nFonte: CS-08.pdf.\nIndicazione base originale: Uovo sgusciato (circa 1 uovo).",
+    "items": [
+      {
+        "name": "Patate dolci cotte, senza buccia",
+        "quantity": 230.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Farina di avena",
+        "quantity": 140.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Whey al cioccolato",
+        "quantity": 60.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cacao amaro",
+        "quantity": 15.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Uova sgusciate",
+        "quantity": 50.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Burro di arachidi 100%",
+        "quantity": 30.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Gocce di cioccolato fondente",
+        "quantity": 25.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Miele",
+        "quantity": 25.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Lievito istantaneo per dolci",
+        "quantity": 5.0,
+        "unit": "g",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "CS-09",
+    "version": 1,
+    "name": "Crumble di avena e frutti di bosco",
+    "category": "Dolce",
+    "family": "breakfast",
+    "basePortions": 6,
+    "portionLabel": "1 trancio",
+    "macros": {
+      "kcal": 241.0,
+      "protein": 14.0,
+      "carbs": 27.0,
+      "fat": 7.9
+    },
+    "archived": false,
+    "procedure": [
+      "Porta a bollore i frutti di bosco e mantieni il bollore a 100 °C per almeno 2 minuti. Continua a cuocere fino a ottenere una composta densa.",
+      "Per la base: mescola farina di avena, whey, yogurt, 15 g di burro fuso e 20 g di miele. Compatta in una teglia foderata da 18 × 18 cm.",
+      "Cuoci la base a 175 °C per 8-10 minuti. Nel frattempo mescola i fiocchi di avena con i restanti 20 g di burro e 15 g di miele.",
+      "Distribuisci la composta sulla base e sbriciola sopra il topping. Cuoci ancora 20-25 minuti a 175 °C, fino a doratura.",
+      "Raffredda rapidamente, fai rassodare in frigorifero e taglia 6 tranci di uguale peso."
+    ],
+    "storage": "Dopo la cottura, raffredda rapidamente e trasferisci in frigorifero o freezer entro 2 ore.\nPrecongela i tranci singoli e sigillali solo quando solidi, per non comprimere la copertura.\nPrecongela, sigilla in buste 15 × 25 cm e conserva a -18 °C. Rotazione qualitativa consigliata: 60 giorni.",
+    "reheat": "Da scongelato: freddo oppure friggitrice ad aria a 160 °C per 3-5 min per rendere il topping più asciutto. Apri la busta e scongela in frigorifero (0-4 °C). Non scaldare nella busta se non idonea.",
+    "notes": "Porzione: 1 trancio (6 pezzi totali) · Peso finale stimato: 95-105 g · Tempo attivo: 20 min.\nTempo totale: 45-55 MIN.\nIpotesi macro: whey 75% proteine, yogurt 0%, latte parz. scremato (se utilizzati).\nRiferimenti: CREA; USDA FSIS; OSU Extension. Ministero della Salute (frutti di bosco surgelati).\nMacro stimati da valori medi: controlla le etichette. Ricetta da collaudare.\nFonte: CS-09.pdf.",
+    "items": [
+      {
+        "name": "Farina di avena",
+        "quantity": 120.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Fiocchi di avena",
+        "quantity": 60.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Whey alla vaniglia",
+        "quantity": 60.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Burro",
+        "quantity": 35.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Yogurt greco 0%",
+        "quantity": 130.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Miele",
+        "quantity": 35.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Frutti di bosco surgelati",
+        "quantity": 240.0,
+        "unit": "g",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "CS-10",
+    "version": 1,
+    "name": "Mini cheesecake alla ricotta e limone",
+    "category": "Dolce",
+    "family": "breakfast",
+    "basePortions": 6,
+    "portionLabel": "1 cheesecake",
+    "macros": {
+      "kcal": 266.0,
+      "protein": 18.8,
+      "carbs": 21.1,
+      "fat": 11.6
+    },
+    "archived": false,
+    "procedure": [
+      "Mescola farina, burro fuso e miele. Compatta 24 g per base in 6 stampi grandi (140-150 ml).",
+      "Precuoci a 170 °C per 8 min; abbassa a 160 °C.",
+      "Mescola ricotta scolata, yogurt, whey, zucchero, limone e scorza non trattata; aggiungi le uova senza montare.",
+      "Distribuisci il ripieno e cuoci a 160 °C per 25-35 min, fino a 71 °C al centro.",
+      "Raffredda rapidamente, rassoda 2-3 ore in frigorifero e sforma."
+    ],
+    "storage": "Raffredda rapidamente e trasferisci in frigorifero entro 2 ore; lascia rassodare 2-3 ore.\nCongela completamente ciascuna cheesecake prima di sigillarla con modalità sottovuoto delicata.\nPrecongela, sigilla in buste 15 × 25 cm e conserva a -18 °C. Rotazione qualitativa consigliata: 30 giorni.",
+    "reheat": "Nessuna rigenerazione: scongela in frigorifero per una notte e consuma fredda. Mantieni refrigerata fino al consumo. Apri la busta e scongela in frigorifero (0-4 °C). Non scaldare nella busta se non idonea.",
+    "notes": "Porzione: 1 cheesecake (6 pezzi totali) · Peso finale stimato: 115-125 g · Tempo attivo: 15-20 min.\nTempo totale: 50-60 MIN.\nIpotesi macro: whey 75% proteine, yogurt 0%, latte parz. scremato (se utilizzati).\nRiferimenti: CREA; USDA FSIS; OSU Extension.\nMacro stimati da valori medi: controlla le etichette. Ricetta da collaudare.\nFonte: CS-10.pdf.\nIndicazione base originale: Uova sgusciate (circa 2 uova).",
+    "items": [
+      {
+        "name": "Farina di avena",
+        "quantity": 100.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Burro",
+        "quantity": 25.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Miele",
+        "quantity": 20.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Ricotta vaccina",
+        "quantity": 250.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Yogurt greco 0%",
+        "quantity": 200.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Whey alla vaniglia",
+        "quantity": 60.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Uova sgusciate",
+        "quantity": 100.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Zucchero",
+        "quantity": 30.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Succo di limone + scorza q.b.",
+        "quantity": 15.0,
+        "unit": "g",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "CS-11",
+    "version": 1,
+    "name": "Mini pizzette Margherita",
+    "category": "Salato",
+    "family": "breakfast",
+    "basePortions": 6,
+    "portionLabel": "2 pizzette",
+    "macros": {
+      "kcal": 231.0,
+      "protein": 13.0,
+      "carbs": 33.6,
+      "fat": 4.7
+    },
+    "archived": false,
+    "procedure": [
+      "Mescola farina, lievito, sale e yogurt. Impasta brevemente. Usa un lievito chimico istantaneo non vanigliato.",
+      "Dividi l’impasto in 12 palline da circa 38 g. Stendile in dischi da 7-8 cm; disponili su carta forno.",
+      "Precuoci le basi a 200 °C in forno statico per 6-7 minuti. Scola e asciuga bene la mozzarella.",
+      "Distribuisci la passata, la mozzarella, l’olio e l’origano sulle basi. Cuoci ancora 9-12 minuti a 200 °C fino a completa cottura."
+    ],
+    "storage": "Dopo la cottura, raffredda rapidamente e trasferisci in frigorifero o freezer entro 2 ore.\nPrecongela le pizzette su un vassoio e sigillane 2 per busta, con carta forno tra i pezzi.\nPrecongela, sigilla in buste 15 × 25 cm e conserva a -18 °C. Rotazione qualitativa consigliata: 60 giorni.",
+    "reheat": "Da scongelate: friggitrice ad aria a 160-170 °C per 5-8 min; prolungare fino a raggiungere 74 °C al centro. Apri la busta e scongela in frigorifero (0-4 °C). Non scaldare nella busta se non idonea.",
+    "notes": "Porzione: 2 pizzette (12 pezzi totali) · Peso finale stimato: 105-120 g · Tempo attivo: 15-20 min.\nTempo totale: 35-40 MIN.\nIpotesi macro: whey 75% proteine, yogurt 0%, latte parz. scremato (se utilizzati).\nRiferimenti: CREA; USDA FSIS; OSU Extension.\nMacro stimati da valori medi: controlla le etichette. Ricetta da collaudare.\nFonte: CS-11.pdf.",
+    "items": [
+      {
+        "name": "Farina tipo 0",
+        "quantity": 250.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Yogurt greco 0%",
+        "quantity": 200.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Passata di pomodoro",
+        "quantity": 150.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Mozzarella light",
+        "quantity": 150.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine di oliva",
+        "quantity": 10.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Lievito istantaneo per salati",
+        "quantity": 8.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Sale",
+        "quantity": 3.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Origano",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "CS-12",
+    "version": 1,
+    "name": "French toast vaniglia e cannella",
+    "category": "Dolce",
+    "family": "breakfast",
+    "basePortions": 6,
+    "portionLabel": "4 bastoncini",
+    "macros": {
+      "kcal": 240.0,
+      "protein": 15.9,
+      "carbs": 28.9,
+      "fat": 6.4
+    },
+    "archived": false,
+    "procedure": [
+      "Taglia 6 fette di pane di circa 50 g ciascuna, possibilmente raffermo, in 4 bastoncini ciascuna.",
+      "Mescola le whey con il latte usando una frusta. Incorpora uova, miele e cannella fino a ottenere un composto omogeneo.",
+      "Immergi i bastoncini nella miscela, girandoli per farli imbibire bene. Distribuisci tutto il composto in modo uniforme; se avanza, spennellalo sui pezzi.",
+      "Disponi i bastoncini distanziati su una teglia con carta forno, leggermente unta con l’olio. Cuoci a 190 °C in forno statico per 18-22 minuti, girando a metà cottura, fino a doratura e completa cottura."
+    ],
+    "storage": "Dopo la cottura, raffredda rapidamente e trasferisci in frigorifero o freezer entro 2 ore.\nRaffredda rapidamente e precongela i bastoncini separati. Sigillane 4 per busta, con carta forno fra gli strati.\nPrecongela, sigilla in buste 15 × 25 cm e conserva a -18 °C. Rotazione qualitativa consigliata: 60 giorni.",
+    "reheat": "Da scongelati: friggitrice ad aria a 160-170 °C per 5-7 min, fino a 74 °C al centro; oppure microonde fino a 74 °C. Apri la busta e scongela in frigorifero (0-4 °C). Non scaldare nella busta se non idonea.",
+    "notes": "Porzione: 4 bastoncini (24 pezzi totali) · Peso finale stimato: 95-105 g · Tempo attivo: 10-15 min.\nTempo totale: 30-35 MIN.\nIpotesi macro: whey 75% proteine, yogurt 0%, latte parz. scremato (se utilizzati).\nRiferimenti: CREA; USDA FSIS; OSU Extension.\nMacro stimati da valori medi: controlla le etichette. Ricetta da collaudare.\nFonte: CS-12.pdf.\nIndicazione base originale: Uova sgusciate (circa 3 uova).",
+    "items": [
+      {
+        "name": "Pane tipo 0, 6 fette spesse",
+        "quantity": 300.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Uova sgusciate",
+        "quantity": 150.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Latte parzialmente scremato",
+        "quantity": 140.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Whey alla vaniglia",
+        "quantity": 60.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Miele",
+        "quantity": 20.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio di semi",
+        "quantity": 10.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Cannella",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "CS-13",
+    "version": 1,
+    "name": "Tortine carote e arancia",
+    "category": "Dolce",
+    "family": "breakfast",
+    "basePortions": 6,
+    "portionLabel": "2 tortine",
+    "macros": {
+      "kcal": 249.0,
+      "protein": 15.8,
+      "carbs": 31.3,
+      "fat": 6.2
+    },
+    "archived": false,
+    "procedure": [
+      "Grattugia finemente le carote. Ricava il succo d’arancia e grattugia poca scorza non trattata.",
+      "Amalgama uova, yogurt greco, miele, olio, succo, scorza e carote.",
+      "In un’altra ciotola unisci farina, whey e lievito. Incorpora il composto umido senza lavorarlo eccessivamente.",
+      "Distribuisci in 12 stampini da muffin (circa 69 g di impasto ciascuno). Cuoci a 175 °C in forno statico per 20-25 minuti, finché lo stecchino esce senza impasto crudo."
+    ],
+    "storage": "Dopo la cottura, raffredda rapidamente e trasferisci in frigorifero o freezer entro 2 ore.\nRaffredda rapidamente, precongela le tortine separatamente e sigillane 2 per busta.\nPrecongela, sigilla in buste 15 × 25 cm e conserva a -18 °C. Rotazione qualitativa consigliata: 60 giorni.",
+    "reheat": "Scongela in frigorifero. Consuma fredde oppure intiepidiscile brevemente al microonde (20-40 secondi). Apri la busta e scongela in frigorifero (0-4 °C). Non scaldare nella busta se non idonea.",
+    "notes": "Porzione: 2 tortine (12 pezzi totali) · Peso finale stimato: 115-125 g · Tempo attivo: 15 min.\nTempo totale: 35-45 MIN.\nIpotesi macro: whey 75% proteine, yogurt 0%, latte parz. scremato (se utilizzati).\nRiferimenti: CREA; USDA FSIS; OSU Extension.\nMacro stimati da valori medi: controlla le etichette. Ricetta da collaudare.\nFonte: CS-13.pdf.\nIndicazione base originale: Uova sgusciate (circa 2 uova).",
+    "items": [
+      {
+        "name": "Farina tipo 00",
+        "quantity": 180.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Whey alla vaniglia",
+        "quantity": 60.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Carote pulite",
+        "quantity": 200.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Succo d’arancia fresco",
+        "quantity": 80.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Uova sgusciate",
+        "quantity": 100.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Yogurt greco 0%",
+        "quantity": 150.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio di semi",
+        "quantity": 20.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Miele",
+        "quantity": 30.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Lievito istantaneo per dolci",
+        "quantity": 8.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Scorza d’arancia non trattata",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "CS-14",
+    "version": 1,
+    "name": "Mini bagel allo yogurt e sesamo",
+    "category": "Salato",
+    "family": "breakfast",
+    "basePortions": 6,
+    "portionLabel": "2 mini bagel",
+    "macros": {
+      "kcal": 240.0,
+      "protein": 11.7,
+      "carbs": 39.2,
+      "fat": 3.8
+    },
+    "archived": false,
+    "procedure": [
+      "Mescola 280 g di farina con il lievito istantaneo e il sale. Incorpora lo yogurt greco denso.",
+      "Impasta brevemente. Usa i restanti 20 g di farina per il piano di lavoro e per regolare la consistenza. Non aggiungere altra farina salvo necessità.",
+      "Dividi in 12 pezzi di circa 49-50 g. Forma piccoli cordoncini, unisci le estremità e allarga bene il foro al centro.",
+      "Spennella con l’uovo e distribuisci i semi di sesamo. Cuoci direttamente in forno statico a 190 °C per 20-25 minuti, fino a doratura e completa cottura.",
+      "Sono bagel rapidi allo yogurt: non richiedono bollitura né lievitazione tradizionale."
+    ],
+    "storage": "Dopo la cottura, raffredda rapidamente e trasferisci in frigorifero o freezer entro 2 ore.\nRaffredda rapidamente e precongela separatamente. Sigilla 2 mini bagel per busta, con modalità delicata.\nPrecongela, sigilla in buste 15 × 25 cm e conserva a -18 °C. Rotazione qualitativa consigliata: 60 giorni.",
+    "reheat": "Da scongelati: consumali freddi o rigenerali nel tostapane (tagliati a metà) oppure in friggitrice ad aria a 160 °C per 4-6 min. Farciture non incluse nei macro. Apri la busta e scongela in frigorifero (0-4 °C). Non scaldare nella busta se non idonea.",
+    "notes": "Porzione: 2 mini bagel (12 pezzi totali) · Peso finale stimato: 90-100 g · Tempo attivo: 15 min.\nTempo totale: 35-40 MIN.\nIpotesi macro: yogurt greco 0%, uovo e sesamo interamente utilizzati.\nRiferimenti: CREA; USDA FSIS; OSU Extension.\nMacro stimati da valori medi: controlla le etichette. Ricetta da collaudare.\nFonte: CS-14.pdf.",
+    "items": [
+      {
+        "name": "Farina tipo 0",
+        "quantity": 300.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Yogurt greco 0%",
+        "quantity": 280.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Uovo sbattuto (per spennellare)",
+        "quantity": 30.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Semi di sesamo",
+        "quantity": 30.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Lievito istantaneo per salati",
+        "quantity": 10.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Sale",
+        "quantity": 4.0,
+        "unit": "g",
+        "optional": false
+      }
+    ]
+  },
+  {
+    "id": "CS-15",
+    "version": 1,
+    "name": "Frittelle di mais e fiocchi di latte",
+    "category": "Salato",
+    "family": "breakfast",
+    "basePortions": 6,
+    "portionLabel": "3 frittelle",
+    "macros": {
+      "kcal": 242.0,
+      "protein": 15.3,
+      "carbs": 20.9,
+      "fat": 10.4
+    },
+    "archived": false,
+    "procedure": [
+      "Sgocciola bene il mais e i fiocchi di latte dall’eventuale liquido in eccesso. Pesa 330 g di mais; schiacciane circa metà.",
+      "Amalgama le uova con i fiocchi di latte. Incorpora tutto il mais, farina di avena, parmigiano, lievito, paprika, sale e pepe.",
+      "Lascia riposare 5 minuti per far assorbire l’umidità. Con un cucchiaio forma 18 dischi da circa 52 g di impasto su una teglia foderata e unta con parte dell’olio.",
+      "Spennella la superficie con l’olio rimanente. Cuoci a 195 °C in forno statico per 20-25 minuti, girando con cautela a metà se già ben rapprese. Verifica la cottura anche al centro."
+    ],
+    "storage": "Dopo la cottura, raffredda rapidamente e trasferisci in frigorifero o freezer entro 2 ore.\nRaffredda rapidamente, precongela separatamente e sigilla 3 frittelle per busta, inserendo carta forno tra i pezzi.\nPrecongela, sigilla in buste 15 × 25 cm e conserva a -18 °C. Rotazione qualitativa consigliata: 60 giorni.",
+    "reheat": "Da scongelate: friggitrice ad aria a 160-170 °C per 5-8 min. Prolunga se necessario fino a 74 °C al centro. Apri la busta e scongela in frigorifero (0-4 °C). Non scaldare nella busta se non idonea.",
+    "notes": "Porzione: 3 frittelle (18 pezzi totali) · Peso finale stimato: 130-145 g · Tempo attivo: 15 min.\nTempo totale: 35-45 MIN.\nIpotesi macro: fiocchi di latte 98 kcal / 12,5 g proteine per 100 g; mais sgocciolato.\nRiferimenti: CREA; USDA FSIS; OSU Extension.\nMacro stimati da valori medi: controlla le etichette. Ricetta da collaudare.\nFonte: CS-15.pdf.",
+    "items": [
+      {
+        "name": "Mais dolce in scatola, sgocciolato",
+        "quantity": 330.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Fiocchi di latte",
+        "quantity": 300.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Uova sgusciate",
+        "quantity": 170.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Farina di avena",
+        "quantity": 100.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Parmigiano grattugiato",
+        "quantity": 30.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Olio extravergine di oliva",
+        "quantity": 15.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Lievito istantaneo per salati",
+        "quantity": 4.0,
+        "unit": "g",
+        "optional": false
+      },
+      {
+        "name": "Paprika dolce, sale e pepe",
+        "quantity": null,
+        "unit": "q.b.",
+        "optional": false
+      }
+    ]
+  }
+]

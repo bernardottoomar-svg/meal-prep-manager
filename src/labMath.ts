@@ -39,4 +39,6 @@ export function recalculate(base:FullRecipe,items:Item[],profiles:Profiles):{mac
  for(const k of keys)macros[k]=missing.length||macros[k]===null||!Number.isFinite(macros[k])||macros[k]!<0?null:round(macros[k]!);
  return {macros,missing,changed,range};
 }
-export function batchChanges(recipes:FullRecipe[],targets:Partial<Record<'pasta'|'rice'|'cous',number>>,profiles:Profiles){return recipes.filter(r=>!r.archived).flatMap(r=>{const items=r.items.map(i=>{const g=carbGroup(i),v=g&&targets[g];return typeof v==='number'?changeQuantity(i,r.basePortions,v):i;});const result=recalculate(r,items,profiles);return result.changed?[{base:r,draft:{...r,items,macros:result.macros},result}]:[];});}
+import {familyOf} from './mealFamilies.ts';
+export function batchChanges(recipes:FullRecipe[],targets:Partial<Record<'pasta'|'rice'|'cous',number>>,profiles:Profiles){return recipes.filter(r=>!r.archived&&familyOf(r)==='main').flatMap(r=>{const items=r.items.map(i=>{const g=carbGroup(i),v=g&&targets[g];return typeof v==='number'?changeQuantity(i,r.basePortions,v):i;});const result=recalculate(r,items,profiles);return result.changed?[{base:r,draft:{...r,items,macros:result.macros},result}]:[];});}
+

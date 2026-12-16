@@ -32,3 +32,7 @@ Importa il Master: se identico appare Nessuna modifica rilevata e non è richies
 
 ## Patch 1.2.3
 Recipe Lab si trova in fondo al Ricettario. La versione è visibile in Impostazioni. Le sessioni annullate non compaiono in Cucina ma restano nei backup; nessun reset necessario.
+
+
+## Novità candidata v1.3.0
+Quando sarà rilasciata: Ricettario con schede Pasti principali e Colazioni e spuntini, filtri dolce/salato e sei porzioni di base per le nuove CS. Piano con cinque slot facoltativi per giorno; suggerimenti per famiglia, pulsante per mostrare altre ricette. Scorte e lista per ricetta raggruppate; una porzione è una busta, anche se contiene più pezzi. Cucina: selezione mista, default della scheda. Recipe Lab: Regola grammature disponibile solo nei pasti principali, personalizzazione individuale anche nelle CS; esegui esportazione/reimportazione Excel dalla famiglia corretta. Profili nutrizionali condivisi. Nessun reset per aggiornare. T0 volontario ripristina 40 ricette. Conserva un backup precedente e non importare nuovi slot in una versione meno recente.

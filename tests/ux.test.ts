@@ -12,7 +12,7 @@ test('intestazione pulita, errori e aggiornamento ancora visibili',()=>{
  assert.doesNotMatch(s,/Database locale pronto|className="release"/);
  assert.match(s,/db==='error'&&<p[^>]+role="alert"/);
  assert.match(s,/Aggiorna app/);
- assert.match(s,/Versione <span>1\.2\.3<\/span>/);
+ assert.match(s,/Versione <span>1\.3\.0<\/span>/);
 });
 test('Scorte: etichette aggiornate, identità interne invariate',()=>{
  const main=read('src/main.tsx'),calendar=read('src/screens/Calendar.tsx'),stock=read('src/screens/Freezer.tsx');
@@ -29,6 +29,7 @@ test('misure senza didascalia, filtro cucina anche su sessione aperta',()=>{
  assert.match(s,/visibleSessions\.length\?visibleSessions\.sort/);
 });
 test('versione applicativa coerente nei metadati dei backup',()=>{
- assert.equal(JSON.parse(read('package.json')).version,'1.2.3');
- for(const p of ['src/backupStore.ts','src/catalogueMath.ts','src/resetMath.ts'])assert.match(read(p),/appVersion:'1\.2\.3'/);
+ assert.equal(JSON.parse(read('package.json')).version,'1.3.0');
+ for(const p of ['src/backupStore.ts','src/catalogueMath.ts','src/resetMath.ts'])assert.match(read(p),/appVersion:'1\.3\.0'/);
 });
+

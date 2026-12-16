@@ -1,3 +1,4 @@
+import {isMealSlot} from './mealFamilies';
 import {openDatabase} from './db';
 import {dateKey} from './calendar';
 import {checkMealDate,checkRevision,mealId,confirmPlan,reversePlan,movePlan} from './mealMath';
@@ -5,7 +6,7 @@ import type {Meal,Slot,Source,Recipe,Batch,Movement} from './model';
 type Draft={date:string;slot:Slot;source:Source;recipeId?:string;recipeVersion?:number;notes:string};
 export async function saveMeal(draft:Draft,expected:number|null){
  checkMealDate(draft.date);
- if(!['Pranzo','Cena'].includes(draft.slot)||!['freezer','fresh','free'].includes(draft.source))throw new Error('Pasto non valido.');
+ if(!isMealSlot(draft.slot)||!['freezer','fresh','free'].includes(draft.source))throw new Error('Pasto non valido.');
  if(draft.source==='free'&&!draft.notes.trim())throw new Error('Descrivi il pasto libero.');
  if(draft.source==='freezer'&&!draft.recipeId)throw new Error('Seleziona una ricetta.');
  if(draft.source==='fresh'&&!draft.recipeId&&!draft.notes.trim())throw new Error('Seleziona una ricetta o descrivi il pasto.');
@@ -50,3 +51,4 @@ export async function moveMeal(id:string,expected:number,date:string,slot:Slot){
  const req=s.get(id);req.onsuccess=()=>{try{const m=req.result as Meal|undefined;checkRevision(m,expected);if(!m)throw new Error('Pasto non trovato.');const dest=s.index('date_slot').get([date,slot]);dest.onsuccess=()=>{try{const other=dest.result as Meal|undefined;s.put(movePlan(m,date,slot,!!other&&other.id!==id));}catch(e){error=e;tx.abort();}};}catch(e){error=e;tx.abort();}};
  });
 }
+

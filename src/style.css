@@ -20,3 +20,10 @@ body{background:#F8F5FC}header .brand{color:#C00090}.icon-button{color:#6420D1}b
 
 /* Recipe Lab */
 .lab-menu{border-color:#DCC6F1}.lab-hero{background:#F1E3FF;border-color:#DCC6F1}.lab-hero .recipe-macros>div{background:white}.lab input[type=range]{accent-color:#C00090;width:100%;padding:0;min-height:44px;background:transparent;border:0}.lab .ingredient-edit b{color:#241536;overflow-wrap:anywhere}.lab details{border-bottom:1px solid var(--line);padding:10px 0}.lab summary{cursor:pointer;font-weight:650;color:#6420D1;min-height:44px}.lab .metric b{max-width:45%;overflow-wrap:anywhere}.lab .recipe-list-item{white-space:normal;overflow-wrap:anywhere}.lab label{min-width:0}.lab .recipe-macros>div{min-width:0}
+
+
+/* V1.3: family tabs and separate inventory summaries without new navigation. */
+.family-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.family-tabs button{white-space:normal;min-height:44px;text-align:center}
+.stock-family{display:grid;gap:8px;margin-bottom:12px}
+.stock-family h3{margin:0}
