@@ -43,3 +43,5 @@ v0.2: strutturare le 20 schede PDF originali (con fotografie), verificare ingred
 [Novità v1.1](RELEASE_1.1.md): rotazione FIFO e design chiaro.
 
 [Recipe Lab v1.2](RELEASE_1.2.md): personalizzazione, versioni, Master Excel.
+
+[Pulizia interfaccia v1.2.3](RELEASE_1.2.3.md): Scorte, Recipe Lab in fondo, sessioni annullate nascoste.

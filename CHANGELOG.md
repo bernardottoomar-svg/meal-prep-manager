@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.3 — Pulizia interfaccia (16/12/2026)
+- Recipe Lab spostato dopo il ricettario; intestazione senza versione, sottotitolo e stato positivo del database. Versione consultabile in Impostazioni; errori e aggiornamenti PWA restano visibili.
+- Scorte sostituisce Freezer nell'interfaccia; Piano: Dalle scorte. Rimosse didascalie ridondanti in Scorte e Misure.
+- Cucina: sessioni annullate nascoste anche dopo annullamento, mantenute nello storico e nel backup. Sessioni parzialmente completate ancora visibili.
+- Schema IndexedDB, identità PWA, identificativi interni, calcoli e dati operativi invariati. Nessun reset o migrazione necessari.
+
 ## 1.2.2 — Ricette 21–25
 
 - Aggiunte le schede R21–R25 con ingredienti, macro per porzione, istruzioni e foto offline. Le installazioni esistenti importano solo gli ID mancanti. Il ripristino T0 include 25 schede.

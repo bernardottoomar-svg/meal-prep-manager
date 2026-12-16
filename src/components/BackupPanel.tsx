@@ -5,7 +5,7 @@ import React,{useState,useRef,useEffect} from 'react';
 import {exportBackup,downloadBackup,restoreBackup} from '../backupStore';
 import {parseBackup,backupStores} from '../backupMath';
 import type {Backup} from '../backupMath';
-const labels:Record<string,string>={recipes:'Versioni ricette',ingredients:'Ingredienti',recipe_ingredients:'Ingredienti ricette',freezer_batches:'Lotti freezer',stock_movements:'Movimenti freezer',meal_plan:'Pasti',prep_sessions:'Sessioni cucina',prep_items:'Preparazioni',shopping_lists:'Liste spesa',measurements:'Misurazioni',settings:'Preferenze e metadati'};
+const labels:Record<string,string>={recipes:'Versioni ricette',ingredients:'Ingredienti',recipe_ingredients:'Ingredienti ricette',freezer_batches:'Lotti scorte',stock_movements:'Movimenti scorte',meal_plan:'Pasti',prep_sessions:'Sessioni cucina',prep_items:'Preparazioni',shopping_lists:'Liste spesa',measurements:'Misurazioni',settings:'Preferenze e metadati'};
 export function BackupPanel({onBusy,onRestored}:{onBusy:(b:boolean)=>void;onRestored:()=>void}){
  const [candidate,setCandidate]=useState<Backup|null>(null),[safety,setSafety]=useState<Backup|null>(null),[confirmed,setConfirmed]=useState(false),[busy,setBusy]=useState(false),[error,setError]=useState(''),[notice,setNotice]=useState('');const lock=useRef(false); const [resetOpen,setResetOpen]=useState(false),[resetSafety,setResetSafety]=useState<Backup|null>(null),[word,setWord]=useState(''),[verified,setVerified]=useState(false);
  const [catalogueReady,setCatalogueReady]=useState<boolean|null>(null),[cataloguePlan,setCataloguePlan]=useState<CataloguePlan|null>(null),[catalogueVerified,setCatalogueVerified]=useState(false);

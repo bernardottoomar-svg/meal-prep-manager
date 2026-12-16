@@ -5,9 +5,9 @@ Apri https://bernardottoomar-svg.github.io/meal-prep-manager/ in Safari. Esporta
  
 ## Le cinque sezioni
 - Ricette: ricerca e filtri, apri scheda, modifica porzioni per vedere dosi scalate. Creazione, modifica, duplicazione, archiviazione e valutazione facoltativa. Le versioni storiche restano disponibili. Se appare l'avviso ricettario verificato, nelle impostazioni prepara aggiornamento e backup, verifica il file, conferma. Le ricette personalizzate non sono sovrascritte.
-- Freezer: aggiungi lotti con data e porzioni, rettifica tramite movimenti. Pronti = fisici; programmati = impegni anche non coperti; liberi e carenze calcolati per ricetta. Consumo FIFO.
-- Piano: scegli settimana, giorno e slot. Inserisci manualmente un pasto da freezer, fresco o libero. Programmare non scarica porzioni. Conferma solo quando consumato; annullamento ripristina il lotto. Sposta pasti non consumati in slot liberi.
-- Cucina: nuova sessione, seleziona ricette dal menu, indica porzioni e salva. Lista aggregata, reparti indicativi, spunte, esclusioni, aggiunte e copia. Avvia la cucina; completa singole ricette inserendo quantità prodotte e congelate effettive e data. Solo congelate caricano il freezer.
+- Scorte: aggiungi lotti con data e porzioni, rettifica tramite movimenti. Pronti = fisici; programmati = impegni anche non coperti; liberi e carenze calcolati per ricetta. Consumo FIFO.
+- Piano: scegli settimana, giorno e slot. Inserisci manualmente un pasto dalle scorte, fresco o libero. Programmare non scarica porzioni. Conferma solo quando consumato; annullamento ripristina il lotto. Sposta pasti non consumati in slot liberi.
+- Cucina: nuova sessione, seleziona ricette dal menu, indica porzioni e salva. Lista aggregata, reparti indicativi, spunte, esclusioni, aggiunte e copia. Avvia la cucina; completa singole ricette inserendo quantità prodotte e congelate effettive e data. Solo congelate caricano le scorte.
 - Misure: nuova rilevazione, data e almeno un parametro, note facoltative. Storico editabile; grafici e confronti per parametro. Campi vuoti non valgono zero.
  
 ## Backup e reset
@@ -19,7 +19,7 @@ Per partire da T0: esporta e conserva backup, apri Ripristina dati iniziali (T0)
 Primo accesso e aggiornamenti online; offline dopo cache pronta. Backup periodici necessari perché iOS può eliminare dati. Nessuna sincronizzazione automatica. Macro stimati dalle schede, non dieta prescritta. Non usare l'anzianità come garanzia di sicurezza alimentare.
 
 ## Novità v1.1
-In Freezer, Priorità di consumo ordina tutte le ricette con saldo fisico positivo per il lotto più vecchio, anche quando interamente impegnato. Apri una riga per vedere i lotti. In Piano, scegli Dal freezer: i suggerimenti ordinano il primo lotto con porzioni libere dopo gli impegni virtuali FIFO, escludendo il pasto che stai modificando. Puoi scegliere qualsiasi ricetta disponibile nel menu; nessun suggerimento crea pasti o movimenti. Giorni trascorsi non sono scadenze. Nuovo tema chiaro; l'icona Home può restare quella precedente per cache iOS: non disinstallare per cambiarla.
+In Scorte, Priorità di consumo ordina tutte le ricette con saldo fisico positivo per il lotto più vecchio, anche quando interamente impegnato. Apri una riga per vedere i lotti. In Piano, scegli Dalle scorte: i suggerimenti ordinano il primo lotto con porzioni libere dopo gli impegni virtuali FIFO, escludendo il pasto che stai modificando. Puoi scegliere qualsiasi ricetta disponibile nel menu; nessun suggerimento crea pasti o movimenti. Giorni trascorsi non sono scadenze. Nuovo tema chiaro; l'icona Home può restare quella precedente per cache iOS: non disinstallare per cambiarla.
 
 ## Patch 1.1.1
 Icone Home con nuovi percorsi. iOS può conservare l'icona originaria di una PWA già installata: non rimuovere l'app senza aver esportato e verificato un backup. L'anzianità del lotto usa le diciture compatte Da oggi, Da 1 giorno, Da N giorni, riferite alla data di preparazione.
@@ -29,3 +29,6 @@ Apri una ricetta → Personalizza ricetta. Cursori in grammi e quantità numeric
 
 ## Patch 1.2.1
 Importa il Master: se identico appare Nessuna modifica rilevata e non è richiesto backup. Se modificato, verifica differenze, esporta backup e conferma che sia presente in File; applica solo le ricette selezionate e tutti i profili mostrati. File errato invalida l'anteprima precedente. Se dati cambiati dopo backup, esportalo nuovamente. Nessun reset necessario.
+
+## Patch 1.2.3
+Recipe Lab si trova in fondo al Ricettario. La versione è visibile in Impostazioni. Le sessioni annullate non compaiono in Cucina ma restano nei backup; nessun reset necessario.

@@ -9,7 +9,7 @@ export function confirmPlan(meal:Meal,batches:Batch[],movements:Movement[],today
  const next:Meal={...meal,state:'consumed',consumedAt:now,revision:(meal.revision??0)+1};
  if(meal.source!=='freezer')return {meal:next};
  const batch=oldestAvailable(batches,movements,meal.recipeId||'');
- if(!batch)throw new Error('Nessuna porzione disponibile nel freezer. Carica un lotto oppure modifica il pasto.');
+ if(!batch)throw new Error('Nessuna porzione disponibile nelle scorte. Carica un lotto oppure modifica il pasto.');
  checkQuantity(meal.portions);if(meal.portions!==1||balance(batch.id,movements)<1)throw new Error('Scorta insufficiente.');
  const movement:Movement={id:operationId,batchId:batch.id,quantity:-1,reason:'Consumo '+meal.date+' '+meal.slot,createdAt:now,operationId};
  return {meal:{...next,movementId:movement.id,actualRecipeVersion:batch.recipeVersion},movement};

@@ -21,3 +21,6 @@ La nuova interfaccia chiara bianco/lilla/fucsia/viola sostituisce il tema scuro.
 
 ## Addendum approvato v1.2 — Recipe Lab
 RL01–RL14 approvati dall'utente. Vedere RELEASE_1.2.md per implementazione, limiti e collaudi. La fonte delle ricette originali resta il catalogo verificato; il Master Excel esportato consente revisioni quantitative senza riscrivere i PDF. Profili nutrizionali centrali e modificabili; stime per differenza rispetto ai macro storici. Nuove versioni append-only; nessun cambio dei riferimenti operativi esistenti. Dashboard nutrizionale rinviata; Mastery System e Wrapped da progettare.
+
+## Addendum approvato v1.2.3 — Pulizia UX (16/12/2026)
+UX01–UX06 approvati: Recipe Lab in fondo al ricettario, rimozione riga versione/sottotitolo e stato database positivo dall'intestazione (versione in Impostazioni, errori e aggiornamento ancora visibili); Scorte come nome della sezione F01–F05 e Dalle scorte nel Piano; rimozione didascalie richieste in Scorte e Misure; sessioni cucina annullate non visibili, ma conservate in IndexedDB e backup. Le sessioni parzialmente completate rimangono consultabili. Nessuna modifica alle operazioni F/C/M/P, alla pianificazione manuale, alle versioni ricetta, agli identificativi freezer o allo schema 1. Consultare RELEASE_1.2.3.md per il collaudo.

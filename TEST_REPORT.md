@@ -40,3 +40,6 @@ Utente conferma tutti i 5 test: versione, icona Home, testo anzianità, impagina
 ## Accettazione Recipe Lab v1.2.1 — 02/12/2026
 
 Utente conferma 37/41 test iniziali v1.2, poi tutti i 9 test della patch v1.2.1, inclusi i quattro punti Excel rimasti aperti: reimportazione, anteprima, backup obbligatorio, rifiuto file non valido. Accettazione funzionale completa. Nessun reset richiesto. Baseline applicativa 771cc745e6c34857877a0f1da778adcbf91d626c, workflow 46859834530.
+
+## Verifica v1.2.3 — 16/12/2026
+Baseline 72/72 test; dopo modifiche 78/78 test automatici passati localmente su Node 24 (6 nuovi: visibilità e immutabilità sessioni, ordine Recipe Lab, intestazione ed errori, etichette Scorte, Misure/filtro, versione backup). Type-check, build Vite e generazione cache offline conclusi con successo. Warning non bloccante dimensione chunk. Collaudo iPhone e deploy remoto da confermare separatamente. Checklist in RELEASE_1.2.3.md.

@@ -1,4 +1,4 @@
-import type {PrepItem,Recipe,RecipeIngredient,ShoppingList} from './model.ts';
+import type {PrepItem,PrepSession,Recipe,RecipeIngredient,ShoppingList} from './model.ts';
 import {equivalentIngredient} from './shoppingDepartment.ts';
 import {checkQuantity} from './stockMath.ts';
 export const isExcluded=(id:string,excluded:string[])=>excluded.some(i=>equivalentIngredient(i)===equivalentIngredient(id));
@@ -42,3 +42,6 @@ export function deriveSession(items:PrepItem[],started:boolean):'planned'|'cooki
  if(items.length&&items.every(i=>i.state!=='planned'))return 'completed';
  return started||items.some(i=>i.state==='completed')?'cooking':'planned';
 }
+
+// Presentation only: keep cancelled records in storage and backups.
+export const visiblePrepSessions=(sessions:readonly PrepSession[])=>sessions.filter(s=>s.state!=='cancelled');
