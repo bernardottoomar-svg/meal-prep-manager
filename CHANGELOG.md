@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.0 RC2 — Correzioni Piano (16/12/2026) — CANDIDATA
+- Editor di inserimento, modifica e spostamento nella scheda dello slot, senza trasferire l'utente in cima alla giornata; feedback contestuale.
+- Annullamento consumo con conferma interna, senza popup nativo; transazione, revisione, lotto originale e protezione dai duplicati invariati.
+- 89 test automatici, build/cache e prova browser locale con dati fittizi superati; collaudo Safari/iPhone ancora richiesto. Nessun deploy di produzione.
+
 ## 1.3.0 — Colazioni e spuntini (16/12/2026) — CANDIDATA
 - 15 ricette CS, due famiglie, 5 slot giornalieri, scorte distinte visivamente, cucina mista e liste aggregate.
 - Regolazione massiva solo pasti principali; modifica individuale e Master Excel per famiglia; profili condivisi.

@@ -61,6 +61,13 @@ test('IndexedDB: aggiornamento append-only da 1.2.3, cucina mista, 5 slot, expor
   const consumed=await backup.exportBackup();assert.equal(consumed.data.stock_movements.find((r:any)=>r.id==='cs-consume').quantity,-1);
   await assert.rejects(()=>meals.transitionMeal(breakfast.id,breakfast.revision,'confirm','duplicate'));
   await meals.transitionMeal(breakfast.id,breakfast.revision+1,'reverse','cs-reverse');
+  const reversed=await backup.exportBackup() as Backup;
+  assert.equal(reversed.data.meal_plan.find(r=>r.id===breakfast.id)?.state,'planned');
+  assert.equal(reversed.data.stock_movements.find(r=>r.id==='cs-reverse')?.reverses,'cs-consume');
+  assert.equal(reversed.data.stock_movements.find(r=>r.id==='cs-reverse')?.batchId,consumed.data.stock_movements.find((r:any)=>r.id==='cs-consume').batchId);
+  await assert.rejects(()=>meals.transitionMeal(breakfast.id,breakfast.revision+1,'reverse','cs-reverse-again'));
+  await meals.transitionMeal(breakfast.id,breakfast.revision+1,'reverse','cs-reverse'); // exact operation retry is a no-op
+  assert.deepEqual((await backup.exportBackup()).data,reversed.data);
   await meals.moveMeal(breakfast.id,breakfast.revision+2,today,'Spuntino pomeridiano');
   const moved=await backup.exportBackup() as Backup;
   assert.equal(moved.data.meal_plan.find(r=>r.id===breakfast.id)?.slot,'Spuntino pomeridiano');

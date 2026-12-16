@@ -32,3 +32,9 @@ Esporta backup JSON verificato prima di qualsiasi aggiornamento; non disinstalla
 
 ## Promozione
 CI verde, revisione del ramo e collaudo funzionale utente; solo dopo esplicita autorizzazione, merge su main e pubblicazione Pages. Nessun deploy dalla CI di validazione.
+
+## RC2 — Fix Piano (16/12/2026)
+- `Calendar`: editor in-place in ogni slot per aggiunta/modifica/spostamento; conferma esplicita di storno inline; messaggi locali. Blocchi concorrenza esistenti preservati. La conferma nativa poteva sopprimere l'azione; da ricollaudare nel contenitore iOS reale.
+- Test: 89/89 locali, incluso guard UI e integrazione IndexedDB con storno ripetuto rifiutato, retry idempotente, stesso lotto e nessun movimento extra. Type-check, bundle e service worker completati.
+- Browser locale: con dati sintetici, aggiunta Cena e Spuntino pomeridiano nell'apposita scheda, posizione non riportata in cima; pasto libero confermato, mantenuto e stornato; CS-01 da 6 a 5 porzioni al consumo, di nuovo 6 dopo storno e un impegno programmato. Verifica fisica Safari non eseguita.
+- Build identificata come RC2 in Impostazioni; appVersion resta 1.3.0 per compatibilità e schema IndexedDB invariato. Nessuna pubblicazione GitHub Pages.

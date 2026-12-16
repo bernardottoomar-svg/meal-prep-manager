@@ -13,6 +13,7 @@ test('intestazione pulita, errori e aggiornamento ancora visibili',()=>{
  assert.match(s,/db==='error'&&<p[^>]+role="alert"/);
  assert.match(s,/Aggiorna app/);
  assert.match(s,/Versione <span>1\.3\.0<\/span>/);
+ assert.match(s,/Revisione <span>RC2<\/span>/);
 });
 test('Scorte: etichette aggiornate, identità interne invariate',()=>{
  const main=read('src/main.tsx'),calendar=read('src/screens/Calendar.tsx'),stock=read('src/screens/Freezer.tsx');
@@ -33,3 +34,17 @@ test('versione applicativa coerente nei metadati dei backup',()=>{
  for(const p of ['src/backupStore.ts','src/catalogueMath.ts','src/resetMath.ts'])assert.match(read(p),/appVersion:'1\.3\.0'/);
 });
 
+
+test('Piano: editor e annullamento consumo sono nella scheda dello slot, senza dialogo nativo',()=>{
+ const s=read('src/screens/Calendar.tsx');
+ const slots=s.indexOf('mealSlots.map(slot=>{const m=meals.find');
+ assert.ok(slots>=0);
+ assert.ok(s.indexOf('draft?.slot===slot?<form')>slots);
+ assert.ok(s.indexOf('moving?.meal.slot===slot&&<form')>slots);
+ assert.match(s,/feedbackSlot===slot&&error/);
+ assert.match(s,/reversing\?\.id===m\.id/);
+ assert.match(s,/Conferma annullamento/);
+ assert.match(s,/Mantieni consumo/);
+ assert.doesNotMatch(s,/window\.confirm\('Annullare il consumo/);
+ assert.match(s,/transitionMeal\(reversing\.id,reversing\.revision\?\?0,'reverse'/);
+});

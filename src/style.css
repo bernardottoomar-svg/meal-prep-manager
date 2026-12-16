@@ -27,3 +27,5 @@ body{background:#F8F5FC}header .brand{color:#C00090}.icon-button{color:#6420D1}b
 .family-tabs button{white-space:normal;min-height:44px;text-align:center}
 .stock-family{display:grid;gap:8px;margin-bottom:12px}
 .stock-family h3{margin:0}
+/* Calendar editors remain in their originating meal card. */
+.meal-editor{display:grid;gap:12px;min-width:0}.meal-editor .subheading h3{font-size:15px}.meal-editor .meal-actions button{white-space:normal;overflow-wrap:anywhere;line-height:1.3}
