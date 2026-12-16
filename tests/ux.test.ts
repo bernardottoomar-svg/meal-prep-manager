@@ -13,7 +13,6 @@ test('intestazione pulita, errori e aggiornamento ancora visibili',()=>{
  assert.match(s,/db==='error'&&<p[^>]+role="alert"/);
  assert.match(s,/Aggiorna app/);
  assert.match(s,/Versione <span>1\.3\.0<\/span>/);
- assert.match(s,/Revisione <span>RC2<\/span>/);
 });
 test('Scorte: etichette aggiornate, identità interne invariate',()=>{
  const main=read('src/main.tsx'),calendar=read('src/screens/Calendar.tsx'),stock=read('src/screens/Freezer.tsx');
@@ -35,16 +34,53 @@ test('versione applicativa coerente nei metadati dei backup',()=>{
 });
 
 
-test('Piano: editor e annullamento consumo sono nella scheda dello slot, senza dialogo nativo',()=>{
+test('Piano rev.6: editor nella scheda scelta, annullamento diretto e messaggi locali',()=>{
  const s=read('src/screens/Calendar.tsx');
  const slots=s.indexOf('mealSlots.map(slot=>{const m=meals.find');
  assert.ok(slots>=0);
  assert.ok(s.indexOf('draft?.slot===slot?<form')>slots);
  assert.ok(s.indexOf('moving?.meal.slot===slot&&<form')>slots);
  assert.match(s,/feedbackSlot===slot&&error/);
- assert.match(s,/reversing\?\.id===m\.id/);
- assert.match(s,/Conferma annullamento/);
- assert.match(s,/Mantieni consumo/);
+ assert.doesNotMatch(s,/Conferma annullamento|Mantieni consumo/);
+ assert.match(s,/Registra consumo/);
+ assert.match(s,/Annulla consumo/);
  assert.doesNotMatch(s,/window\.confirm\('Annullare il consumo/);
- assert.match(s,/transitionMeal\(reversing\.id,reversing\.revision\?\?0,'reverse'/);
+ assert.match(s,/transitionMeal\(m\.id,m\.revision\?\?0,'reverse'/);
+ assert.match(s,/scrollIntoView\(\{block:'nearest'/);
+ assert.doesNotMatch(read('src/main.tsx'),/COLLAUDO|Meal TEST|RC2/);
+});
+
+
+test('Piano rev.6: rimozione diretta con ripristino, senza dialoghi nativi',()=>{
+ const s=read('src/screens/Calendar.tsx');
+ assert.doesNotMatch(s,/window\.confirm/);
+ assert.doesNotMatch(s,/Conferma rimozione|Mantieni pasto/);
+ assert.match(s,/setLastRemoved\(await deleteMeal\(m\.id,m\.revision\?\?0\)\)/);
+ assert.match(s,/restoreRemovedMeal\(lastRemoved\)/);
+ assert.match(s,/Ripristina pasto/);
+});
+
+
+test('Ricettario rev.5: note non visualizzate, contenuti utili preservati',()=>{
+ const s=read('src/screens/Recipes.tsx');
+ assert.doesNotMatch(s,/<h3>Note<\/h3>|<label>Note|recipe\.notes|draft\.notes/);
+ for(const field of ['Procedimento','Conservazione','Rigenerazione','Ingredienti'])assert.ok(s.includes(field));
+ assert.match(s,/setDraft\(\{\.\.\.r,items:/);
+ assert.match(read('src/model.ts'),/notes\?: string/);
+ assert.match(read('src/screens/Calendar.tsx'),/Note \(facoltative\)/);
+});
+
+
+test('Cucina rev.6: viste separate, spunte massive, quantità sempre visibili, avvio facoltativo',()=>{
+ const s=read('src/screens/Prep.tsx');
+ assert.doesNotMatch(s,/window\.confirm|completion\?\.id===i\.id|Conferma completamento|Inizia cucina/);
+ assert.match(s,/Segna in cucina/);
+ assert.match(s,/Porzioni prodotte/);
+ assert.match(s,/Porzioni congelate/);
+ assert.match(s,/completeItem\(i\.id,produced,frozen,c\.date\)/);
+ assert.match(s,/setRowsChecked\(s\.id,true\)/);
+ assert.match(s,/setRowsChecked\(s\.id,false\)/);
+ assert.match(s,/setRowsChecked\(s\.id,!allChecked,dep\)/);
+ assert.match(s,/Spunta reparto/);
+ assert.match(s,/Gestisci lista/);
 });

@@ -61,11 +61,12 @@ export interface Meal {
     slot: Slot;
     recipeId?: string;
     recipeVersion?: number;
-    portions: 1;
+    portions: number;
     source: Source;
     state: 'planned' | 'consumed';
     notes?: string;
     movementId?: string;
+    movementIds?: string[];
     revision?: number;
     consumedAt?: string;
     actualRecipeVersion?: number;

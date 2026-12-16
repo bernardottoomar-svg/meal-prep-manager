@@ -27,5 +27,17 @@ body{background:#F8F5FC}header .brand{color:#C00090}.icon-button{color:#6420D1}b
 .family-tabs button{white-space:normal;min-height:44px;text-align:center}
 .stock-family{display:grid;gap:8px;margin-bottom:12px}
 .stock-family h3{margin:0}
-/* Calendar editors remain in their originating meal card. */
-.meal-editor{display:grid;gap:12px;min-width:0}.meal-editor .subheading h3{font-size:15px}.meal-editor .meal-actions button{white-space:normal;overflow-wrap:anywhere;line-height:1.3}
+
+
+/* v1.3.0: distinzione visiva di famiglia e slot, controlli quantità touch. */
+.family-emoji,.slot-emoji{display:inline-block;font-size:1.2em;line-height:1;margin-right:8px;vertical-align:-1px}
+.slot-emoji{font-size:1.35em}
+.consume-quantity{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0}
+.quantity-control{display:flex;align-items:center;gap:8px}
+.quantity-control button{min-width:44px;min-height:44px}
+.quantity-control b{min-width:30px;text-align:center;font-variant-numeric:tabular-nums}
+
+/* Editor in linea nella scheda calendario, senza popup. */
+.meal-editor{display:grid;gap:12px;min-width:0}.meal-editor .subheading h3{font-size:15px}.meal-editor .meal-actions button{white-space:normal;overflow-wrap:anywhere;line-height:1.3}.meal-editor[role=group]{padding:12px;background:#F8F5FC;border:1px solid var(--line);border-radius:12px}
+/* Smart daily controls, quantities remain explicit. */
+.undo-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px;background:#F8F5FC;border:1px solid var(--line);border-radius:12px}.undo-row small{flex:1;overflow-wrap:anywhere}.undo-row button{color:var(--green);font-weight:700;flex-shrink:0}.prep-quantity-grid,.shopping-bulk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.prep-quantity-grid input{min-width:0}.prep-confirm{display:grid;gap:10px;padding:12px;background:#F8F5FC;border:1px solid var(--line);border-radius:12px}.shopping-group{border-top:1px solid var(--line);padding-top:10px}.shopping-group .subheading button{font-size:13px;font-weight:650}.shopping-list .shopping-row{border-bottom:1px solid var(--line);padding:4px 0 9px;display:grid;gap:7px}.shopping-list .shopping-check{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px;line-height:1.35;color:inherit}.shopping-check input{width:20px;height:20px;flex-shrink:0}.shopping-bulk button{line-height:1.3}.prep-item .text-button{justify-self:start}

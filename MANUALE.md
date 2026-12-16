@@ -34,5 +34,14 @@ Importa il Master: se identico appare Nessuna modifica rilevata e non è richies
 Recipe Lab si trova in fondo al Ricettario. La versione è visibile in Impostazioni. Le sessioni annullate non compaiono in Cucina ma restano nei backup; nessun reset necessario.
 
 
-## Novità candidata v1.3.0
-Quando sarà rilasciata: Ricettario con schede Pasti principali e Colazioni e spuntini, filtri dolce/salato e sei porzioni di base per le nuove CS. Piano con cinque slot facoltativi per giorno; suggerimenti per famiglia, pulsante per mostrare altre ricette. Scorte e lista per ricetta raggruppate; una porzione è una busta, anche se contiene più pezzi. Cucina: selezione mista, default della scheda. Recipe Lab: Regola grammature disponibile solo nei pasti principali, personalizzazione individuale anche nelle CS; esegui esportazione/reimportazione Excel dalla famiglia corretta. Profili nutrizionali condivisi. Nessun reset per aggiornare. T0 volontario ripristina 40 ricette. Conserva un backup precedente e non importare nuovi slot in una versione meno recente.
+## Novità v1.3.0
+ Ricettario con schede Pasti principali e Colazioni e spuntini, filtri dolce/salato e sei porzioni di base per le nuove CS. Piano con cinque slot facoltativi per giorno; suggerimenti per famiglia, pulsante per mostrare altre ricette. Scorte e lista per ricetta raggruppate; una porzione è una busta, anche se contiene più pezzi. Cucina: selezione mista, default della scheda. Recipe Lab: Regola grammature disponibile solo nei pasti principali, personalizzazione individuale anche nelle CS; esegui esportazione/reimportazione Excel dalla famiglia corretta. Profili nutrizionali condivisi. Nessun reset per aggiornare. T0 volontario ripristina 40 ricette. Conserva un backup precedente e non importare nuovi slot in una versione meno recente.
+
+
+Aggiornamento: esporta un backup JSON dall'app di produzione prima di premere Aggiorna app. Non disinstallare, non usare T0. Dopo l'aggiornamento controlla Impostazioni (1.3.0), il nuovo ricettario (40 originali oltre alle personali) e le scorte già presenti.
+
+Piano: scegli il pasto e salva nella sua scheda; per colazioni e spuntini seleziona il numero di porzioni, modificabile al consumo. Registra consumo e Annulla consumo sono diretti, con scarichi/storni FIFO atomici; Rimuovi libera l'impegno senza modificare le scorte fisiche, Ripristina pasto recupera l'ultima rimozione durante la permanenza del Piano, se lo slot è libero. Prima di rimuovere un pasto consumato, annulla il consumo.
+
+Preparazioni: crea una sessione mista. Lista spesa permette Spunta tutto, Togli tutte le spunte, Spunta reparto e modifica individuale; Gestisci lista mostra le opzioni avanzate. In Cucina inserisci porzioni prodotte, congelate e data, quindi Completa e carica N porzioni; con zero congelate Completa preparazione non genera carichi. Segna in cucina è facoltativo. La sessione termina automaticamente al completamento delle ricette. Annullamenti delle preparazioni aperte richiedono conferma.
+
+Ricettario: 15 nuove foto CS autorizzate e disponibili offline; non sono mostrate le note ricetta, conservate nello storico/backup. Note dei pasti e misure rimangono.

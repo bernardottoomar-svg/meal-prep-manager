@@ -47,4 +47,4 @@ v0.2: strutturare le 20 schede PDF originali (con fotografie), verificare ingred
 [Pulizia interfaccia v1.2.3](RELEASE_1.2.3.md): Scorte, Recipe Lab in fondo, sessioni annullate nascoste.
 
 
-[Candidata v1.3.0](RELEASE_1.3.0.md): colazioni e spuntini, cinque slot giornalieri. In ramo dedicato, CI di validazione senza pubblicazione. Produzione invariata fino all’approvazione del rilascio.
+[Rilascio v1.3.0](RELEASE_1.3.0.md): colazioni e spuntini, 40 ricette con foto, cinque slot giornalieri, quantità multiple e flusso smart. Collaudo REV. 6 approvato dall’utente; aggiornamento tramite GitHub Pages, senza reset.

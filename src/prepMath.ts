@@ -1,5 +1,5 @@
 import type {PrepItem,PrepSession,Recipe,RecipeIngredient,ShoppingList} from './model.ts';
-import {equivalentIngredient} from './shoppingDepartment.ts';
+import {equivalentIngredient,department} from './shoppingDepartment.ts';
 import {checkQuantity} from './stockMath.ts';
 export const isExcluded=(id:string,excluded:string[])=>excluded.some(i=>equivalentIngredient(i)===equivalentIngredient(id));
 export type ShoppingRow=ShoppingList['items'][number];
@@ -35,6 +35,10 @@ export function generateList(items:PrepItem[],recipes:Recipe[],links:RecipeIngre
   const mixedExclusions=before.some(o=>o.excluded)&&before.some(o=>!o.excluded);
   return {...row,excluded:before.every(o=>o.excluded),checked:equal&&allChecked&&!mixedExclusions,changed:before.some(o=>o.changed)||someChecked&&(!equal||!allChecked||mixedExclusions)};
  }).sort((a,b)=>a.name.localeCompare(b.name,'it')).concat(old.filter(o=>o.manual));
+}
+// Bulk shopping actions affect only included rows, preserving quantities and exclusions.
+export function setShoppingChecked(rows:readonly ShoppingRow[],checked:boolean,dep?:string):ShoppingRow[]{
+ return rows.map(row=>row.excluded||dep!==undefined&&department(row.name)!==dep?row:{...row,checked,changed:checked?false:row.changed});
 }
 export function validateCompletion(produced:number,frozen:number){checkQuantity(produced,true);checkQuantity(frozen,true);if(frozen>produced)throw new Error('Le porzioni congelate non possono superare quelle prodotte.');}
 export function deriveSession(items:PrepItem[],started:boolean):'planned'|'cooking'|'completed'|'cancelled'{

@@ -3,7 +3,7 @@ import {openDatabase} from './db';
 import {dateKey} from './calendar';
 import {checkMealDate} from './mealMath';
 import {checkDate,checkQuantity} from './stockMath';
-import {generateList,validateCompletion,deriveSession} from './prepMath';
+import {generateList,validateCompletion,deriveSession,setShoppingChecked} from './prepMath';
 import type {ShoppingRow} from './prepMath';
 import type {PrepSession,PrepItem,ShoppingList,Recipe,RecipeIngredient,Batch,Movement,Settings} from './model';
 const stores=['prep_sessions','prep_items','shopping_lists','recipes','recipe_ingredients','settings','freezer_batches','stock_movements'];
@@ -79,6 +79,10 @@ export const completeItem=(id:string,produced:number,frozen:number,date:string)=
 export const patchRow=(id:string,key:string,patch:{checked?:boolean;excluded?:boolean})=>transact(true,(d,tx)=>{
  openSession(d,id);const l=d.lists.find(l=>l.sessionId===id);if(!l||!l.items.some(i=>i.key===key))throw new Error('Voce non trovata.');
  tx.objectStore('shopping_lists').put({...l,items:l.items.map(i=>i.key===key?{...i,...patch,changed:patch.checked===true?false:i.changed}:i)});
+});
+export const setRowsChecked=(id:string,checked:boolean,dep?:string)=>transact(true,(d,tx)=>{
+ openSession(d,id);const l=d.lists.find(l=>l.sessionId===id);if(!l)throw new Error('Lista non trovata.');
+ tx.objectStore('shopping_lists').put({...l,items:setShoppingChecked(l.items,checked,dep)});
 });
 export const addManual=(id:string,name:string,quantity:number|null,unit:string)=>transact(true,(d,tx)=>{
  openSession(d,id);if(!name.trim()||!unit.trim()||(quantity!==null&&(!Number.isFinite(quantity)||quantity<=0)))throw new Error('Voce non valida.');

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.0 — Rilascio approvato (16/12/2026)
+- Accettazione utente del collaudo privato REV. 6 e autorizzazione esplicita a pubblicare anche le 15 foto CS. Quaranta ricette originali illustrate.
+- Piano: cinque icone, quantità multiple per colazioni/spuntini, consumo FIFO multi-lotto e storno atomico, editor inline, rimozione diretta con ripristino dell'ultimo pasto nella schermata.
+- Ricettario: note non visualizzate, dati storici preservati. Cucina: spunte massive per lista e reparto, avvio facoltativo, produzione e congelamento effettivi in un solo passaggio; annullamenti delicati con conferma inline.
+- 99/99 test automatici, build/cache e collaudo funzionale utente superati. Identità produzione v1.2.3 e schema 1 invariati, nessun reset, nessun backup di prova pubblicato. Promozione su main subordinata alla CI verde.
+
 ## 1.3.0 RC2 — Correzioni Piano (16/12/2026) — CANDIDATA
 - Editor di inserimento, modifica e spostamento nella scheda dello slot, senza trasferire l'utente in cima alla giornata; feedback contestuale.
 - Annullamento consumo con conferma interna, senza popup nativo; transazione, revisione, lotto originale e protezione dai duplicati invariati.

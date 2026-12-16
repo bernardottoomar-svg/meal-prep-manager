@@ -1,6 +1,6 @@
 # Meal Prep Manager — consolidamento Master 1.0
 
-**Versione applicativa stabile attuale: 1.2.3 (16/12/2026).**
+**Versione 1.3.0 approvata per il rilascio (16/12/2026); promozione dopo CI e deploy Pages riusciti.**
 Data: 01/12/2026. App 1.0.0. Addendum al documento Master v1.0 approvato (conservato nel progetto); non sostituisce né modifica i requisiti D01–D06.
  
 | Requisiti | Esito funzionale |
@@ -33,7 +33,7 @@ Accettazione confermata dall'utente il 16/12/2026: 18/18 verifiche funzionali su
 
 ## Addendum approvato v1.3.0 — Colazioni e spuntini (16/12/2026)
 
-**Stato: candidata, ramo feature/v1.3.0-colazioni-spuntini.** La versione stabile e in produzione resta 1.2.3 fino al completamento del collaudo e all'autorizzazione al rilascio.
+**Stato: collaudo REV. 6 approvato; rilascio autorizzato.**
 
 | Requisito | Decisione approvata |
 |---|---|
@@ -45,9 +45,17 @@ Accettazione confermata dall'utente il 16/12/2026: 18/18 verifiche funzionali su
 | CS06 / T01–T08 | Schema IndexedDB 1, undici archivi, nomi/chiavi/identità PWA invariati; aggiornamento atomico e append-only dei soli ID mancanti. Nessun reset o dato operativo sintetico. Backup precedenti validi; nuovi backup con 5 slot validi in v1.3; T0 volontario e protetto ripristina 40 schede senza scorte. |
 | CS07 / M01–M03 | Sezione Misure non modificata; nessun piano generato automaticamente, nessun servizio a pagamento. |
 
-Fonte nuove ricette: Colazioni.zip (15 PDF CS-01–CS-15, forniti dall'utente). Le immagini illustrative dei PDF non sono ridistribuite nel repository pubblico; foto delle 25 originali mantenute. Le denominazioni delle uova sgusciate con quantità in grammi sono uniformate, con conteggi indicativi originali nelle note. Macro originali stimati, non ricalcolati. Per modifiche individuali con profilazione mancante, il Lab richiede di completare il profilo condiviso come in v1.2.
+Fonte nuove ricette: Colazioni.zip (15 PDF CS-01–CS-15, forniti dall'utente). Le 15 immagini illustrative CS sono autorizzate esplicitamente dall’utente per la pubblicazione, con dichiarazione di diritto di utilizzo; foto delle 25 originali mantenute. Le denominazioni delle uova sgusciate con quantità in grammi sono uniformate, con conteggi indicativi originali nelle note. Macro originali stimati, non ricalcolati. Per modifiche individuali con profilazione mancante, il Lab richiede di completare il profilo condiviso come in v1.2.
 
 Collaudo candidato: 88/88 test automatici (78 regressioni + 10 nuove verifiche, incluse transazioni IndexedDB simulate e round-trip Excel reale), type-check/build/cache riusciti localmente. Vedere RELEASE_1.3.0.md. CI GitHub Actions 49838033651 sul commit applicativo 180bf6d0714e1abda8ba93e07dab03832b31f107: 88/88 test, type-check/build e artefatto 17019496742 confermati, nessun deploy. Collaudo Safari/iPhone da completare prima della promozione.
 
 ### Revisione candidata 1.3.0 RC2 — Piano (16/12/2026)
 Correzione regressioni C01–C05: editor contestuale nella scheda scelta, conferma di annullamento consumo interna anziché popup nativo (potenzialmente soppresso da alcuni contenitori browser), esiti/errori nella scheda. Nessuna modifica ai requisiti, alla logica FIFO, alle transazioni, alle chiavi o al formato del backup. Versione stabile resta 1.2.3. 89 test automatici e build riusciti; browser locale: cena e spuntino senza salto iniziale, annullamento pasto libero e ripristino scorta colazione 6→5→6. Safari/iPhone da ricollaudare; vedere RELEASE_1.3.0.md.
+
+### Accettazione e promozione v1.3.0 — REV. 6 (16/12/2026)
+L'utente ha confermato che tutte le funzioni del collaudo isolato funzionano e autorizzato il rilascio definitivo, incluse le 15 foto CS (diritto di utilizzo dichiarato). Oltre ai requisiti CS01–CS07, sono approvate le seguenti rifiniture:
+- CS01: foto CS aggiunte senza sostituire le foto personalizzate; note nascoste nell'interfaccia, dati/versioni e backup preservati.
+- CS02/CS03: quantità multiple intere per colazioni/spuntini, anche al consumo; pasti principali a una porzione. Consumo su più lotti FIFO, storno dei medesimi movimenti, gestione atomica e backup compatibile con dati legacy. Icone distinte per slot e famiglia. Editor contestuale nella scheda scelta; consumo, storno e rimozione diretti. Ripristino dell'ultimo pasto rimosso nella stessa schermata, se lo slot è libero.
+- CS04: lista con spunte individuali, complete e per reparto, esclusioni preservate. Vista Cucina separata, avvio facoltativo, completamento diretto con porzioni prodotte/congelate e data effettiva; caricamento una sola volta e chiusura automatica. Conferme per annullamenti delle preparazioni aperte mantenute.
+- CS06: conservati nome DB meal-prep-manager, schema 1, undici archivi, manifest, icona, prefisso cache, origine GitHub Pages e formato backup. Nessuna cancellazione o T0 automatico. I file, le fixture e la guida di collaudo privati sono esclusi dalla build pubblica.
+- Verifiche: 99/99 test automatici nel collaudo REV. 6 e nella build produzione, inclusi migrazione v1.2.3 con tutti gli archivi, assenza di doppio scarico, recupero pasto e protezione degli slot, quantità effettive e spunte massive. Browser locale verificato con dati sintetici; conferma funzionale finale su iPhone dichiarata dall'utente. Il sorgente promuove le funzionalità della REV. 6, senza identità/fixture di collaudo. Deploy tramite workflow Pages solo dopo validazione del commit.

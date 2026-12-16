@@ -1,4 +1,5 @@
-import {isMealSlot} from './mealFamilies.ts';
+import {isMealSlot,canUseMultiplePortions} from './mealFamilies.ts';
+import type {Recipe,Slot} from './model.ts';
 import {validQuantity} from './recipeMath.ts';
 import {PROFILE_ID,validateProfiles} from './labMath.ts';
 export const backupStores=['recipes','ingredients','recipe_ingredients','freezer_batches','stock_movements','meal_plan','prep_sessions','prep_items','shopping_lists','measurements','settings'] as const;
@@ -34,7 +35,24 @@ export function validateBackup(input:unknown):Backup{
  for(const x of data.stock_movements){require(has('freezer_batches',x.batchId)&&typeof x.quantity==='number'&&Number.isSafeInteger(x.quantity)&&x.quantity!==0&&str(x.reason)&&timestamp(x.createdAt)&&str(x.operationId),'movimento non valido');const k=String(x.batchId);balances.set(k,(balances.get(k)||0)+Number(x.quantity));if(x.reverses!==undefined){const prev=indexes.get('stock_movements')!.get(String(x.reverses));require(prev&&prev.batchId===x.batchId&&Number(prev.quantity)===-Number(x.quantity)&&!reversed.has(x.reverses),'annullamento movimento non valido');reversed.add(x.reverses);}}
  for(const v of balances.values())require(Number.isSafeInteger(v)&&v>=0,'saldo scorte negativo');
  const slots=new Set<string>(),used=new Set<unknown>();
- for(const x of data.meal_plan){const k=JSON.stringify([x.date,x.slot]);require(date(x.date)&&isMealSlot(x.slot)&&!slots.has(k)&&x.portions===1&&oneOf(x.source,['freezer','fresh','free'])&&oneOf(x.state,['planned','consumed']),'pasto non valido o duplicato');slots.add(k);require(x.recipeId===undefined?x.source!=='freezer':recipe(x.recipeId,x.recipeVersion),'ricetta pasto assente');if(x.source==='freezer'&&x.state==='consumed'){const m=indexes.get('stock_movements')!.get(String(x.movementId));const b=m&&indexes.get('freezer_batches')!.get(String(m.batchId));require(m&&b&&b.recipeId===x.recipeId&&m.quantity===-1&&!reversed.has(x.movementId)&&!used.has(x.movementId),'consumo freezer incoerente');used.add(x.movementId);}}
+ for(const x of data.meal_plan){
+  const k=JSON.stringify([x.date,x.slot]);
+  require(date(x.date)&&isMealSlot(x.slot)&&!slots.has(k)&&int(x.portions,1)&&oneOf(x.source,['freezer','fresh','free'])&&oneOf(x.state,['planned','consumed']),'pasto non valido o duplicato');slots.add(k);
+  require(x.recipeId===undefined?x.source!=='freezer':recipe(x.recipeId,x.recipeVersion),'ricetta pasto assente');
+  const r=x.recipeId===undefined?undefined:indexes.get('recipes')!.get(rk(x.recipeId,x.recipeVersion)) as unknown as Recipe;
+  require(x.portions===1||canUseMultiplePortions(x.slot as Slot,r),'quantità pasto non valida');
+  if(x.source==='freezer'&&x.state==='consumed'){
+   const ids=x.movementIds===undefined?[x.movementId]:x.movementIds;
+   require(Array.isArray(ids)&&ids.length>0&&ids[0]===x.movementId&&new Set(ids).size===ids.length,'movimenti consumo non validi');
+   let consumed=0;
+   for(const id of ids as unknown[]){
+    const m=indexes.get('stock_movements')!.get(String(id)),b=m&&indexes.get('freezer_batches')!.get(String(m.batchId));
+    require(str(id)&&m&&b&&b.recipeId===x.recipeId&&Number(m.quantity)<0&&!reversed.has(id)&&!used.has(id),'consumo freezer incoerente');
+    consumed-=Number(m!.quantity);used.add(id);
+   }
+   require(consumed===x.portions,'quantità consumo incoerente');
+  }
+ }
  for(const x of data.prep_sessions)require(date(x.date)&&oneOf(x.state,['planned','cooking','completed','cancelled']),'sessione non valida');
  for(const x of data.prep_items){require(has('prep_sessions',x.sessionId)&&recipe(x.recipeId,x.recipeVersion)&&int(x.planned,1)&&oneOf(x.state,['planned','completed','cancelled']),'preparazione non valida');if(x.state==='completed'){require(int(x.produced)&&int(x.frozen)&&Number(x.frozen)<=Number(x.produced)&&date(x.preparedOn),'quantità prodotte non valide');if(Number(x.frozen)>0){const b=indexes.get('freezer_batches')!.get('prep-'+x.id),m=indexes.get('stock_movements')!.get('prep-'+x.id);require(b&&m&&b.recipeId===x.recipeId&&b.recipeVersion===x.recipeVersion&&m.batchId===b.id&&m.quantity===x.frozen,'carico preparazione assente');}}}
  const lists=new Set<unknown>();for(const x of data.shopping_lists){require(has('prep_sessions',x.sessionId)&&!lists.has(x.sessionId)&&Array.isArray(x.items),'lista spesa non valida');lists.add(x.sessionId);for(const i of x.items as unknown[]){require(obj(i)&&str(i.name)&&str(i.unit)&&validQuantity(i.quantity,i.quantityMax)&&typeof i.checked==='boolean'&&typeof i.excluded==='boolean','voce lista non valida');}}

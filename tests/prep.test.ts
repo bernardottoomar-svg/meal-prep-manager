@@ -1,4 +1,4 @@
-import {test} from 'node:test';import assert from 'node:assert/strict';import {generateList,validateCompletion,deriveSession,unitInfo,visiblePrepSessions} from '../src/prepMath.ts';import type {Recipe,RecipeIngredient,PrepItem,PrepSession} from '../src/model.ts';
+import {test} from 'node:test';import assert from 'node:assert/strict';import {generateList,validateCompletion,deriveSession,unitInfo,visiblePrepSessions,setShoppingChecked} from '../src/prepMath.ts';import type {Recipe,RecipeIngredient,PrepItem,PrepSession} from '../src/model.ts';
 const recipe=(id:string):Recipe=>({id,version:1,name:id,category:'Riso',basePortions:5,macros:{kcal:null,protein:null,carbs:null,fat:null},archived:false,procedure:[],storage:'',reheat:''});
 const item=(id:string,planned:number):PrepItem=>({id,sessionId:'s',recipeId:id,recipeVersion:1,planned,state:'planned'});
 const link=(id:string,quantity:number|null,unit:string,ingredientId='riso'):RecipeIngredient=>({id:id+unit,recipeId:id,recipeVersion:1,ingredientId,quantity,unit,optional:false});
@@ -16,4 +16,15 @@ test('sessioni annullate invisibili senza mutare lo storico',()=>{
  assert.deepEqual(visiblePrepSessions(sessions).map(s=>s.id),['b','c','d']);
  assert.deepEqual(visiblePrepSessions([sessions[0]]),[]);
  assert.equal(JSON.stringify(sessions),before);
+});
+
+
+test('Spunta massiva globale e per reparto: escluse, input originale e quantità preservati',()=>{
+ const rows=[{name:'Riso',unit:'g',quantity:400,checked:false,changed:true,excluded:false},{name:'Broccoli',unit:'g',quantity:200,checked:false,excluded:false},{name:'Olio',unit:'ml',quantity:20,checked:false,changed:true,excluded:true},{name:'Manzo',unit:'g',quantity:150,checked:true,excluded:false,manual:true}];
+ const before=structuredClone(rows);
+ const department=setShoppingChecked(rows,true,'Dispensa');
+ assert.equal(department[0].checked,true);assert.equal(department[0].changed,false);assert.equal(department[1].checked,false);assert.deepEqual(department[2],rows[2]);
+ const all=setShoppingChecked(rows,true);assert.deepEqual(all.map(r=>r.checked),[true,true,false,true]);
+ const uncheck=setShoppingChecked(all,false);assert.deepEqual(uncheck.map(r=>r.checked),[false,false,false,false]);assert.deepEqual(uncheck[2],rows[2]);
+ assert.deepEqual(uncheck.map(r=>r.quantity),rows.map(r=>r.quantity));assert.deepEqual(rows,before);
 });

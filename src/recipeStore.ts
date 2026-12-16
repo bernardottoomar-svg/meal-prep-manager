@@ -36,11 +36,18 @@ export async function initializeRecipes():Promise<void>{
   const tx=db.transaction(['recipes','ingredients','recipe_ingredients','settings'],'readwrite');
   const settings=tx.objectStore('settings');
   const initialized=settings.get('seed-recipes-v1');
-  const expansion=settings.get(EXPANSION_MARKER),breakfast=settings.get(BREAKFAST_MARKER);
+  const expansion=settings.get(EXPANSION_MARKER),breakfast=settings.get(BREAKFAST_MARKER),photoMarker=settings.get('catalogue-cs-photos-v130');
   tx.oncomplete=()=>resolve();
   tx.onabort=()=>reject(tx.error||new Error('Importazione annullata'));
-  breakfast.onsuccess=()=>{
-   if(expansion.result&&breakfast.result)return;
+  photoMarker.onsuccess=()=>{
+   if(expansion.result&&breakfast.result){
+    if(photoMarker.result)return;
+    const request=tx.objectStore('recipes').getAll();
+    request.onsuccess=()=>{try{const photos=new Map(breakfastCatalogue.map(r=>[r.id,r.photo]));
+     for(const r of request.result as Recipe[]){const photo=photos.get(r.id);if(photo&&!r.photo)tx.objectStore('recipes').put({...r,photo});}
+     settings.put({id:'catalogue-cs-photos-v130'});
+    }catch(error){tx.abort();reject(error);}};return;
+   }
    if(!initialized.result){
     try{
      for(const recipe of seed)writeRecipe(tx,recipe);
@@ -48,6 +55,7 @@ export async function initializeRecipes():Promise<void>{
      settings.put({id:CATALOGUE_MARKER,count:20});
      settings.put({id:EXPANSION_MARKER});
      settings.put({id:BREAKFAST_MARKER});
+     settings.put({id:'catalogue-cs-photos-v130'});
     }catch(error){tx.abort();reject(error);}
     return;
    }
@@ -61,6 +69,11 @@ export async function initializeRecipes():Promise<void>{
      for(const recipe of missingCatalogueIds(additions,existingRecipes))writeRecipe(tx,recipe,existingIngredients);
      settings.put({id:EXPANSION_MARKER});
      settings.put({id:BREAKFAST_MARKER});
+     const request=tx.objectStore('recipes').getAll();
+     request.onsuccess=()=>{try{const photos=new Map(breakfastCatalogue.map(r=>[r.id,r.photo]));
+      for(const r of request.result as Recipe[]){const photo=photos.get(r.id);if(photo&&!r.photo)tx.objectStore('recipes').put({...r,photo});}
+      settings.put({id:'catalogue-cs-photos-v130'});
+     }catch(error){tx.abort();reject(error);}};
     }catch(error){tx.abort();reject(error);}
    };
   };

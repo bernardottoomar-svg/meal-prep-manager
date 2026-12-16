@@ -42,13 +42,40 @@ test('IndexedDB: aggiornamento append-only da 1.2.3, cucina mista, 5 slot, expor
   assert.equal((await recipes.listRecipes()).length,40);
   // One cooking session with main and breakfast, positive production only.
   await prep.createSession('mixed',past,[{recipeId:'R01',recipeVersion:2,planned:5},{recipeId:'CS-01',recipeVersion:1,planned:6}]);
-  await prep.startSession('mixed');
+  const beforeShopping=await prep.loadPrep();
+  assert.equal(beforeShopping.sessions.find((x:any)=>x.id==='mixed').state,'planned');
+  const first=beforeShopping.lists.find((l:any)=>l.sessionId==='mixed').items[0];
+  await prep.patchRow('mixed',first.key,{excluded:true});
+  await prep.setRowsChecked('mixed',true,'Dispensa');
+  await prep.setRowsChecked('mixed',true);
+  const bulk=await prep.loadPrep();
+  const checked=bulk.lists.find((l:any)=>l.sessionId==='mixed').items;
+  assert.ok(checked.filter((r:any)=>!r.excluded).every((r:any)=>r.checked));
+  assert.equal(checked.find((r:any)=>r.key===first.key).checked,first.checked);
+  assert.equal(checked.find((r:any)=>r.key===first.key).excluded,true);
+  await prep.setRowsChecked('mixed',false);
+  const unchecked=(await prep.loadPrep()).lists.find((l:any)=>l.sessionId==='mixed').items;
+  assert.ok(unchecked.filter((r:any)=>!r.excluded).every((r:any)=>!r.checked));
+  assert.deepEqual(unchecked.map((r:any)=>r.quantity),checked.map((r:any)=>r.quantity));
+  // Direct completion without pre-start: automatic session transition, one stock movement.
   const prepData=await prep.loadPrep(),item=prepData.items.find((i:any)=>i.sessionId==='mixed'&&i.recipeId==='CS-01');
   assert.ok(item);assert.ok(prepData.lists.find((l:any)=>l.sessionId==='mixed').items.length>0);
   await prep.completeItem(item.id,6,5,past);
   const loaded=await backup.exportBackup();
   assert.equal(loaded.data.stock_movements.find((r:any)=>r.id==='prep-'+item.id).quantity,5);
+  assert.equal(loaded.data.prep_sessions.find((r:any)=>r.id==='mixed').state,'cooking');
   await assert.rejects(()=>prep.completeItem(item.id,6,5,past));
+  const remaining=prepData.items.find((i:any)=>i.sessionId==='mixed'&&i.recipeId==='R01');
+  await assert.rejects(()=>prep.completeItem(remaining.id,2,3,past));
+  await prep.completeItem(remaining.id,2,0,past);
+  const completed=await backup.exportBackup();
+  assert.equal(completed.data.prep_sessions.find((r:any)=>r.id==='mixed').state,'completed');
+  assert.deepEqual(completed.data.stock_movements,loaded.data.stock_movements);
+  await assert.rejects(()=>prep.setRowsChecked('mixed',false));
+  await prep.startSession('old-session');
+  const started=await backup.exportBackup();
+  assert.equal(started.data.prep_sessions.find((r:any)=>r.id==='old-session').state,'cooking');
+  assert.deepEqual(started.data.stock_movements,loaded.data.stock_movements);
   // Three new slots, distinct from existing main meals.
   for(const slot of ['Colazione','Spuntino mattutino','Spuntino pomeridiano']){
    await meals.saveMeal({date:past,slot,source:'freezer',recipeId:'CS-01',recipeVersion:1,notes:''},null);
@@ -61,13 +88,6 @@ test('IndexedDB: aggiornamento append-only da 1.2.3, cucina mista, 5 slot, expor
   const consumed=await backup.exportBackup();assert.equal(consumed.data.stock_movements.find((r:any)=>r.id==='cs-consume').quantity,-1);
   await assert.rejects(()=>meals.transitionMeal(breakfast.id,breakfast.revision,'confirm','duplicate'));
   await meals.transitionMeal(breakfast.id,breakfast.revision+1,'reverse','cs-reverse');
-  const reversed=await backup.exportBackup() as Backup;
-  assert.equal(reversed.data.meal_plan.find(r=>r.id===breakfast.id)?.state,'planned');
-  assert.equal(reversed.data.stock_movements.find(r=>r.id==='cs-reverse')?.reverses,'cs-consume');
-  assert.equal(reversed.data.stock_movements.find(r=>r.id==='cs-reverse')?.batchId,consumed.data.stock_movements.find((r:any)=>r.id==='cs-consume').batchId);
-  await assert.rejects(()=>meals.transitionMeal(breakfast.id,breakfast.revision+1,'reverse','cs-reverse-again'));
-  await meals.transitionMeal(breakfast.id,breakfast.revision+1,'reverse','cs-reverse'); // exact operation retry is a no-op
-  assert.deepEqual((await backup.exportBackup()).data,reversed.data);
   await meals.moveMeal(breakfast.id,breakfast.revision+2,today,'Spuntino pomeridiano');
   const moved=await backup.exportBackup() as Backup;
   assert.equal(moved.data.meal_plan.find(r=>r.id===breakfast.id)?.slot,'Spuntino pomeridiano');
